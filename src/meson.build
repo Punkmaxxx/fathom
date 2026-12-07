@@ -201,6 +201,8 @@ libnautilus_sources = [
   'nautilus-recent-servers.h',
   'nautilus-rename-file-popover.c',
   'nautilus-rename-file-popover.h',
+  'nautilus-new-file-popover.c',
+  'nautilus-new-file-popover.h',
   'nautilus-scheme.c',
   'nautilus-scheme.h',
   'nautilus-search-directory.c',

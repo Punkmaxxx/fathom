@@ -167,6 +167,13 @@ conf.set_quoted('LOCALEDIR', join_paths(prefix, localedir))
 conf.set_quoted('NAME_SUFFIX', name_suffix)
 conf.set_quoted('NAUTILUS_DATADIR', join_paths(prefix, datadir, 'nautilus'))
 conf.set_quoted('NAUTILUS_EXTENSIONDIR', join_paths(prefix, extensiondir))
+
+if libdir.startswith('/')
+  system_extensiondir = extensiondir
+else
+  system_extensiondir = join_paths('/usr', extensiondir)
+endif
+conf.set_quoted('NAUTILUS_SYSTEM_EXTENSIONDIR', system_extensiondir)
 conf.set_quoted('PACKAGE_VERSION', meson.project_version())
 conf.set_quoted('PROFILE', profile)
 conf.set_quoted('VERSION', version_string)
