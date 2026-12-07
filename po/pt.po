@@ -51,11 +51,11 @@ msgstr "pasta;gestor;explorar;disco;sistema de ficheiros;ficheiros;nautilus;"
 msgid "New Window"
 msgstr "Nova janela"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Utilizar sempre a entrada de localização em vez da barra de caminho"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid ""
 "If set to true, Files will always use a textual input entry for the location "
 "toolbar, instead of the pathbar."
@@ -64,11 +64,11 @@ msgstr ""
 "texto para a barra de ferramentas de localização, em vez da barra de "
 "caminhos."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "Onde executar procura recursiva"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid ""
 "Locations in which Files should search subfolders. Available values are "
 "“local-only”, “always”, “never”."
@@ -76,23 +76,23 @@ msgstr ""
 "Locais em que o Ficheiros deve pesquisar subpastas. Os valores disponíveis "
 "são \"apenas local\", \"sempre\", \"nunca\"."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "Filtra a procura por datas utilizando último acesso ou última modificação"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Filtra a procura por datas utilizando último acesso ou última modificação."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr ""
 "Se deve mostrar um item do menu contextual para eliminar um item "
 "permanentemente"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid ""
 "If set to true, Files will show a delete permanently context menu item to "
 "bypass the Trash."
@@ -100,7 +100,7 @@ msgstr ""
 "Se for definido como verdadeiro, o Ficheiros mostrará um item de menu de "
 "contexto eliminar permanentemente para contornar o Lixo."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -108,7 +108,7 @@ msgstr ""
 "Se deve mostrar no menu contextual itens para criar atalhos de ficheiros "
 "copiados ou selecionados"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "If set to true, Files will show context menu items to create links from the "
 "copied or selected files."
@@ -116,11 +116,11 @@ msgstr ""
 "Se definido como verdadeiro, o Ficheiros mostrará itens do menu de contexto "
 "para criar ligações a partir dos ficheiros copiados ou selecionados."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "Quando mostrar o número de itens numa pasta"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -133,11 +133,11 @@ msgstr ""
 "para pastas locais. Se \"nunca\", não serão apresentadas quaisquer contagens "
 "de itens."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "Tipo de clique utilizado para iniciar/abrir ficheiros"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -145,11 +145,11 @@ msgstr ""
 "Valores possíveis são \"único\" para iniciar ficheiros com um único clique "
 "ou \"duplo\" para os iniciar com clique duplo."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Use extra mouse button events in Files"
 msgstr "Usar eventos extra do botão do rato no Ficheiros"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Files when either is pressed."
@@ -158,12 +158,12 @@ msgstr ""
 "tecla determinará se é executada alguma ação dentro do Ficheiros quando um "
 "deles é premido."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr ""
 "Botão do rato para ativar o comando \"Avançar\" numa janela de navegador"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -173,12 +173,12 @@ msgstr ""
 "chave determina que botão ativa o comando \"Avançar\" numa janela de "
 "navegador. Valores possíveis estão no intervalo entre 6 e 14."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr ""
 "Botão do rato para ativar o comando \"Recuar\" numa janela de navegador"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -188,11 +188,11 @@ msgstr ""
 "chave determina que botão ativa o comando \"Recuar\" numa janela de "
 "navegador. Valores possíveis estão no intervalo entre 6 e 14."
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid "When to show thumbnails of files"
 msgstr "Quando mostrar miniaturas de ficheiros"
 
-#: data/org.gnome.nautilus.gschema.xml:135
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:135
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -208,11 +208,11 @@ msgstr ""
 "que o nome possa sugerir, isto aplica-se a qualquer tipo de ficheiro "
 "passível de ser antevisto."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "Maximum image size for thumbnailing"
 msgstr "Tamanho máximo de imagem da miniatura"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -222,11 +222,11 @@ msgstr ""
 "objetivo desta definição é evitar miniaturar imagens grandes que demoram "
 "muito tempo a carregar ou ocupam muita memória."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "Ordenação predefinida"
 
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -234,11 +234,11 @@ msgstr ""
 "A ordenação predefinida para itens em vista de ícones. Valores possíveis são "
 "\"nome\", \"tamanho\", \"tipo\", \"mtime\", \"atime\" e \"favoritos\"."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Reverse sort order in new windows"
 msgstr "Inverter ordenação nas novas janelas"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -250,11 +250,11 @@ msgstr ""
 "ordenados de \"z\" a \"a\"; se ordenados por tamanho, em vez de "
 "incrementalmente serão ordenados decrementalmente."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Default folder viewer"
 msgstr "Vista predefinida de pasta"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -262,11 +262,11 @@ msgstr ""
 "Esta vista é utilizada quando uma pasta é visitada. Valores possíveis são "
 "\"vista-lista\" e \"vista-ícones\"."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Whether to show hidden files"
 msgstr "Se deve mostrar ficheiros ocultos"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from "
 "“org.gtk.Settings.FileChooser” is now used instead."
@@ -274,11 +274,11 @@ msgstr ""
 "Esta chave é obsoleta e ignorada. A tecla \"show-hidden\" de "
 "\"org.gtk.Settings.FileChooser\" é agora utilizada no seu lugar."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether GTK 4 settings migration happened"
 msgstr "Se a migração das definições do GTK 4 aconteceram"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "Whether settings shared with GtkFileChooser have been migrated from their "
 "GTK 3 keys to the GTK 4 ones."
@@ -286,7 +286,7 @@ msgstr ""
 "Se as definições partilhadas com o GtkFileChooser foram migradas das suas "
 "teclas do GTK 3 para as do GTK 4."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -294,7 +294,7 @@ msgstr ""
 "Se deve abrir a pasta sob o cursor um breve período após a operação de "
 "arrastar e largar"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -303,7 +303,7 @@ msgstr ""
 "pasta sobre a qual paira abrirá automaticamente após um curto período de "
 "tempo."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
@@ -311,7 +311,7 @@ msgstr ""
 "Se deve ter a procura de texto completo predefinida ao abrir novas janelas/"
 "separadores"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If set to true, Files will also match the file contents besides the name. "
 "This toggles the default active state, which can still be overridden in the "
@@ -321,11 +321,11 @@ msgstr ""
 "ficheiro para além do nome. Isto alterna o estado ativo predefinido, que "
 "ainda pode ser substituído na caixa de pesquisa"
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid "How to display file timestamps in the views"
 msgstr "Como apresentar os carimbos de data/hora dos ficheiros nas vistas"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise "
 "the exact date without time. If set to 'detailed', it will always show the "
@@ -335,19 +335,19 @@ msgstr ""
 "hora, caso contrário, a data exata sem hora. Se definido como 'detalhado', "
 "mostrará sempre a data e hora exatas."
 
-#: data/org.gnome.nautilus.gschema.xml:196
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:196
 msgid "Default format for compressing files"
 msgstr "Formato predefinido para comprimir ficheiros"
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid "The format that will be selected when compressing files."
 msgstr "O formato a ser selecionado quando comprimir ficheiros."
 
-#: data/org.gnome.nautilus.gschema.xml:204
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:204
 msgid "List of possible captions on icons"
 msgstr "Lista de legendas possíveis nos ícones"
 
-#: data/org.gnome.nautilus.gschema.xml:205
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:205
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -358,27 +358,27 @@ msgstr ""
 "são: \"tamanho\", \"tipo\", \"data_de_modificação\", \"dono\", \"grupo\", "
 "\"permissões\" e \"tipo_mime\"."
 
-#: data/org.gnome.nautilus.gschema.xml:214
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:214
 msgid "Default icon view zoom level"
 msgstr "Nível predefinido de ampliação da vista de ícones"
 
-#: data/org.gnome.nautilus.gschema.xml:225
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:225
 msgid "Default list view zoom level"
 msgstr "Nível predefinido de ampliação da vista de lista"
 
-#: data/org.gnome.nautilus.gschema.xml:229
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:229
 msgid "Columns visible in list view"
 msgstr "Colunas visíveis na vista de lista"
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid "Column order in list view"
 msgstr "Ordenação de colunas na vista de lista"
 
-#: data/org.gnome.nautilus.gschema.xml:237
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:237
 msgid "Use tree view"
 msgstr "Utilizar vista de árvore"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -386,27 +386,27 @@ msgstr ""
 "Se deverá ser utilizada uma árvore para navegação em vista de lista em vez "
 "de uma lista simples."
 
-#: data/org.gnome.nautilus.gschema.xml:245
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:245
 msgid "Initial size of the window"
 msgstr "Tamanho inicial da janela"
 
-#: data/org.gnome.nautilus.gschema.xml:246
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:246
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "Uma expressão que contém a geometria inicial da janela da aplicação."
 
-#: data/org.gnome.nautilus.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
 msgid "Whether the navigation window should be maximized"
 msgstr "Se a janela de navegação deverá estar maximizada"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Se a janela de navegação deverá estar maximizada por predefinição."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Initial size of the file chooser window"
 msgstr "Tamanho inicial da janela do seletor de ficheiros"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr ""

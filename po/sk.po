@@ -52,11 +52,11 @@ msgstr "priečinok;správca;prehliadať;disk;systém súborov;nautilus;"
 msgid "New Window"
 msgstr "Nové okno"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Vždy použiť vstupné pole umiestnenia namiesto lišty s cestou"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid ""
 "If set to true, Files will always use a textual input entry for the location "
 "toolbar, instead of the pathbar."
@@ -64,11 +64,11 @@ msgstr ""
 "Ak je voľba nastavená na hodnotu „true“, Súbory budú vždy používať textové "
 "vstupné pole v lište s nástrojmi umiestnenia namiesto lišty s cestou."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "Kde sa má vykonať rekurzívne vyhľadávanie"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid ""
 "Locations in which Files should search subfolders. Available values are "
 "“local-only”, “always”, “never”."
@@ -78,24 +78,24 @@ msgstr ""
 "(nikdy)."
 
 # summary
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "Filtrovať dátumy vyhľadávania buď podľa posledného použitia alebo poslednej "
 "zmeny"
 
 # description
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Filtruje dátumy vyhľadávania buď podľa posledného použitia alebo poslednej "
 "zmeny."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Či sa má zobraziť položka v kontextovej ponuke na trvalé odstránenie"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid ""
 "If set to true, Files will show a delete permanently context menu item to "
 "bypass the Trash."
@@ -103,7 +103,7 @@ msgstr ""
 "Ak je voľba nastavená na hodnotu „true“, program Súbory bude zobrazovať "
 "položku v kontextovej ponuke na trvalé odstránenie na obídenie koša."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -111,7 +111,7 @@ msgstr ""
 "Či sa majú zobraziť položky kontextovej ponuky na vytvorenie odkazov z "
 "kopírovaných alebo vybratých súborov"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "If set to true, Files will show context menu items to create links from the "
 "copied or selected files."
@@ -120,11 +120,11 @@ msgstr ""
 "položky kontextovej ponuky na vytvorenie odkazov z kopírovaných alebo "
 "vybratých súborov."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "Kedy zobraziť počet položiek priečinka"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -136,11 +136,11 @@ msgstr ""
 "serveri. Ak je nastavené na „local-only“, počet sa zobrazí iba pre miestne "
 "systémy súborov. Hodnota „never“ vypne počítanie počtu položiek."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "Typ kliknutia, akým spúšťať a otvárať súbory"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -148,11 +148,11 @@ msgstr ""
 "Možné hodnoty sú „single“ na spúšťanie súborov jednoduchým kliknutím, "
 "„double“ na spúšťanie dvojitým kliknutím."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Use extra mouse button events in Files"
 msgstr "Používať udalosti ďalších tlačidiel myši v Súboroch"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Files when either is pressed."
@@ -161,11 +161,11 @@ msgstr ""
 "kľúč, či sa pri stlačení niektorého z nich vykoná v programe Súbory nejaká "
 "akcia."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "Tlačidlo myši aktivujúce príkaz „dopredu“ v okne prehliadača"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -175,11 +175,11 @@ msgstr ""
 "nastaví, ktoré tlačidlo aktivuje príkaz „dopredu“ v okne prehliadača. Možné "
 "sú hodnoty medzi 6 a 14."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "Tlačidlo myši aktivujúce príkaz „dozadu“ v okne prehliadača"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -189,11 +189,11 @@ msgstr ""
 "nastaví, ktoré tlačidlo aktivuje príkaz „dozadu“ v okne prehliadača. Možné "
 "sú hodnoty medzi 6 a 14."
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid "When to show thumbnails of files"
 msgstr "Kedy zobraziť miniatúry súborov"
 
-#: data/org.gnome.nautilus.gschema.xml:135
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:135
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -208,11 +208,11 @@ msgstr ""
 "všeobecná ikona. Napriek svojmu názvu sa táto voľba týka každého typu "
 "súboru, ktorému je možné vytvoriť náhľad."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "Maximum image size for thumbnailing"
 msgstr "Maximálna veľkosť obrázka pri tvorbe miniatúr"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -222,11 +222,11 @@ msgstr ""
 "miniatúra. Cieľom je zabrániť vytváraniu miniatúr veľkých obrázkov, ktoré "
 "vyžadujú veľa pamäte a ich načítanie trvá dlho."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "Predvolené zoradenie"
 
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -234,11 +234,11 @@ msgstr ""
 "Predvolené zoradenie položiek v zobrazení ikon. Možné hodnoty sú „name“, "
 "„size“, „type“, „mtime“, „atime” a „starred”."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Reverse sort order in new windows"
 msgstr "Opačné zoradenie v nových oknách"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -249,11 +249,11 @@ msgstr ""
 "zoradené opačne, takže pri zoradení podľa názvu budú od „z“ po „a“, pri "
 "zoradení podľa veľkosti budú triedené zostupne."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Default folder viewer"
 msgstr "Predvolený prehliadač priečinkov"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -261,11 +261,11 @@ msgstr ""
 "Pri navštívení priečinka sa použije tento prehliadač. Možné hodnoty sú „list-"
 "view“ (zobrazenie zoznamu) a „icon-view“ (zobrazenie ikon)."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Whether to show hidden files"
 msgstr "Určuje, či zobrazovať skryté súbory"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from "
 "“org.gtk.Settings.FileChooser” is now used instead."
@@ -273,11 +273,11 @@ msgstr ""
 "Tento kľúč je zastaralý a ignorovaný. Teraz je namiesto neho použitý kľúč "
 "„show-hidden“ z „org.gtk.Settings.File.Chooser“."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether GTK 4 settings migration happened"
 msgstr "Či sa udiala migrácia nastavení rozhrania GTK 4"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "Whether settings shared with GtkFileChooser have been migrated from their "
 "GTK 3 keys to the GTK 4 ones."
@@ -285,7 +285,7 @@ msgstr ""
 "Či boli nastavenia zdieľané s GtkFileChooser prevedené z podoby pre GTK 3 do "
 "podoby pre GTK 4."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -293,7 +293,7 @@ msgstr ""
 "Určuje, či sa má otvoriť priečinok pri ťahaní a pustení po časovom "
 "intervale, počas ktorého sa nachádza kurzor nad priečinkom"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -302,7 +302,7 @@ msgstr ""
 "pustenia sa automaticky otvorí priečinok po časovom intervale, počas ktorého "
 "sa nachádza kurzor nad priečinkom."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
@@ -310,7 +310,7 @@ msgstr ""
 "Či má byť fulltextové vyhľadávanie predvolene povolené pri otvorení nového "
 "okna alebo karty"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If set to true, Files will also match the file contents besides the name. "
 "This toggles the default active state, which can still be overridden in the "
@@ -320,11 +320,11 @@ msgstr ""
 "súborov a nielen v názvoch. Týmto sa prepne predvolený aktívny stav, ktorý "
 "môže byť stále zmenený vo vyskakovacom okne vyhľadávania."
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid "How to display file timestamps in the views"
 msgstr "Ako prezentovať časové údaje súborov v zobrazeniach"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise "
 "the exact date without time. If set to 'detailed', it will always show the "
@@ -334,19 +334,19 @@ msgstr ""
 "inak zobrazí presný dátum bez času. Ak nastavíte na „podrobný“, vždy sa "
 "zobrazí presný dátum a čas."
 
-#: data/org.gnome.nautilus.gschema.xml:196
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:196
 msgid "Default format for compressing files"
 msgstr "Predvolený formát pre komprimované súbory"
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid "The format that will be selected when compressing files."
 msgstr "Formát, ktorý bude predvolený pri komprimovaní súborov."
 
-#: data/org.gnome.nautilus.gschema.xml:204
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:204
 msgid "List of possible captions on icons"
 msgstr "Zoznam možných popisov ikon"
 
-#: data/org.gnome.nautilus.gschema.xml:205
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:205
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -357,57 +357,57 @@ msgstr ""
 "„type“ (typ), „date_modified“ (dátum zmeny), „owner“ (vlastník), „group“ "
 "(skupina), „permissions“ (oprávnenia) a „mime_type“ (typ mime)."
 
-#: data/org.gnome.nautilus.gschema.xml:214
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:214
 msgid "Default icon view zoom level"
 msgstr "Predvolená úroveň zväčšenia v zobrazení s ikonami"
 
-#: data/org.gnome.nautilus.gschema.xml:225
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:225
 msgid "Default list view zoom level"
 msgstr "Predvolená úroveň zväčšenia v zobrazení zoznamu"
 
-#: data/org.gnome.nautilus.gschema.xml:229
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:229
 msgid "Columns visible in list view"
 msgstr "Viditeľné stĺpce v zobrazení zoznamu"
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid "Column order in list view"
 msgstr "Poradie stĺpcov v zobrazení zoznamu"
 
 # summary
-#: data/org.gnome.nautilus.gschema.xml:237
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:237
 msgid "Use tree view"
 msgstr "Použiť stromové zobrazenie"
 
 # DK:viem ze flat neznamena klasicky, ale nic lepsie ma nenapadlo
 # description
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
 msgstr ""
 "Určuje, či sa má použiť stromové alebo klasické prechádzanie priečinkov."
 
-#: data/org.gnome.nautilus.gschema.xml:245
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:245
 msgid "Initial size of the window"
 msgstr "Počiatočná veľkosť okna"
 
-#: data/org.gnome.nautilus.gschema.xml:246
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:246
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "N-tica obsahujúca počiatočnú šírku a výšku okna aplikácie."
 
-#: data/org.gnome.nautilus.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
 msgid "Whether the navigation window should be maximized"
 msgstr "Určuje, či má byť navigačné okno maximalizované"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Určuje, či má byť navigačné okno predvolene maximalizované."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Initial size of the file chooser window"
 msgstr "Počiatočná veľkosť okna na výber súborov"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr "N-tica obsahujúca počiatočnú šírku a výšku okna na výber súborov."

@@ -33,8 +33,8 @@ desktop = i18n.merge_file(
 )
 
 desktop_autorun_software = i18n.merge_file(
-  input: 'nautilus-autorun-software.desktop.in',
-  output: 'nautilus-autorun-software.desktop',
+  input: 'fathom-autorun-software.desktop.in',
+  output: 'fathom-autorun-software.desktop',
   install: true,
   install_dir: desktopdir,
   po_dir: po_dir,
@@ -98,11 +98,11 @@ configure_file(
 
 gnome.compile_schemas(
   build_by_default: true,
-  depend_files: 'org.gnome.nautilus.gschema.xml'
+  depend_files: 'io.github.punkmaxxx.Fathom.gschema.xml'
 )
 
 install_data(
-  'org.gnome.nautilus.gschema.xml',
+  'io.github.punkmaxxx.Fathom.gschema.xml',
   install_dir: join_paths(datadir, 'glib-2.0', 'schemas')
 )
 

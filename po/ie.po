@@ -90,30 +90,30 @@ msgstr "fólder;gerente;explorar;navigar;disco;unité;file;sistema;nautilus;"
 msgid "New Window"
 msgstr "Nov fenestre"
 
-#: data/org.gnome.nautilus.gschema.xml:133
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:133
 msgid "When to show thumbnails of files"
 msgstr "Quande monstrar miniaturas del files"
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 #, fuzzy
 msgid "Maximum image size for thumbnailing"
 msgstr "Max grandore de archive:"
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "Órdine predefinit"
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 #, fuzzy
 msgid "Default folder viewer"
 msgstr "Null installat visor posse monstrar li fólder."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 #, fuzzy
 msgid "Whether to show hidden files"
 msgstr "Monstrar celat files"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from “org.gtk."
 "Settings.FileChooser” is now used instead."
@@ -121,7 +121,7 @@ msgstr ""
 "Ti-ci clave es obsolet e ignorat. Li clave «show-hidden» ex «org.gtk."
 "Settings.FileChooser» es usat nu."
 
-#: data/org.gnome.nautilus.gschema.xml:181
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:181
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -129,27 +129,27 @@ msgstr ""
 "Ca aperter li fólder sub li apuntator pos un retarde durante un operation "
 "drag-and-drop"
 
-#: data/org.gnome.nautilus.gschema.xml:212
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:212
 #, fuzzy
 msgid "Default icon view zoom level"
 msgstr "Adjustar li scale del actual vise"
 
-#: data/org.gnome.nautilus.gschema.xml:223
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:223
 #, fuzzy
 msgid "Default list view zoom level"
 msgstr "Adjustar li scale del actual vise"
 
-#: data/org.gnome.nautilus.gschema.xml:227
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:227
 #, fuzzy
 msgid "Columns visible in list view"
 msgstr "Columnes _visibil..."
 
-#: data/org.gnome.nautilus.gschema.xml:231
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:231
 #, fuzzy
 msgid "Column order in list view"
 msgstr "Órdine de liste"
 
-#: data/org.gnome.nautilus.gschema.xml:235
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:235
 msgid "Use tree view"
 msgstr "Usar li vise de árbor"
 

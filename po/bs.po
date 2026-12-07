@@ -2032,11 +2032,11 @@ msgstr "Pretraga “%s”"
 msgid "Unable to complete the requested search"
 msgstr "Ne mogu da obavim zatraženu pretragu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:1
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:1
 msgid "Where to position newly open tabs in browser windows."
 msgstr "Gdje smjestiti nove listove u prozoru razgledača."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:2
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:2
 msgid ""
 "If set to \"after-current-tab\", then new tabs are inserted after the "
 "current tab. If set to \"end\", then new tabs are appended to the end of the "
@@ -2046,11 +2046,11 @@ msgstr ""
 "postojećeg lista. Ukoliko je postavljeno na „end“ dodaje nove listove nakon "
 "svih otvorenih listova."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:3
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:3
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Uvijek koristi polje za putanju, umjesto trake za putanju"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:4
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:4
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
@@ -2058,11 +2058,11 @@ msgstr ""
 "Ukoliko je postavljeno, razgledački prozori Nautilusa će uvijek koristiti "
 "tekstualno polje za unos putanje umjesto trake sa dugmićima putanje."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:5
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:5
 msgid "Whether to ask for confirmation when deleting files, or emptying Trash"
 msgstr "Da li tražiti odobrenje pri brisanju datoteka ili pražnjenju smeća?"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:6
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:6
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
 "delete files, or empty the Trash."
@@ -2070,11 +2070,11 @@ msgstr ""
 "Ukoliko je postavljeno, Nautilus će tražiti odobrenje pri brisanju datoteka "
 "ili pražnjenju smeća."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:7
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:7
 msgid "Whether to enable immediate deletion"
 msgstr "Da li omogućiti neposredno brisanje"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:8
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:8
 msgid ""
 "If set to true, then Nautilus will have a feature allowing you to delete a "
 "file immediately and in-place, instead of moving it to the trash. This "
@@ -2084,11 +2084,11 @@ msgstr ""
 "brisanje datoteka umjesto pomjeranja u smeće. Ova osobina može biti opasna "
 "te je koristite s oprezom."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:9
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:9
 msgid "When to show number of items in a folder"
 msgstr "Kada prikazati broj stavki u direktoriju"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:10
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:10
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "\"always\" then always show item counts, even if the folder is on a remote "
@@ -2101,11 +2101,11 @@ msgstr ""
 "prikazuje se broj stavki samo za lokalne fascikle. Ukoliko je postavljeno na "
 "„never“, onda se nikad ne prikazuje broj stavki."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:11
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:11
 msgid "Type of click used to launch/open files"
 msgstr "Tip klikanja koji se koristi za pokretanje/otvaranje datoteka"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:12
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:12
 msgid ""
 "Possible values are \"single\" to launch files on a single click, or \"double"
 "\" to launch them on a double click."
@@ -2113,11 +2113,11 @@ msgstr ""
 "Moguće vrijednosti su \"single\" za pokretanje datoteka pomoću jednog klika "
 "ili \"double\" za pokretanje pomoću dvostrukog klika."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:13
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:13
 msgid "What to do with executable text files when activated"
 msgstr "Šta činiti sa izvršnim tekstualnim datotekama pri aktiviranju"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:14
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:14
 msgid ""
 "What to do with executable text files when they are activated (single or "
 "double clicked). Possible values are \"launch\" to launch them as programs, "
@@ -2129,11 +2129,11 @@ msgstr ""
 "\"ask\", da se postavi pitanje u novom prozoru i \"display\" da se prikažu "
 "kao čisti tekst."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:15
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:15
 msgid "Show the package installer for unknown mime types"
 msgstr "Prikaži instalira paketa za nepoznate mime vrste"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:16
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:16
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown mime "
 "type is opened, in order to search for an application to handle it."
@@ -2141,13 +2141,13 @@ msgstr ""
 "Da li da prikažem korisniku dijalog instalira paketa u slučaju otvaranja "
 "nepoznatog mime tipa, kako bi pronašao program koji može da je otvori."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:17
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:17
 msgid "Show a warning dialog for the change of the shortcut for move to trash"
 msgstr ""
 "Prikaži upozoravajući dijaloški prozor za promjenu kratice za premještanje u "
 "smeće"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:18
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:18
 msgid ""
 "Show a warning dialog for the change of the shortcut for move to trash from "
 "control + delete to just delete."
@@ -2155,11 +2155,11 @@ msgstr ""
 "Prikaži upozoravajući dijaloški prozor za promjenu kratice za premještanje u "
 "smeće iz control + delete u samo delete."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:19
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:19
 msgid "Use extra mouse button events in Nautilus' browser window"
 msgstr "Koristi dodatne događaje tipki miša za radnje u Nautilusu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:20
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:20
 msgid ""
 "For users with mice that have \"Forward\" and \"Back\" buttons, this key "
 "will determine if any action is taken inside of Nautilus when either is "
@@ -2169,11 +2169,11 @@ msgstr ""
 "utvrditi da li je preuzeta bilo koja radnja unutar Nautilusa kada je "
 "pritisnut jedan od njih."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:21
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:21
 msgid "Mouse button to activate the \"Forward\" command in browser window"
 msgstr "Dugme miša za radnju „Naprijed“ u pregledniku"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:22
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:22
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Forward\" command in a browser window. "
@@ -2183,11 +2183,11 @@ msgstr ""
 "određuje koje dugme miša izvršava naredbu „Naprijed“ unutar preglednika. "
 "Moguće su vrijednosti od 6 do 14."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:23
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:23
 msgid "Mouse button to activate the \"Back\" command in browser window"
 msgstr "Dugme miša za radnju „Nazad“ u pregledniku"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:24
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:24
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Back\" command in a browser window. "
@@ -2197,11 +2197,11 @@ msgstr ""
 "određuje koje dugme miša izvršava naredbu „Nazad“ unutar preglednika. Moguće "
 "su vrijednosti od 6 do 14."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:25
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:25
 msgid "When to show thumbnails of files"
 msgstr "Kada prikazati sličice datoteka"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:26
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:26
 msgid ""
 "Speed tradeoff for when to show a file as a thumbnail. If set to \"always\" "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -2216,11 +2216,11 @@ msgstr ""
 "koristi se opšta ikonica. Uprkos onome što predlaže naziv, ovo se "
 "primjenjuje na bilo koju vrstu datoteke."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:27
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:27
 msgid "Maximum image size for thumbnailing"
 msgstr "Maksimalna veličina slike za umanjivanje"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:28
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:28
 msgid ""
 "Images over this size (in bytes) won't be thumbnailed. The purpose of this "
 "setting is to avoid thumbnailing large images that may take a long time to "
@@ -2230,11 +2230,11 @@ msgstr ""
 "opcije je da se izbjegne umanjivanje velikih slika što može uzeti puno "
 "vremena ili memorije."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:29
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:29
 msgid "Show folders first in windows"
 msgstr "Prikaži prvo direktorije u prozorima"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:30
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:30
 msgid ""
 "If set to true, then Nautilus shows folders prior to showing files in the "
 "icon and list views."
@@ -2242,11 +2242,11 @@ msgstr ""
 "Ukoliko je postavljeno, Nautilus će prikazati direktorije prije prikazivanja "
 "datoteka u tekstualnom i ikonskom pogledu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:31
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:31
 msgid "Default sort order"
 msgstr "Uobičajeni redoslijed sortiranja"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:32
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:32
 msgid ""
 "The default sort-order for items in the icon view. Possible values are \"name"
 "\", \"size\", \"type\" and \"mtime\"."
@@ -2254,11 +2254,11 @@ msgstr ""
 "Osnovni poredak za stavke u pregledu ikonicama. Dozvoljene vrijuednosti su: "
 "„name“, „size“, „type“ i „mtime“."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:33
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:33
 msgid "Reverse sort order in new windows"
 msgstr "Obrni redoslijed sortiranja u novim prozorima"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:34
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:34
 msgid ""
 "If true, files in new windows will be sorted in reverse order. ie, if sorted "
 "by name, then instead of sorting the files from \"a\" to \"z\", they will be "
@@ -2271,11 +2271,11 @@ msgstr ""
 "sortirane prema veličini onda će biti poredane od najmanje do najveće "
 "umjesto od najveće do najmanje."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:35
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:35
 msgid "Default folder viewer"
 msgstr "Uobičajeni preglednik direktorija"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:36
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:36
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
 "another view for that particular folder. Possible values are \"list-view\", "
@@ -2285,11 +2285,11 @@ msgstr ""
 "neki drugi pogled za taj direktorij. Dozvoljene vrijednosti su „list-view“ i "
 "„icon-view“."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:37
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:37
 msgid "Whether to show hidden files"
 msgstr "Da li prikazati skrivene datoteke"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:38
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:38
 msgid ""
 "This key is deprecated and ignored. The \"show-hidden\" key from \"org.gtk."
 "Settings.FileChooser\" is now used instead."
@@ -2297,11 +2297,11 @@ msgstr ""
 "Ovaj ključ je zastario i zanemaren. Sada se koristi ključ „show-"
 "hidden“ (prikaži skrivene) iz „org.gtk.Settings.FileChooser“ umjesto njega."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:39
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:39
 msgid "Bulk rename utility"
 msgstr "Alat za grupno preimenovanje"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:40
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:40
 msgid ""
 "If set, Nautilus will append URIs of selected files and treat the result as "
 "a command line for bulk renaming. Bulk rename applications can register "
@@ -2316,11 +2316,11 @@ msgstr ""
 "Ako izvršno ime nije podešeno na punu putanju, biće potraženo u putanji "
 "pretrage."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:41
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:41
 msgid "List of possible captions on icons"
 msgstr "Lista mogućih naslova ikona."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:42
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:42
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -2333,19 +2333,19 @@ msgstr ""
 "„owner“ (vlasnik), „group“ (grupa), „permissions“ (dozvole) i "
 "„mime_type“ (mime vrsta)."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:43
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:43
 msgid "Default icon zoom level"
 msgstr "Uobičajena veličina ikona"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:44
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:44
 msgid "Default zoom level used by the icon view."
 msgstr "Uobičajeno uvećanje koje koristi ikonski pogled."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:45
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:45
 msgid "Default Thumbnail Icon Size"
 msgstr "Podrazumijevana veličina malih prikaza"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:46
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:46
 msgid ""
 "The default size of an icon for a thumbnail in the icon view when using "
 "NAUTILUS_ICON_SIZE_SMALL size."
@@ -2353,11 +2353,11 @@ msgstr ""
 "Podrazumijevana veličina malog prikaza pri pregledu ikona kada se koristi "
 "NAUTILUS_ICON_SIZE_SMALL veličina. "
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:47
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:47
 msgid "Text Ellipsis Limit"
 msgstr "Skraćivanje teksta"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:48
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:48
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
 "ellipses, depending on the zoom level. Each of the list entries is of the "
@@ -2387,54 +2387,54 @@ msgstr ""
 "zumiranje \"manje \". Ne skratiti imena datoteka za ostale nivoe zumiranja. "
 "Dostupni nivoi zumiranja: mali, standardni, veliki"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:49
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:49
 msgid "Default list zoom level"
 msgstr "Uobičajeno uvećanje liste"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:50
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:50
 msgid "Default zoom level used by the list view."
 msgstr "Uobičajeno uvećanje koje koristi tekstualni pogled."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:51
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:51
 msgid "Default list of columns visible in the list view"
 msgstr "Uobičajena lista vidljivih kolona u tekstualnom pogledu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:52
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:52
 msgid "Default list of columns visible in the list view."
 msgstr "Uobičajena lista vidljivih kolona u tekstualnom pogledu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:53
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:53
 msgid "Default column order in the list view"
 msgstr "Uobičajeni raspored kolona u tekstualnom pogledu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:54
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:54
 msgid "Default column order in the list view."
 msgstr "Uobičajeni raspored kolona u tekstualnom pogledu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:55
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:55
 msgid "Use tree view"
 msgstr "Koristi pregled stablom"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:56
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:56
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat list"
 msgstr ""
 "Da li treba biti korišteno stablo za kretanje spiskom pregleda umjesto "
 "običnog spiska"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:57
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:57
 msgid "Desktop font"
 msgstr "Font za desktop"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:58
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:58
 msgid "The font description used for the icons on the desktop."
 msgstr "Opis fonta koji će se koristiti za ikone na desktopu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:59
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:59
 msgid "Home icon visible on desktop"
 msgstr "Ikona početnog direktorija je vidljiva na desktopu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:60
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:60
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
@@ -2442,11 +2442,11 @@ msgstr ""
 "Ukoliko je postavljeno, ikona sa linkom do početnog direktorija će biti "
 "postavljena na desktop."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:61
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:61
 msgid "Trash icon visible on desktop"
 msgstr "Ikona za smeće je vidljiva na desktopu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:62
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:62
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
@@ -2454,11 +2454,11 @@ msgstr ""
 "Ukoliko je postavljeno, ikona sa linkom do smeća će biti postavljena na "
 "desktop."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:63
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:63
 msgid "Show mounted volumes on the desktop"
 msgstr "Pokaži montirane diskove na desktopu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:64
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:64
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
@@ -2466,11 +2466,11 @@ msgstr ""
 "Ukoliko je postavljeno, ikone sa linkovima do montiranih diskova će biti "
 "postavljene na desktop."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:65
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:65
 msgid "Network Servers icon visible on the desktop"
 msgstr "Ikona mrežnih mjesta je prikazana na radnoj površini"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:66
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:66
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
@@ -2478,11 +2478,11 @@ msgstr ""
 "Ukoliko je ovo postavljeno, ikona koja ukazuje na mrežna mjesta će biti "
 "stavljena na radnu površinu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:67
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:67
 msgid "Desktop home icon name"
 msgstr "Ime ikone početnog direktorija na desktopu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:68
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:68
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
@@ -2490,11 +2490,11 @@ msgstr ""
 "Ovo ime može biti postavljeno ako želite korisničko ime za ikonu za početni "
 "direktorij na desktopu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:69
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:69
 msgid "Desktop trash icon name"
 msgstr "Ime ikone smeća"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:70
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:70
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
@@ -2502,11 +2502,11 @@ msgstr ""
 "Ovo ime može biti postavljeno ako želite korisničko ime za ikonu za smeće na "
 "desktopu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:71
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:71
 msgid "Network servers icon name"
 msgstr "Ime ikone za mrežne servere"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:72
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:72
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -2514,7 +2514,7 @@ msgstr ""
 "Ovo ime se može postaviti ukoliko želite prilagođeno ime za ikonu mrežnih "
 "servera na radnoj površi."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:73
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:73
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -2525,11 +2525,11 @@ msgstr ""
 "preklapaju na radnoj površi. Ako je broj veći od 0 imena neće preći zadati "
 "broj linija, a ako je broj 0 ili manje neće postojati limit na broj linija."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:74
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:74
 msgid "Fade the background on change"
 msgstr "Pretapa pozadinu prilikom izmjene"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:75
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:75
 msgid ""
 "If set to true, then Nautilus will use a fade effect to change the desktop "
 "background."
@@ -2537,48 +2537,48 @@ msgstr ""
 "Ukoliko je postavljeno na „true“, Nautilus će koristiti blagi prijelaz pri "
 "promjeni pozadina radne površi."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:76
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:76
 msgid "The geometry string for a navigation window."
 msgstr "Niz sa veličinom upravljačkog prozora."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:77
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:77
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
 msgstr "Niz koji sadrži sačuvanu veličinu i koordinate upravljačkih prozora."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:78
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:78
 msgid "Whether the navigation window should be maximized."
 msgstr "Da li da upravljački prozor bude podrazumijevano umanjen."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:79
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:79
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Da li da upravljački prozor bude podrazumijevano uvećan."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:80
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:80
 msgid "Width of the side pane"
 msgstr "Širina bočnog panela"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:81
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:81
 msgid "The default width of the side pane in new windows."
 msgstr "Uobičajena širina bočnog panela u novim prozorima."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:82
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:82
 msgid "Show location bar in new windows"
 msgstr "Prikaži traku s lokacijom u novim prozorima"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:83
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:83
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""
 "Ukoliko je postavljeno, u novootvorenim prozorima će biti vidljiva traka s "
 "lokacijom."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:84
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:84
 msgid "Show side pane in new windows"
 msgstr "Prikaži bočni panel u novim prozorima"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:85
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:85
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr "Ukoliko je postavljeno, novootvoreni prozori će imati bočne panele."
 

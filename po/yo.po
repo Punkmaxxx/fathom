@@ -2097,35 +2097,35 @@ msgstr "_Sáfà:"
 msgid "Unable to complete the requested search"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:1
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:1
 #, fuzzy
 msgid "Where to position newly open tabs in browser windows."
 msgstr "Ìgbà gbogbo ló máa ń sí nínú àwọn fèrèsé awáròyìn"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:2
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:2
 msgid ""
 "If set to \"after-current-tab\", then new tabs are inserted after the "
 "current tab. If set to \"end\", then new tabs are appended to the end of the "
 "tab list."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:3
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:3
 msgid "Always use the location entry, instead of the pathbar"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:4
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:4
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:5
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:5
 #, fuzzy
 msgid "Whether to ask for confirmation when deleting files, or emptying Trash"
 msgstr ""
 "Bóyà ká bèrè fún ìdánilójú nígbà tí a bá ń gbé àwọn fáìlì lọ sí inú pàǹtì"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:6
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:6
 #, fuzzy
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
@@ -2134,11 +2134,11 @@ msgstr ""
 "Tí a bá gbekalẹ̀ sí òótọ́, a jẹ́ pé Nautilus máa bèrè fún ìdánilójú nígbà tí o "
 "gbìyànjú láti fi àwọn fáìlì sínú pàǹtí."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:7
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:7
 msgid "Whether to enable immediate deletion"
 msgstr "Bóyá ká mú ìpajẹ wáyé kíákíá ni"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:8
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:8
 msgid ""
 "If set to true, then Nautilus will have a feature allowing you to delete a "
 "file immediately and in-place, instead of moving it to the trash. This "
@@ -2148,11 +2148,11 @@ msgstr ""
 "gbà ẹ́ láti pa fáìlì jẹ kíákíá dípò gbígbe lọ sí inú pàǹtí. Àbùdá yìí lè ní "
 "ewu, kí o fẹ̀sọ̀ ṣe."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:9
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:9
 msgid "When to show number of items in a folder"
 msgstr "Ìgbà tí a ó fi oye àwọn wúnrẹ̀n inú fódà hàn"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:10
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:10
 #, fuzzy
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
@@ -2166,11 +2166,11 @@ msgstr ""
 "á kàn máa fi àwọn kíkà fún àwọn ètò-fáìlì agbègbè hàn. Tí a bá gbekalẹ̀ sí "
 "\"láéláé\" má ṣèyọnu láti ṣírò àwọn kíkà wúnrẹ̀n."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:11
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:11
 msgid "Type of click used to launch/open files"
 msgstr "Irúfẹ́ ìtẹ̀ tí à ń lò láti fi àwọn fáìlì lọ́lẹ̀/ṣi"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:12
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:12
 msgid ""
 "Possible values are \"single\" to launch files on a single click, or \"double"
 "\" to launch them on a double click."
@@ -2178,11 +2178,11 @@ msgstr ""
 "Àwọn fálù tó lè jẹ́ ni \"ẹyọ kan\" láti fi àwọn fáìlì lórí ìtẹ̀ kan lọ́lẹ̀ tàbí "
 "\"méjì\" láti fi wọn lọ́lẹ̀ lórí ìtẹ̀ méjì."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:13
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:13
 msgid "What to do with executable text files when activated"
 msgstr "Ohun tí a ó ṣe pẹ̀lú àwọn fáìlì àyọkà tó lè ṣiṣẹ́ nígbà tí a bá mu ṣiṣẹ́"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:14
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:14
 msgid ""
 "What to do with executable text files when they are activated (single or "
 "double clicked). Possible values are \"launch\" to launch them as programs, "
@@ -2194,56 +2194,56 @@ msgstr ""
 "lọ́lẹ̀ gẹ́gẹ́ bí àwọn àtòjọ-ètò, \"bèrè\" láti bèrè ohun tó yẹ ká ṣe nípasẹ̀ "
 "onísọ̀rọ̀gbèsì àti \"ìṣàfihàn\" láti ṣàfihàn wọn gẹ́gẹ́ bí àwọn fáìlì àyọkà."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:15
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:15
 msgid "Show the package installer for unknown mime types"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:16
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:16
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown mime "
 "type is opened, in order to search for an application to handle it."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:17
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:17
 #, fuzzy
 msgid "Use extra mouse button events in Nautilus' browser window"
 msgstr "Ìgbà gbogbo ló máa ń sí nínú àwọn fèrèsé awáròyìn"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:18
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:18
 msgid ""
 "For users with mice that have \"Forward\" and \"Back\" buttons, this key "
 "will determine if any action is taken inside of Nautilus when either is "
 "pressed."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:19
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:19
 msgid "Mouse button to activate the \"Forward\" command in browser window"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:20
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:20
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Forward\" command in a browser window. "
 "Possible values range between 6 and 14."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:21
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:21
 msgid "Mouse button to activate the \"Back\" command in browser window"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:22
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:22
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Back\" command in a browser window. "
 "Possible values range between 6 and 14."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:23
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:23
 #, fuzzy
 msgid "When to show thumbnails of files"
 msgstr "Ìgbà tí a ó fi àwọn àpẹẹrẹ ojú-ìwé rébété àwọn fáìlì àwòrán hàn"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:24
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:24
 #, fuzzy
 msgid ""
 "Speed tradeoff for when to show a file as a thumbnail. If set to \"always\" "
@@ -2259,11 +2259,11 @@ msgstr ""
 "àwọn ètò-fáìlì agbègbè. Tí a bá gbekalẹ̀ sí \"láéláé\" má ṣèyọnu láti ṣàpẹẹrẹ "
 "àwọn àwòrán sí ojú-ìwé rébété kàn lo áíkànnù oníbàátan."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:25
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:25
 msgid "Maximum image size for thumbnailing"
 msgstr "Ìwọ̀n àwòrán tó ga jù fún ìṣàpẹẹrẹ ojú-ìwé rébété"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:26
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:26
 msgid ""
 "Images over this size (in bytes) won't be thumbnailed. The purpose of this "
 "setting is to avoid thumbnailing large images that may take a long time to "
@@ -2273,11 +2273,11 @@ msgstr ""
 "ikin kọ̀ǹpútà) yìí. Ìdí pàtàkí ààtò yìí ni láti dẹ́kun ìṣàpẹẹrẹ ojú-ìwé rébété "
 "àwọn àwòrán ńlá tó lè gba àkíkò púpọ̀ láti kìí tàbí lo ọpọlọ kọ̀ǹpútà púpọ."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:27
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:27
 msgid "Show folders first in windows"
 msgstr "Àwọn fódà ni ki o kọ́kọ́ fihàn nínú àwọn fèrèsé"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:28
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:28
 msgid ""
 "If set to true, then Nautilus shows folders prior to showing files in the "
 "icon and list views."
@@ -2285,11 +2285,11 @@ msgstr ""
 "Tí a bá gbekalẹ̀ sí òótọ́,a jẹ́ pé Nautilus máa fi àwọn fódà hàn ṣíwájú fífi "
 "àwọn fáìlì inú áíkànnù àti àwọn òye àtòjọ hàn."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:29
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:29
 msgid "Default sort order"
 msgstr "Ètò ì̀ṣààtò ìpéwọ̀n"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:30
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:30
 #, fuzzy
 msgid ""
 "The default sort-order for items in the icon view. Possible values are \"name"
@@ -2298,11 +2298,11 @@ msgstr ""
 "Ètò-ìṣàtò ìpéwọ̀n fún àwọn wúnrẹ̀n nínú òye àtòjọ. Àwọn fálù tó lè jẹ́ ni "
 "\"orúkọ\", \"ìwọ̀n\", \"irúfẹ́\" àti \"déètì_àtúntò\"."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:31
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:31
 msgid "Reverse sort order in new windows"
 msgstr "Dá ìṣàtò   inú àwọn fèrèsé tuntun pada"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:32
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:32
 msgid ""
 "If true, files in new windows will be sorted in reverse order. ie, if sorted "
 "by name, then instead of sorting the files from \"a\" to \"z\", they will be "
@@ -2314,11 +2314,11 @@ msgstr ""
 "dé \"z\" a óò ṣeé láti \"z\" dé \"a\"; tí a bá ṣeé nípa ìwọ̀n, dípò kó jẹ́ "
 "aláfikún díndínkù ni yóò jẹ́."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:33
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:33
 msgid "Default folder viewer"
 msgstr "Awòye fódà ìpéwọ̀n"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:34
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:34
 #, fuzzy
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
@@ -2329,21 +2329,21 @@ msgstr ""
 "òye mìíràn fún fódà yẹn. Àwọn fálù tó lè jẹ́ ni \"òye_àtòjọ\" àti "
 "\"òye_áíkànnù\"."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:35
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:35
 msgid "Whether to show hidden files"
 msgstr "Bóyà ká fi a[wọn fáìlì tó farapamọ́ hàn"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:36
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:36
 msgid ""
 "This key is deprecated and ignored. The \"show-hidden\" key from \"org.gtk."
 "Settings.FileChooser\" is now used instead."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:37
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:37
 msgid "Bulk rename utility"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:38
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:38
 msgid ""
 "If set, Nautilus will append URIs of selected files and treat the result as "
 "a command line for bulk renaming. Bulk rename applications can register "
@@ -2352,11 +2352,11 @@ msgid ""
 "is not set to a full path, it will be searched for in the search path."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:39
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:39
 msgid "List of possible captions on icons"
 msgstr "Àtòjọ àwọn àkọlé tó lè wà lórí àwọn áíkànnù"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:40
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:40
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -2364,29 +2364,29 @@ msgid ""
 "\"permissions\", and \"mime_type\"."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:41
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:41
 msgid "Default icon zoom level"
 msgstr "Ìpele ìfẹ áíkànnù ìpéwọ̀n"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:42
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:42
 msgid "Default zoom level used by the icon view."
 msgstr "Ìpele ìfẹ ìpéwọ̀n tí òye áíkànnù lò"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:43
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:43
 #, fuzzy
 msgid "Default Thumbnail Icon Size"
 msgstr "Ìpele ìfẹ áíkànnù ìpéwọ̀n"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:44
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:44
 #, fuzzy
 msgid "The default size of an icon for a thumbnail in the icon view."
 msgstr "Àtòjọ ìpéwọ̀n àwọn kọ́lọ̀mù tí a lè rí nínú òye àtòjọ."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:45
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:45
 msgid "Text Ellipsis Limit"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:47
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:47
 #, no-c-format
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
@@ -2405,53 +2405,53 @@ msgid ""
 "larger (200%), largest (400%)"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:48
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:48
 msgid "Default list zoom level"
 msgstr "Ìpele ìfẹ àtòjọ ìpéwọ̀n"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:49
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:49
 msgid "Default zoom level used by the list view."
 msgstr "Ìpele ìfẹ ìpéwọ̀n tí òye áíkànnù lò."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:50
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:50
 msgid "Default list of columns visible in the list view"
 msgstr "Àtòjọ ìpéwọ̀n àwọn kọ́lọ̀mù tí a lè rí nínú òye àtòjọ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:51
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:51
 msgid "Default list of columns visible in the list view."
 msgstr "Àtòjọ ìpéwọ̀n àwọn kọ́lọ̀mù tí a lè rí nínú òye àtòjọ."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:52
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:52
 msgid "Default column order in the list view"
 msgstr "Ètò kọ́lọ̀mù ìpéwọ̀n inú òye àtòjọ náà"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:53
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:53
 msgid "Default column order in the list view."
 msgstr "Ètò kọ́lọ̀mù ìpéwọ̀n inú òye àtòjọ náà."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:54
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:54
 #, fuzzy
 msgid "Use tree view"
 msgstr "Òye Àyọkà:"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:55
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:55
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat list"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:56
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:56
 msgid "Desktop font"
 msgstr "Ìrísí-lẹ́tà ojú-iṣẹ́"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:57
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:57
 msgid "The font description used for the icons on the desktop."
 msgstr "Àpèjúwe ìrísí-lẹ́tà tí a lò fún àwọn áíkànnù lórí ojú-iṣẹ́."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:58
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:58
 msgid "Home icon visible on desktop"
 msgstr "Áíkànnù ilé tí a lè rí lórí ojú-iṣẹ́"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:59
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:59
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
@@ -2459,11 +2459,11 @@ msgstr ""
 "Tí a bá gbé èyí kalẹ̀ sí òótọ́,a óò gbé áíkànnù tóńlíǹkì sí fódà ilé lórí ojú-"
 "iṣẹ́ náà."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:60
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:60
 msgid "Trash icon visible on desktop"
 msgstr "Áíkànnù pàǹtí ṣeé rí lórí ojú-iṣẹ́"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:61
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:61
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
@@ -2471,11 +2471,11 @@ msgstr ""
 "Tí a bá gbé èyí kalẹ̀ sí òótọ́,a óò gbé áíkànnù tó ń líǹkì sí pàǹtí lórí ojú-"
 "iṣẹ́ náà."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:62
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:62
 msgid "Show mounted volumes on the desktop"
 msgstr "Fi àwọn ìgbóhuǹsókè-sódò tí a fi lọ́lẹ̀ lórí ojú-iṣẹ́ hàn"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:63
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:63
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
@@ -2483,12 +2483,12 @@ msgstr ""
 "Tí a bá gbé èyí kalẹ̀ sí òótọ́,a óò gbé àwọn áíkànnù tó ń líǹkì sí àwọn "
 "ìgbóhùnsókè-sódò tí a fi lọ́lẹ̀ lórí ojú-iṣẹ́ náà."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:64
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:64
 #, fuzzy
 msgid "Network Servers icon visible on the desktop"
 msgstr "Áíkànnù ilé tí a lè rí lórí ojú-iṣẹ́"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:65
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:65
 #, fuzzy
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
@@ -2497,11 +2497,11 @@ msgstr ""
 "Tí a bá gbé èyí kalẹ̀ sí òótọ́,a óò gbé áíkànnù tó ń líǹkì sí pàǹtí lórí ojú-"
 "iṣẹ́ náà."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:66
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:66
 msgid "Desktop home icon name"
 msgstr "Orúkọ áíkànnù ilé ojú-iṣẹ́"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:67
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:67
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
@@ -2509,11 +2509,11 @@ msgstr ""
 "A lè ṣàgbékalẹ̀ orúkọ yìí, tí o bá fẹ́ àkànṣe orúkọ fún áíkànnù ilé náà lórí "
 "ojú-iṣẹ́."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:68
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:68
 msgid "Desktop trash icon name"
 msgstr "Orúkọ áíkànnù pàǹtí ojú-iṣẹ́"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:69
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:69
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
@@ -2521,12 +2521,12 @@ msgstr ""
 "A lè ṣàgbékalẹ̀ orúkọ yìí tí o bá fẹ́ àkànṣe orúkọ fún áíkànnù pàǹtí náà lórí "
 "ojú-iṣẹ́."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:70
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:70
 #, fuzzy
 msgid "Network servers icon name"
 msgstr "Àwọn Sáfà Alátagbà"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:71
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:71
 #, fuzzy
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
@@ -2535,7 +2535,7 @@ msgstr ""
 "A lè ṣàgbékalẹ̀ orúkọ yìí tí o bá fẹ́ àkànṣe orúkọ fún áíkànnù pàǹtí náà lórí "
 "ojú-iṣẹ́."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:72
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:72
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -2543,11 +2543,11 @@ msgid ""
 "limit is imposed on the number of displayed lines."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:73
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:73
 msgid "Fade the background on change"
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:74
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:74
 #, fuzzy
 msgid ""
 "If set to true, then Nautilus will use a fade effect to change the desktop "
@@ -2556,48 +2556,48 @@ msgstr ""
 "Tí a bá gbekalẹ̀ sí òótọ́, a jẹ́ pé Nautilus máa ya àwọn áíkànnù náà sórí ojú-"
 "iṣẹ́ náà."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:75
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:75
 #, fuzzy
 msgid "The geometry string for a navigation window."
 msgstr "Ṣí wúnrẹ̀n kọ̀ọọkan tí a yàn nínú fèrèsé ìtọpa"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:76
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:76
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:77
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:77
 msgid "Whether the navigation window should be maximized."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:78
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:78
 msgid "Whether the navigation window should be maximized by default."
 msgstr ""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:79
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:79
 msgid "Width of the side pane"
 msgstr "Ìfẹ̀sí péènì ẹ̀gbẹ́"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:80
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:80
 msgid "The default width of the side pane in new windows."
 msgstr "Ìfẹ̀sí ìpéwọ̀n péènì ẹ̀gbẹ́ nínú àwọn fèrèsé tuntun."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:81
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:81
 msgid "Show location bar in new windows"
 msgstr "Fi áká ààyè hàn nínú àwọn fèrèsé tuntun"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:82
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:82
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""
 "Tí a bá gbekalẹ̀ sí òótọ́, a óò lè rí àká ààyè àwọn fèrèsé tuntun tí a ṣẹ̀ ṣí."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:83
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:83
 msgid "Show side pane in new windows"
 msgstr "Fi péènì ẹ̀gbẹ́ hàn nínú àwọn fèrèsé tuntun"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:84
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:84
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr ""
 "Tí a bá gbekalẹ̀ sí òótọ́, a óò lè rí péènì ẹ̀gbẹ́ àwọn fèrèsé tuntun tí a ṣẹ̀ ṣí."

@@ -120,12 +120,12 @@ msgstr "ফোল্ডার;পরিচালক;এক্সপ্লোর;
 msgid "New Window"
 msgstr "নতুন উইন্ডো"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 #| msgid "Where to position newly open tabs in browser windows."
 msgid "Where to position newly open tabs in browser windows"
 msgstr "ব্রাউজার উইন্ডোতে নতুন খোলা ট্যাবগুলি কোথায় অবস্থান করতে পারে"
 
-#: data/org.gnome.nautilus.gschema.xml:84
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:84
 #| msgid ""
 #| "If set to \"after-current-tab\", then new tabs are inserted after the "
 #| "current tab. If set to \"end\", then new tabs are appended to the end of "
@@ -138,11 +138,11 @@ msgstr ""
 "সন্নিবেশ করা হবে। যদি \"end\" এ সেট করা থাকে, তবে নতুন ট্যাবগুলি ট্যাব তালিকার "
 "শেষের সাথে যুক্ত হবে।"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "পাথ-বারের বদলে সর্বদা অবস্থানের এন্ট্রি ব্যবহার করা হবে"
 
-#: data/org.gnome.nautilus.gschema.xml:89
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:89
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
@@ -150,7 +150,7 @@ msgstr ""
 "মান সত্য (true) হলে পাথ নির্দেশক বারের পরিবর্তে Nautilus ব্রাউজার উইন্ডোর "
 "অবস্থানসূচক টুলবারের মধ্যে সর্বদা টেক্সট ইনপুট প্রয়োগ করা হবে।"
 
-#: data/org.gnome.nautilus.gschema.xml:104
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:104
 #| msgid ""
 #| "If set to true, then Nautilus will ask for confirmation when you attempt "
 #| "to delete files, or empty the Trash."
@@ -161,7 +161,7 @@ msgstr ""
 "যদি এটিতে সত্য হিসাবে সেট করা থাকে, তারপরে নটিলাস ট্র্যাশকে বাইপাস করতে একটি "
 "স্থায়ীভাবে প্রসঙ্গে মেনু আইটেম দেখায়।"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 #| msgid ""
 #| "If set to true, then Nautilus will ask for confirmation when you attempt "
 #| "to delete files, or empty the Trash."
@@ -172,7 +172,7 @@ msgstr ""
 "যদি সত্য হিসাবে সেট করা থাকে, তাহলে নটিলাস অনুলিপি করা বা নির্বাচিত ফাইলগুলি "
 "থেকে লিঙ্ক তৈরি করতে প্রসঙ্গ মেনু আইটেমগুলি দেখায়"
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 #| msgid ""
 #| "Whether to ask for confirmation when deleting files, or emptying Trash"
 msgid ""
@@ -180,7 +180,7 @@ msgid ""
 msgstr ""
 "ফাইল মোছার সময় বা ট্র্যাশ ফাঁকা করার সময় নিশ্চিতকরণের জন্য জিজ্ঞাসা করা হবে কিনা"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
 "delete files, or empty the Trash."
@@ -188,11 +188,11 @@ msgstr ""
 "মান সত্য (true) হলে, আবর্জনার বাক্সে ফাইল সরানোর সময় ও আবর্জনার বাক্স ফাঁকা করার "
 "পূর্বে Nautilus দ্বারা নিশ্চিত করা হবে।"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid "When to show number of items in a folder"
 msgstr "ফোল্ডারে উপস্থিত বস্তুর সংখ্যা কখন প্রদর্শন করা হবে"
 
-#: data/org.gnome.nautilus.gschema.xml:120
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:120
 #| msgid ""
 #| "Speed tradeoff for when to show the number of items in a folder. If set "
 #| "to \"always\" then always show item counts, even if the folder is on a "
@@ -210,11 +210,11 @@ msgstr ""
 "\"শুধুমাত্র-স্থানীয়\" সেট করা থাকলে, স্থানীয় ফাইল সিস্টেমের গণনা দেখান। \"কখনও নয়"
 "\" এ সেট করা থাকলে, আইটেমের গণনা কখনই বিবেচনা করবেন না।"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid "Type of click used to launch/open files"
 msgstr "ফাইল আরম্ভ করতে/খুলতে ব্যবহৃত ক্লিকের পদ্ধতি"
 
-#: data/org.gnome.nautilus.gschema.xml:125
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:125
 #| msgid ""
 #| "Possible values are \"single\" to launch files on a single click, or "
 #| "\"double\" to launch them on a double click."
@@ -226,11 +226,11 @@ msgstr ""
 "\" (দুইবার) অর্থাৎ দুইবার ক্লিক করে ফাইল খোলা হবে।"
 
 # FIXME
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid "What to do with executable text files when activated"
 msgstr "এক্সিকিউটেবল টেক্সট ফাইলে ক্লিক করা হলে কি করা হবে"
 
-#: data/org.gnome.nautilus.gschema.xml:130
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:130
 #| msgid ""
 #| "What to do with executable text files when they are activated (single or "
 #| "double clicked). Possible values are \"launch\" to launch them as "
@@ -247,12 +247,12 @@ msgstr ""
 "সঞ্চালনযোগ্য কর্মের জিজ্ঞাসার জন্য \"ask\" (জিজ্ঞাসা), ও টেক্সট ফাইলরূপে এইগুলি "
 "প্রদর্শনের জন্য \"display\" (প্রদর্শন)।"
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 #| msgid "Show the package installer for unknown mime types"
 msgid "Show the package installer for unknown MIME types"
 msgstr "অজানা MIME ধরণের জন্য প্যাকেজ ইনস্টলারটি দেখান"
 
-#: data/org.gnome.nautilus.gschema.xml:135
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:135
 #| msgid ""
 #| "Whether to show the user a package installer dialog in case an unknown "
 #| "mime type is opened, in order to search for an application to handle it."
@@ -263,12 +263,12 @@ msgstr ""
 "কোনও অ্যাপ্লিকেশন পরিচালনা করার জন্য এটি অনুসন্ধান করার জন্য কোনও অজানা এমআইএমআই "
 "টাইপ খোলা থাকলে ব্যবহারকারীকে প্যাকেজ ইনস্টলার ডায়ালগ প্রদর্শন করা যায় কিনা।"
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 #| msgid "Use extra mouse button events in Nautilus' browser window"
 msgid "Use extra mouse button events in Nautilus’ browser window"
 msgstr "নটিলাসের ব্রাউজার উইন্ডোতে অতিরিক্ত মাউস বোতাম ইভেন্টগুলি ব্যবহার করুন"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 #| msgid ""
 #| "For users with mice that have \"Forward\" and \"Back\" buttons, this key "
 #| "will determine if any action is taken inside of Nautilus when either is "
@@ -281,13 +281,13 @@ msgstr ""
 "এই কীটি চাপবে যখন নটিলাসের অভ্যন্তরে কোনও পদক্ষেপ নেওয়া হয়েছে কিনা তা নির্ধারণ "
 "করবে।"
 
-#: data/org.gnome.nautilus.gschema.xml:144
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:144
 #| msgid "Mouse button to activate the \"Forward\" command in browser window"
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr ""
 "ব্রাউজার উইন্ডোর মধ্যে \"Forward\" (পরবর্তী) কমান্ড সক্রিয় করার জন্য মাউস বাটন"
 
-#: data/org.gnome.nautilus.gschema.xml:145
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:145
 #| msgid ""
 #| "For users with mice that have buttons for \"Forward\" and \"Back\", this "
 #| "key will set which button activates the \"Forward\" command in a browser "
@@ -301,12 +301,12 @@ msgstr ""
 "সেট করবে যা কোন ব্রাউজার উইন্ডোয়ের \"Forward\" কমান্ডটি সক্রিয় করে। সম্ভাব্য "
 "মানগুলি ৬ থেকে ১৪ এর মধ্যে থাকে।"
 
-#: data/org.gnome.nautilus.gschema.xml:149
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:149
 #| msgid "Mouse button to activate the \"Back\" command in browser window"
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "ব্রাউজার উইন্ডোর মধ্যে \"Back\" (পূর্ববর্তী) কমান্ড সক্রিয় করার জন্য মাউস বাটন"
 
-#: data/org.gnome.nautilus.gschema.xml:150
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:150
 #| msgid ""
 #| "For users with mice that have buttons for \"Forward\" and \"Back\", this "
 #| "key will set which button activates the \"Back\" command in a browser "
@@ -320,11 +320,11 @@ msgstr ""
 "সেট করবে যা কোন ব্রাউজার উইন্ডোয়ের  \"Back\" কমান্ডটি সক্রিয় করে। সম্ভাব্য মানগুলি "
 "৬ থেকে ১৪ এর মধ্যে থাকে।"
 
-#: data/org.gnome.nautilus.gschema.xml:155
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:155
 msgid "When to show thumbnails of files"
 msgstr "ফাইলগুলির থাম্বনেইল কখন দেখানো হবে"
 
-#: data/org.gnome.nautilus.gschema.xml:156
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:156
 #| msgid ""
 #| "Speed tradeoff for when to show a file as a thumbnail. If set to \"always"
 #| "\" then always thumbnail, even if the folder is on a remote server. If "
@@ -346,11 +346,11 @@ msgstr ""
 "শুধু এক সাধারণ আইকন ব্যবহার করুন। নাম যাই নির্দেশ করুক না কেন, এটি যেকোনো "
 "পূর্বরূপযোগ্য ফাইল ধরনের ক্ষেত্রে প্রযোজ্য হয়।"
 
-#: data/org.gnome.nautilus.gschema.xml:161
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:161
 msgid "Maximum image size for thumbnailing"
 msgstr "ছবির থাম্ব-নেইল নির্মাণের সর্বোচ্চ মাপ"
 
-#: data/org.gnome.nautilus.gschema.xml:162
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:162
 #| msgid ""
 #| "Images over this size (in bytes) won't be thumbnailed. The purpose of "
 #| "this setting is to avoid thumbnailing large images that may take a long "
@@ -364,11 +364,11 @@ msgstr ""
 "বৃহত্তর চিত্রগুলিকে থাম্বনেইলিং এড়ানো এড়ানো যা প্রচুর মেমরি লোড করতে বা ব্যবহার করতে "
 "দীর্ঘ সময় নিতে পারে।"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid "Default sort order"
 msgstr "ডিফল্ট অবস্থায় ব্যবহৃত ক্রমবিন্যাস"
 
-#: data/org.gnome.nautilus.gschema.xml:170
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:170
 #| msgid ""
 #| "The default sort-order for items in the icon view. Possible values are "
 #| "\"name\", \"size\", \"type\" and \"mtime\"."
@@ -379,11 +379,11 @@ msgstr ""
 "আইকন ভিউতে আইটেমগুলির জন্য ডিফল্ট সাজানোর ক্রম। সম্ভাব্য মানগুলি হ'ল \"নাম\", \"আকার"
 "\", \"প্রকার\", \"mtime\", \"atime\" এবং \"তারাচিহ্নিত\"।"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid "Reverse sort order in new windows"
 msgstr "নতুন উইন্ডোতে বিপরীত দিশায় ক্রমবিন্যাস করা হবে"
 
-#: data/org.gnome.nautilus.gschema.xml:175
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:175
 #| msgid ""
 #| "If true, files in new windows will be sorted in reverse order. ie, if "
 #| "sorted by name, then instead of sorting the files from \"a\" to \"z\", "
@@ -400,11 +400,11 @@ msgstr ""
 "প্রয়োগ করা হবে; মাপ অনুসারে সাজানো হলে বড় থেকে ছোট মাপের পরিবর্তে ছোট থেকে বড় "
 "মাপে সাজানো হবে।"
 
-#: data/org.gnome.nautilus.gschema.xml:185
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:185
 msgid "Default folder viewer"
 msgstr "ডিফল্ট ফোল্ডার প্রদর্শন ব্যবস্থা"
 
-#: data/org.gnome.nautilus.gschema.xml:186
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:186
 #| msgid ""
 #| "When a folder is visited this viewer is used unless you have selected "
 #| "another view for that particular folder. Possible values are \"list-view"
@@ -418,11 +418,11 @@ msgstr ""
 "নির্বাচন না করেন তবে এই দর্শক ব্যবহার করা হবে। সম্ভাব্য মানগুলি হ'ল \"তালিকা-দর্শন"
 "\", এবং \"আইকন-ভিউ\"।"
 
-#: data/org.gnome.nautilus.gschema.xml:190
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:190
 msgid "Whether to show hidden files"
 msgstr "আড়াল করা ফাইল প্রদর্শিত হবে কি না"
 
-#: data/org.gnome.nautilus.gschema.xml:191
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:191
 #| msgid ""
 #| "This key is deprecated and ignored. The \"show-hidden\" key from \"org."
 #| "gtk.Settings.FileChooser\" is now used instead."
@@ -433,7 +433,7 @@ msgstr ""
 "এই কীটি প্রত্যাখ্যান এবং বাতিল করা হয়েছে। পরিবর্তে \"show-hidden\" কী \"org.gtk."
 "Settings.FileChooser\" থেকে বর্তমানে ব্যবহার করা হচ্ছে।"
 
-#: data/org.gnome.nautilus.gschema.xml:201
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:201
 #| msgid ""
 #| "If this is set to true, an icon linking to the home folder will be put on "
 #| "the desktop."
@@ -444,11 +444,11 @@ msgstr ""
 "এটি যদি সত্য হিসাবে সেট করা থাকে, যখন একটি টেনে আনুন এবং ড্রপ ক্রিয়াকলাপ সম্পাদন "
 "করবেন তখন সময়সীমা শেষ হওয়ার পরে হভার করা ফোল্ডারটি স্বয়ংক্রিয়ভাবে খুলে যাবে।"
 
-#: data/org.gnome.nautilus.gschema.xml:226
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:226
 msgid "List of possible captions on icons"
 msgstr "আইকনে প্রদর্শনযোগ্য সম্ভাব্য শীর্ষকের তালিকা"
 
-#: data/org.gnome.nautilus.gschema.xml:227
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:227
 #| msgid ""
 #| "A list of captions below an icon in the icon view and the desktop. The "
 #| "actual number of captions shown depends on the zoom level. Some possible "
@@ -463,16 +463,16 @@ msgstr ""
 "সংখ্যাটি জুম স্তরের উপর নির্ভর করে। কিছু সম্ভাব্য মানগুলি হ'ল: \"আকার\", \"প্রকার\", "
 "\"তিথি_পরিবর্তিত\", \"মালিক\", \"গোষ্ঠী\", \"অনুমতি\" এবং \"মাইম_ টাইপ\"।"
 
-#: data/org.gnome.nautilus.gschema.xml:231
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:231
 #| msgid "Default icon zoom level"
 msgid "Default icon view zoom level"
 msgstr "ডিফল্ট অবস্থায় আইকন প্রদর্শনের মাপ"
 
-#: data/org.gnome.nautilus.gschema.xml:235
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:235
 msgid "Text Ellipsis Limit"
 msgstr "টেক্সট ইলিপসিসের সীমা"
 
-#: data/org.gnome.nautilus.gschema.xml:236
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:236
 #| msgid ""
 #| "A string specifying how parts of overlong file names should be replaced "
 #| "by ellipses, depending on the zoom level. Each of the list entries is of "
@@ -516,26 +516,26 @@ msgstr ""
 "ফাইলের নামগুলি সংক্ষিপ্ত করুন। অন্যান্য জুম স্তরের জন্য ফাইলের নাম ছোট করবেন না। "
 "উপলব্ধ জুম স্তরগুলি: small (ছোট),standard(মানক),large(বড়)।"
 
-#: data/org.gnome.nautilus.gschema.xml:243
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:243
 #| msgid "Default list zoom level"
 msgid "Default list view zoom level"
 msgstr "ডিফল্ট অবস্থায় তালিকা প্রদর্শনের মাপ"
 
-#: data/org.gnome.nautilus.gschema.xml:247
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:247
 #| msgid "Default list of columns visible in the list view"
 msgid "Columns visible in list view"
 msgstr "কলামগুলি তালিকার দৃশ্যে দৃশ্যমান"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 #| msgid "Default column order in the list view"
 msgid "Column order in list view"
 msgstr "তালিকা দর্শনে কলাম ক্রম"
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Use tree view"
 msgstr "ট্রি রূপ ব্যবহার করুন"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 #| msgid ""
 #| "Whether a tree should be used for list view navigation instead of a flat "
 #| "list"
@@ -545,7 +545,7 @@ msgid ""
 msgstr ""
 "কোনও গাছকে ফ্ল্যাট তালিকার পরিবর্তে তালিকার দর্শন নেভিগেশনের জন্য ব্যবহার করা উচিত।"
 
-#: data/org.gnome.nautilus.gschema.xml:264
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:264
 #| msgid ""
 #| "A string containing the saved geometry and coordinates string for "
 #| "navigation windows."
@@ -553,37 +553,37 @@ msgid ""
 "A tuple containing the initial width and height of the application window."
 msgstr "অ্যাপ্লিকেশন উইন্ডোর প্রাথমিক প্রস্থ এবং উচ্চতা সমেত একটি টুপল।"
 
-#: data/org.gnome.nautilus.gschema.xml:268
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:268
 #| msgid "Whether the navigation window should be maximized."
 msgid "Whether the navigation window should be maximized"
 msgstr "নেভিগেশন উইন্ডো সর্বাধিক করা উচিত কিনা"
 
-#: data/org.gnome.nautilus.gschema.xml:269
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:269
 msgid "Whether the navigation window should be maximized by default."
 msgstr "নেভিগেশন উইন্ডো ডিফল্ট ভাবে বাড়ানো হবে কিনা।"
 
-#: data/org.gnome.nautilus.gschema.xml:273
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:273
 msgid "Width of the side pane"
 msgstr "পার্শ্ববর্তী পেইন-র প্রস্থ"
 
-#: data/org.gnome.nautilus.gschema.xml:274
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:274
 msgid "The default width of the side pane in new windows."
 msgstr "ডিফল্ট অবস্থায় নতুন উইন্ডোতে পার্শ্ববর্তী পেইনের প্রস্থের মাপ।"
 
-#: data/org.gnome.nautilus.gschema.xml:278
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:278
 msgid "Show location bar in new windows"
 msgstr "নতুন উইন্ডোতে অবস্থান সূচক বার প্রদর্শিত হবে"
 
-#: data/org.gnome.nautilus.gschema.xml:279
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:279
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr "মান সত্য (true) হলে নতুন উইন্ডোতে অবস্থানসূচক বার প্রদর্শিত হবে।"
 
-#: data/org.gnome.nautilus.gschema.xml:283
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:283
 msgid "Show side pane in new windows"
 msgstr "নতুন উইন্ডোতে পার্শ্ববর্তী পেইন প্রদর্শিত হবে"
 
-#: data/org.gnome.nautilus.gschema.xml:284
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:284
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr "মান সত্য (true) হলে নতুন উইন্ডোতে পার্শ্ববর্তী পেইন প্রদর্শিত হবে।"
 

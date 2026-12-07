@@ -2,7 +2,7 @@
 # Please keep this file sorted alphabetically.
 data/nautilus-autorun-software.desktop.in
 data/io.github.punkmaxxx.Fathom.desktop.in.in
-data/org.gnome.nautilus.gschema.xml
+data/io.github.punkmaxxx.Fathom.gschema.xml
 data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in
 extensions/audio-video-properties/totem-properties-main.c
 extensions/audio-video-properties/totem-properties-view.c

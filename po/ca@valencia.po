@@ -96,13 +96,13 @@ msgstr "io.github.punkmaxxx.Fathom"
 msgid "New Window"
 msgstr "Finestra nova"
 
-#: data/org.gnome.nautilus.gschema.xml:81
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:81
 msgid "Where to position newly open tabs in browser windows"
 msgstr ""
 "On s'han d'ubicar les pestanyes noves que s'òbriguen a les finestres del "
 "navegador"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid ""
 "If set to “after-current-tab”, then new tabs are inserted after the current "
 "tab. If set to “end”, then new tabs are appended to the end of the tab list."
@@ -112,12 +112,12 @@ msgstr ""
 "a «end», les pestanyes noves es col·locaran al final de la llista de "
 "pestanyes."
 
-#: data/org.gnome.nautilus.gschema.xml:86
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:86
 msgid "Always use the location entry, instead of the pathbar"
 msgstr ""
 "Utilitza sempre l'entrada de la ubicació en comptes de la barra de camins"
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
@@ -126,11 +126,11 @@ msgstr ""
 "utilitzaran sempre una entrada textual per a la barra d'eines d'ubicació, en "
 "comptes de la barra de camí."
 
-#: data/org.gnome.nautilus.gschema.xml:91
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:91
 msgid "Where to perform recursive search"
 msgstr "On realitzar la busca recursiva"
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid ""
 "In which locations Nautilus should search on subfolders. Available values "
 "are “local-only”, “always”, “never”."
@@ -138,19 +138,19 @@ msgstr ""
 "A quines ubicacions el Nautilus hauria de buscar a subcarpetes. Els valors "
 "disponibles són 'local-only' (sols local), 'always' (sempre), 'never' (mai)."
 
-#: data/org.gnome.nautilus.gschema.xml:96
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:96
 msgid "Filter the search dates using either last used or last modified"
 msgstr "Filtra les dates de busca usant o bé últim usat o bé últim modificat"
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Filter the search dates using either last used or last modified."
 msgstr "Filtra les dates de busca usant o bé últim usat o bé últim modificat."
 
-#: data/org.gnome.nautilus.gschema.xml:101
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:101
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Si es mostra un element de menú de context per esborrar permanentment"
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "If set to true, then Nautilus will show a delete permanently context menu "
 "item to bypass the Trash."
@@ -158,7 +158,7 @@ msgstr ""
 "Si s'estableix a true (cert), el Nautilus mostrarà un element de menú de "
 "context per esborrar permanentment i ignorar la paperera."
 
-#: data/org.gnome.nautilus.gschema.xml:106
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:106
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -166,7 +166,7 @@ msgstr ""
 "Si mostrar els elements de menú de context per crear enllaços des dels "
 "fitxers copiats o seleccionats"
 
-#: data/org.gnome.nautilus.gschema.xml:107
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:107
 msgid ""
 "If set to true, then Nautilus will show context menu items to create links "
 "from the copied or selected files."
@@ -174,14 +174,14 @@ msgstr ""
 "Si s'estableix a true (cert), el Nautilus mostrarà elements de menú de "
 "context per crear enllaços des dels fitxers copiats o seleccionats."
 
-#: data/org.gnome.nautilus.gschema.xml:111
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:111
 msgid ""
 "Whether to ask for confirmation when deleting files, or emptying the Trash"
 msgstr ""
 "Si s'ha de demanar confirmació quan se suprimisquen fitxers, o es buide la "
 "paperera"
 
-#: data/org.gnome.nautilus.gschema.xml:112
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:112
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
 "delete files, or empty the Trash."
@@ -189,12 +189,12 @@ msgstr ""
 "Si s'estableix a «True» (cert), el Nautilus demanarà que es confirme quan "
 "intenteu suprimir fitxers, o buidar la paperera."
 
-#: data/org.gnome.nautilus.gschema.xml:117
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:117
 msgid "When to show number of items in a folder"
 msgstr "Quan s'ha de mostrar el nombre d'elements d'una carpeta"
 
 #
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -208,11 +208,11 @@ msgstr ""
 "sistemes de fitxers locals. Si s'estableix a «never» (mai), no es comptaran "
 "mai els elements."
 
-#: data/org.gnome.nautilus.gschema.xml:122
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:122
 msgid "Type of click used to launch/open files"
 msgstr "Tipus de clic utilitzat per executar/obrir fitxers"
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -220,11 +220,11 @@ msgstr ""
 "Els valors possibles són «single» per executar fitxers amb un sol clic, o "
 "«double» per executar-los amb un doble clic."
 
-#: data/org.gnome.nautilus.gschema.xml:127
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:127
 msgid "What to do with executable text files when activated"
 msgstr "Què fer amb fitxers de text executables quan s'activen"
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid ""
 "What to do with executable text files when they are activated (single or "
 "double clicked). Possible values are “launch” to launch them as programs, "
@@ -236,11 +236,11 @@ msgstr ""
 "«ask» per preguntar què fer mitjançant un diàleg, i «display» per mostrar-"
 "los com a fitxers de text."
 
-#: data/org.gnome.nautilus.gschema.xml:132
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:132
 msgid "Show the package installer for unknown MIME types"
 msgstr "Mostra l'instal·lador de paquets per als tipus MIME desconeguts"
 
-#: data/org.gnome.nautilus.gschema.xml:133
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:133
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown MIME "
 "type is opened, in order to search for an application to handle it."
@@ -249,14 +249,14 @@ msgstr ""
 "cas que s'òbriga un tipus MIME desconegut per buscar una aplicació per "
 "gestionar-lo."
 
-#: data/org.gnome.nautilus.gschema.xml:137
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:137
 msgid ""
 "Show a warning dialog for the change of the shortcut for move to the Trash"
 msgstr ""
 "Mostra un diàleg d'advertiment quan es canvie la drecera per moure a la "
 "paperera"
 
-#: data/org.gnome.nautilus.gschema.xml:138
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:138
 msgid ""
 "Show a warning dialog for the change of the shortcut for move to the Trash "
 "from Control + Delete to just Delete."
@@ -264,13 +264,13 @@ msgstr ""
 "Mostra un diàleg d'advertiment quan es canvie la drecera per moure a la "
 "paperera de control + suprimir a només suprimir."
 
-#: data/org.gnome.nautilus.gschema.xml:142
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:142
 msgid "Use extra mouse button events in Nautilus’ browser window"
 msgstr ""
 "Utilitza els esdeveniments dels botons del ratolí addicionals en la finestra "
 "del navegador del Nautilus"
 
-#: data/org.gnome.nautilus.gschema.xml:143
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:143
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Nautilus when either is pressed."
@@ -279,12 +279,12 @@ msgstr ""
 "esta clau determinarà si es produirà una acció dins del Nautilus quan es "
 "prema qualsevol dels botons."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr ""
 "Botó del ratolí per activar l'orde «Avant» a la finestra del navegador"
 
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -294,12 +294,12 @@ msgstr ""
 "esta clau establirà quin botó activarà l'orde «Avant» en una finestra "
 "del navegador. El rang de valors possibles és entre 6 i 14."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr ""
 "Botó del ratolí per activar l'orde «Arrere» a la finestra del navegador"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -309,12 +309,12 @@ msgstr ""
 "esta clau establirà quin botó activarà l'orde «Arrere» en una "
 "finestra del navegador. El rang de valors possibles és entre 6 i 14."
 
-#: data/org.gnome.nautilus.gschema.xml:158
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:158
 msgid "When to show thumbnails of files"
 msgstr "Quan s'han de mostrar miniatures de fitxers"
 
 #
-#: data/org.gnome.nautilus.gschema.xml:159
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:159
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -330,11 +330,11 @@ msgstr ""
 "miniatures i s'utilitzarà una icona genèrica. Tot i el que pot suggerir el "
 "nom, això s'aplica a qualsevol tipus de fitxer que es puga previsualitzar."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Maximum image size for thumbnailing"
 msgstr "Mida màxima de les imatges a miniaturitzar"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid ""
 "Images over this size (in bytes) won’t be thumbnailed. The purpose of this "
 "setting is to avoid thumbnailing large images that may take a long time to "
@@ -344,11 +344,11 @@ msgstr ""
 "esta. La finalitat d'este paràmetre és evitar la creació de miniatures "
 "d'imatges grans que podrien trigar molt, o consumir massa memòria."
 
-#: data/org.gnome.nautilus.gschema.xml:171
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:171
 msgid "Default sort order"
 msgstr "Criteri d'ordenació per defecte"
 
-#: data/org.gnome.nautilus.gschema.xml:172
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:172
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type” and “mtime”."
@@ -357,11 +357,11 @@ msgstr ""
 "valors possibles són «name» (nom), «size» (mida), «type» (tipus) i "
 "«mtime» (data de modificació)."
 
-#: data/org.gnome.nautilus.gschema.xml:176
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:176
 msgid "Reverse sort order in new windows"
 msgstr "Inverteix el criteri d'ordenació a les finestres noves"
 
-#: data/org.gnome.nautilus.gschema.xml:177
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:177
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -374,11 +374,11 @@ msgstr ""
 "es fa per mida, en comptes d'ordenar-se incrementalment s'ordenaran "
 "decrementalment."
 
-#: data/org.gnome.nautilus.gschema.xml:187
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:187
 msgid "Default folder viewer"
 msgstr "Visualitzador de carpetes per defecte"
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
 "another view for that particular folder. Possible values are “list-view”, "
@@ -389,11 +389,11 @@ msgstr ""
 "valors possibles són «list-view» (vista de llista)  i «icon-view» (vista "
 "d'icones)."
 
-#: data/org.gnome.nautilus.gschema.xml:192
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:192
 msgid "Whether to show hidden files"
 msgstr "Si s'han de mostrar els fitxers ocults"
 
-#: data/org.gnome.nautilus.gschema.xml:193
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:193
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from “org.gtk."
 "Settings.FileChooser” is now used instead."
@@ -401,22 +401,22 @@ msgstr ""
 "Esta clau és obsoleta i s'ignora. En el seu lloc s'utilitza la clau «show-"
 "hidden» que es troba a «org.gtk.Settings.FileChooser»."
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid "What viewer should be used when searching"
 msgstr "Quin visualitzador s'hauria d'usar quan se busca"
 
-#: data/org.gnome.nautilus.gschema.xml:198
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:198
 msgid ""
 "When searching Nautilus will switch to the type of view in this setting."
 msgstr ""
 "Quan se busca el Nautilus canviarà al tipus de visualització d'este "
 "paràmetre de configuració."
 
-#: data/org.gnome.nautilus.gschema.xml:202
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:202
 msgid "Bulk rename utility"
 msgstr "Eina de canvi de nom en gran quantitat"
 
-#: data/org.gnome.nautilus.gschema.xml:203
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:203
 msgid ""
 "If set, Nautilus will append URIs of selected files and treat the result as "
 "a command line for bulk renaming. Bulk rename applications can register "
@@ -431,7 +431,7 @@ msgstr ""
 "executable i les opcions de la línia d'ordes. Si el nom de l'executable no "
 "s'estableix com a camí complet, se cercarà en el camí de busca."
 
-#: data/org.gnome.nautilus.gschema.xml:207
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:207
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -440,7 +440,7 @@ msgstr ""
 "sobre després d'un temps d'espera durant una operació d'arrossegar i deixar "
 "anar"
 
-#: data/org.gnome.nautilus.gschema.xml:208
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:208
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -449,11 +449,11 @@ msgstr ""
 "deixar anar el fitxer al qual se li ha passat el punter del ratolí per sobre "
 "s'obrirà automàticament després d'un temps d'espera."
 
-#: data/org.gnome.nautilus.gschema.xml:212
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:212
 msgid "Enable new experimental views"
 msgstr "Habilita les noves vistes experimentals"
 
-#: data/org.gnome.nautilus.gschema.xml:213
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:213
 msgid ""
 "Whether to use the new experimental views using the latest GTK+ widgets to "
 "help giving feedback and shaping their future."
@@ -461,7 +461,7 @@ msgstr ""
 "Si s'han d'usar les noves vistes experimentals utilitzant els últims ginys "
 "de GTK+ per ajudar aportant suggeriments i definint el futur."
 
-#: data/org.gnome.nautilus.gschema.xml:217
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:217
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
@@ -469,7 +469,7 @@ msgstr ""
 "Si la busca de text complet està activada per defecte en obrir una nova "
 "finestra/pestanya"
 
-#: data/org.gnome.nautilus.gschema.xml:218
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:218
 msgid ""
 "If set to true, then Nautilus will also match the file contents besides the "
 "name. This toggles the default active state, which can still be overriden in "
@@ -479,19 +479,19 @@ msgstr ""
 "contingut del fitxer a part del nom. Això canvia l'estat actiu per defecte, "
 "que encara pot ser sobreescrit en la busca diàleg contextual"
 
-#: data/org.gnome.nautilus.gschema.xml:225
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:225
 msgid "Default format for compressing files"
 msgstr "Format per defecte per comprimir fitxers"
 
-#: data/org.gnome.nautilus.gschema.xml:226
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:226
 msgid "The format that will be selected when compressing files."
 msgstr "El format que se seleccionarà en comprimir fitxers."
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid "List of possible captions on icons"
 msgstr "Llista dels títols possibles a les icones"
 
-#: data/org.gnome.nautilus.gschema.xml:234
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:234
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -504,19 +504,19 @@ msgstr ""
 "de modificació), «owner» (propietari), «group» (grup), "
 "«permissions» (permisos) i «mime_type» (tipus MIME)."
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid "Default icon zoom level"
 msgstr "Nivell d'ampliació per defecte"
 
-#: data/org.gnome.nautilus.gschema.xml:239
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:239
 msgid "Default zoom level used by the icon view."
 msgstr "Nivell d'ampliació per defecte utilitzat en la vista d'icones."
 
-#: data/org.gnome.nautilus.gschema.xml:243
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:243
 msgid "Default Thumbnail Icon Size"
 msgstr "Mida per defecte de les icones de les miniatures"
 
-#: data/org.gnome.nautilus.gschema.xml:244
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:244
 msgid ""
 "The default size of an icon for a thumbnail in the icon view when using "
 "NAUTILUS_ICON_SIZE_STANDARD size."
@@ -524,12 +524,12 @@ msgstr ""
 "La mida per defecte de les icones de les miniatures en la vista d'icones "
 "quan s'utilitza la mida «NAUTILUS_ICON_SIZE_SMALL»."
 
-#: data/org.gnome.nautilus.gschema.xml:248
-#: data/org.gnome.nautilus.gschema.xml:319
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:248
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:319
 msgid "Text Ellipsis Limit"
 msgstr "Límit de text per als punts suspensius"
 
-#: data/org.gnome.nautilus.gschema.xml:249
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:249
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
 "ellipses, depending on the zoom level. Each of the list entries is of the "
@@ -562,35 +562,35 @@ msgstr ""
 "nivells d'ampliació. Nivells d'ampliació disponibles: petit, estàndard i "
 "gran."
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid "Default list zoom level"
 msgstr "Nivell d'ampliació per defecte de la llista"
 
-#: data/org.gnome.nautilus.gschema.xml:257
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:257
 msgid "Default zoom level used by the list view."
 msgstr "Nivell d'ampliació per defecte utilitzat en la vista de llista."
 
-#: data/org.gnome.nautilus.gschema.xml:261
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:261
 msgid "Default list of columns visible in the list view"
 msgstr "Llista per defecte de les columnes visibles a la vista de llista"
 
-#: data/org.gnome.nautilus.gschema.xml:262
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:262
 msgid "Default list of columns visible in the list view."
 msgstr "Llista per defecte de les columnes visibles a la vista de llista."
 
-#: data/org.gnome.nautilus.gschema.xml:266
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:266
 msgid "Default column order in the list view"
 msgstr "Orde per defecte de les columnes a la vista de llista"
 
-#: data/org.gnome.nautilus.gschema.xml:267
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:267
 msgid "Default column order in the list view."
 msgstr "Orde per defecte de les columnes a la vista de llista."
 
-#: data/org.gnome.nautilus.gschema.xml:271
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:271
 msgid "Use tree view"
 msgstr "Utilitza la vista d'arbre"
 
-#: data/org.gnome.nautilus.gschema.xml:272
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:272
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -598,26 +598,26 @@ msgstr ""
 "Indica si s'hauria d'utilitzar un arbre per a la navegació de la vista de "
 "llista en lloc d'una llista plana."
 
-#: data/org.gnome.nautilus.gschema.xml:278
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:278
 msgctxt "desktop-font"
 msgid "''"
 msgstr "''"
 
-#: data/org.gnome.nautilus.gschema.xml:279
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:279
 msgid "Desktop font"
 msgstr "Tipus de lletra de l'escriptori"
 
-#: data/org.gnome.nautilus.gschema.xml:280
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:280
 msgid "The font description used for the icons on the desktop."
 msgstr ""
 "La descripció del tipus de lletra utilitzada per a les icones de "
 "l'escriptori."
 
-#: data/org.gnome.nautilus.gschema.xml:284
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:284
 msgid "Home icon visible on desktop"
 msgstr "La icona de carpeta de l'usuari és visible a l'escriptori"
 
-#: data/org.gnome.nautilus.gschema.xml:285
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:285
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
@@ -625,11 +625,11 @@ msgstr ""
 "Si s'estableix a «True» (cert), s'afegirà una icona a l'escriptori amb un "
 "enllaç a la carpeta de l'usuari."
 
-#: data/org.gnome.nautilus.gschema.xml:289
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:289
 msgid "Trash icon visible on desktop"
 msgstr "La icona de la paperera és visible a l'escriptori"
 
-#: data/org.gnome.nautilus.gschema.xml:290
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:290
 msgid ""
 "If this is set to true, an icon linking to the Trash will be put on the "
 "desktop."
@@ -637,11 +637,11 @@ msgstr ""
 "Si això s'estableix a true (cert), s'afegirà a l'escriptori una icona amb un "
 "enllaç a la paperera."
 
-#: data/org.gnome.nautilus.gschema.xml:294
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:294
 msgid "Show mounted volumes on the desktop"
 msgstr "Mostra els volums muntats a l'escriptori"
 
-#: data/org.gnome.nautilus.gschema.xml:295
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:295
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
@@ -649,11 +649,11 @@ msgstr ""
 "Si s'estableix a «True» (cert), s'afegiran a l'escriptori icones amb "
 "enllaços als volums muntats."
 
-#: data/org.gnome.nautilus.gschema.xml:299
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:299
 msgid "Network Servers icon visible on the desktop"
 msgstr "La icona de servidors de xarxa és visible a l'escriptori"
 
-#: data/org.gnome.nautilus.gschema.xml:300
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:300
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
@@ -661,16 +661,16 @@ msgstr ""
 "Si s'estableix a «True» (cert), s'afegirà a l'escriptori una icona amb un "
 "enllaç a la vista de servidors de xarxa."
 
-#: data/org.gnome.nautilus.gschema.xml:303
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:303
 msgctxt "home-icon-name"
 msgid "'Home'"
 msgstr "'Carpeta de l'usuari'"
 
-#: data/org.gnome.nautilus.gschema.xml:304
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:304
 msgid "Desktop home icon name"
 msgstr "Nom de la icona de la carpeta de l'usuari de l'escriptori"
 
-#: data/org.gnome.nautilus.gschema.xml:305
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:305
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
@@ -678,16 +678,16 @@ msgstr ""
 "Este nom es pot definir si voleu un nom personalitzat per a la icona de la "
 "carpeta de l'usuari."
 
-#: data/org.gnome.nautilus.gschema.xml:308
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:308
 msgctxt "trash-icon-name"
 msgid "'Trash'"
 msgstr "'Paperera'"
 
-#: data/org.gnome.nautilus.gschema.xml:309
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:309
 msgid "Desktop Trash icon name"
 msgstr "Nom de la icona de la paperera de l'escriptori"
 
-#: data/org.gnome.nautilus.gschema.xml:310
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:310
 msgid ""
 "This name can be set if you want a custom name for the Trash icon on the "
 "desktop."
@@ -695,16 +695,16 @@ msgstr ""
 "Este nom es pot establir si voleu un nom personalitzat per a la icona de "
 "la paperera a l'escriptori."
 
-#: data/org.gnome.nautilus.gschema.xml:313
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:313
 msgctxt "network-icon-name"
 msgid "'Network Servers'"
 msgstr "'Servidors de xarxa'"
 
-#: data/org.gnome.nautilus.gschema.xml:314
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:314
 msgid "Network servers icon name"
 msgstr "Nom de la icona dels servidors de xarxa"
 
-#: data/org.gnome.nautilus.gschema.xml:315
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:315
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -712,7 +712,7 @@ msgstr ""
 "Es pot definir este nom si en voleu un de personalitzat per a la icona "
 "dels servidors de xarxa a l'escriptori."
 
-#: data/org.gnome.nautilus.gschema.xml:320
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:320
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -725,11 +725,11 @@ msgstr ""
 "el número és 0 o inferior, no s'imposarà cap límit en el nombre de línies "
 "mostrades."
 
-#: data/org.gnome.nautilus.gschema.xml:324
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:324
 msgid "Fade the background on change"
 msgstr "Esvaeix el fons en canviar-lo"
 
-#: data/org.gnome.nautilus.gschema.xml:325
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:325
 msgid ""
 "If set to true, then Nautilus will use a fade effect to change the desktop "
 "background."
@@ -738,11 +738,11 @@ msgstr ""
 "per canviar el fons de l'escriptori."
 
 #
-#: data/org.gnome.nautilus.gschema.xml:333
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:333
 msgid "The geometry string for a navigation window"
 msgstr "La cadena de caràcters de geometria per a una finestra de navegació."
 
-#: data/org.gnome.nautilus.gschema.xml:334
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:334
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
@@ -750,39 +750,39 @@ msgstr ""
 "Una cadena de caràcters que conté la geometria i les coordenades guardades per "
 "a les finestres de navegació."
 
-#: data/org.gnome.nautilus.gschema.xml:338
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:338
 msgid "Whether the navigation window should be maximized"
 msgstr "Si la finestra de navegació s'hauria de maximitzar."
 
-#: data/org.gnome.nautilus.gschema.xml:339
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:339
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Si la finestra de navegació s'hauria de maximitzar per defecte."
 
-#: data/org.gnome.nautilus.gschema.xml:343
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:343
 msgid "Width of the side pane"
 msgstr "Amplària de la subfinestra lateral"
 
-#: data/org.gnome.nautilus.gschema.xml:344
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:344
 msgid "The default width of the side pane in new windows."
 msgstr ""
 "L'amplària per defecte de la subfinestra lateral de les finestres noves."
 
-#: data/org.gnome.nautilus.gschema.xml:348
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:348
 msgid "Show location bar in new windows"
 msgstr "Mostra la barra d'ubicació a les finestres noves"
 
-#: data/org.gnome.nautilus.gschema.xml:349
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:349
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""
 "Si s'estableix a «True» (cert), a les finestres noves que s'òbriguen s'hi podrà "
 "veure la barra d'ubicació."
 
-#: data/org.gnome.nautilus.gschema.xml:353
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:353
 msgid "Show side pane in new windows"
 msgstr "Mostra la subfinestra lateral a les finestres noves"
 
-#: data/org.gnome.nautilus.gschema.xml:354
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:354
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr ""
 "Si s'estableix a «True» (cert), les finestres noves que s'òbriguen tindran la "

@@ -74,12 +74,12 @@ msgstr "dosíye;moyángeli;motálitali;disiki;fisyé ya sistɛ́mɛ;"
 msgid "New Window"
 msgstr "Lininísa ya sika"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:1
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:1
 msgid "Where to position newly open tabs in browser windows"
 msgstr "Esika ya kotia mapipi na lininisa ya Moluki"
 
 # A verifier le mots clé
-#: ../data/org.gnome.nautilus.gschema.xml.h:2
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:2
 msgid ""
 "If set to \"after-current-tab\", then new tabs are inserted after the "
 "current tab. If set to \"end\", then new tabs are appended to the end of the "
@@ -89,11 +89,11 @@ msgstr ""
 "oyo ozo salela. Soki otie na \"end\", nde lipipi ya sika etiami na suka ya "
 "ba lipipi nyonso."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:3
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:3
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Salela seko esika otie, na esika ya pathbare"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:4
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:4
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
@@ -101,11 +101,11 @@ msgstr ""
 "Soki otie na solo, nde lininisa ya moluki nautilus eki zala seko kosalela na "
 "lolenge ya bokotisi koma na esika ya ebéndi bisáleli, na esika ya pathbar"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:5
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:5
 msgid "Where to perform recursive search"
 msgstr "Esika ya ko salisa boluki bisika binso"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:6
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:6
 msgid ""
 "In which locations Nautilus should search on subfolders. Available values "
 "are 'local-only', 'always', 'never'."
@@ -113,23 +113,23 @@ msgstr ""
 "Esika nini Nautilus ekoki koluka ti na kati ya ba dosyé ya nsé.Ba mbenza "
 "bisengami bizali 'kaka na local', 'nseko','tɛ̂'."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:7
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:7
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "Pona eyano ya boluki na ndenge ya mokolo na ndenge esalemaki mokolo mwa suka "
 "to mpe bobalusi ya suka"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:8
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:8
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Pona eyano ya boluki na ndenge ya mokolo na ndenge esalemaki mokolo mwa suka "
 "to mpe bobalusi ya suka."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:9
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:9
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Mpo na kolakisa biloko ya méni ya esíká oyo ekolimwa libela"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:10
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:10
 msgid ""
 "If set to true, then Nautilus will show a delete permanently context menu "
 "item to bypass the Trash."
@@ -137,7 +137,7 @@ msgstr ""
 "Soki otie na solo, Nautilus ekolakisa biloko ya méni ya esíká oyo elimwaki "
 "mpo na seko na bopimbwe Fulu."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:11
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:11
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -145,7 +145,7 @@ msgstr ""
 "Mpo na kolakisa biloko ya méni ya esíká mpo kokela ba ekangiseli wuta fisyé "
 "ya kopi to fisyé ba mpona"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:12
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:12
 msgid ""
 "If set to true, then Nautilus will show context menu items to create links "
 "from the copied or selected files."
@@ -153,14 +153,14 @@ msgstr ""
 "Soki otie solo, Nautilus ekolakisa biloko ya méni ya esíká mpo na kokela ba "
 "ekangiseli ewuta na fisyé ya kopi to ba fisyé bapona."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:13
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:13
 msgid ""
 "Whether to ask for confirmation when deleting files, or emptying the Trash"
 msgstr ""
 "Mpo na kotuna soki olingi na ntango ya bolimwisi ba fisyé, to ntango ya "
 "bolimwisi biloko ya Fulu"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:14
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:14
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
 "delete files, or empty the Trash."
@@ -168,11 +168,11 @@ msgstr ""
 "Soki otie solo, Nautilus ekotuna yo yambo ya kolimwisa ba fisyé to mpe yambo "
 "yako limwisa biloko na Fulu."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:15
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:15
 msgid "When to show number of items in a folder"
 msgstr "Ntango ya bomonisi limelo ya biloko na kati ya dosyé"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:16
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:16
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "\"always\" then always show item counts, even if the folder is on a remote "
@@ -184,11 +184,11 @@ msgstr ""
 "servere. Soki otie na \"kaka-ndaku\", kaka motango ya fisyé oya ndaku nde "
 "ekomonana. Soki otie na \"Tɛ̂\" motango moko tɛ̂ ekopesama."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:17
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:17
 msgid "Type of click used to launch/open files"
 msgstr "Lolenge ya kokliker mpo na kokanga/kofungola ba fisyé"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:18
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:18
 msgid ""
 "Possible values are \"single\" to launch files on a single click, or \"double"
 "\" to launch them on a double click."
@@ -196,13 +196,13 @@ msgstr ""
 "Mituya esengami \"moko\" kofungola fisyé na klike moko, to mpe \"mibale\" "
 "kofungola fisyé na klike mibale elandana."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:19
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:19
 msgid "What to do with executable text files when activated"
 msgstr ""
 "Nini ya kosala na ba fisyé koma oyo ekoki kotambwisama soki ezali ya ko "
 "lamuka"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:20
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:20
 msgid ""
 "What to do with executable text files when they are activated (single or "
 "double clicked). Possible values are \"launch\" to launch them as programs, "
@@ -214,11 +214,11 @@ msgstr ""
 "kotamwisa lokola programe, \"tuna\" mpo na kotuna na efelo ya liyebisi, to "
 "mpe \"lakisa\" mpo na kolakisa lokola fisyé ya koma."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:21
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:21
 msgid "Show the package installer for unknown MIME types"
 msgstr "Lakisa liboké ya kofandisa mpo na lolenge ya MIME oyo eyebani te"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:22
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:22
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown MIME "
 "type is opened, in order to search for an application to handle it."
@@ -226,12 +226,12 @@ msgstr ""
 "Mpo na kolakisa mosaleli liboké ya kofandisa na ntango oyo lolenge MIME "
 "ezali ya kofungwama, na ntango ya boluki esaliseli ya kopelisa."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:23
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:23
 msgid ""
 "Show a warning dialog for the change of the shortcut for move to the Trash"
 msgstr "Lakisa efelo ya bokebisi na ntango ya kotia nzelamokusé na Fulu"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:24
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:24
 msgid ""
 "Show a warning dialog for the change of the shortcut for move to the Trash "
 "from Control + Delete to just Delete."
@@ -239,13 +239,13 @@ msgstr ""
 "Lakisa efelo ya bokebisi na ntango ya kotia nzelamokusé na Fulu ntango "
 "bafini Control + Suppr mpo na kolimwisa."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:25
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:25
 msgid "Use extra mouse button events in Nautilus' browser window"
 msgstr ""
 "Salisa buto ya misato ya souris na kati ya lininisa na moluki ya lininisa "
 "Nautilus' "
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:26
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:26
 msgid ""
 "For users with mice that have \"Forward\" and \"Back\" buttons, this key "
 "will determine if any action is taken inside of Nautilus when either is "
@@ -254,13 +254,13 @@ msgstr ""
 "Mpo na basaleli ya souris nako fina buto \"Lekisa\" mpe \"Zonga\", buto wana "
 "eko lakisa soki ozali na eloko ya kosala na kati ya Nautilus ntanho ofini."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:27
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:27
 msgid "Mouse button to activate the \"Forward\" command in browser window"
 msgstr ""
 "Buto ya souris mpo na kolamwisa camande ya \"bolekisi liboso\" na kati ya "
 "lininisa ya muluki"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:28
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:28
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Forward\" command in a browser window. "
@@ -270,13 +270,13 @@ msgstr ""
 "wana ekoluka buto nini ya ko lamuisa na ntango ya \"Lekisa\" na lininisa ya "
 "moluki.mbenza esengami bizali kati ya 6 ti 14."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:29
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:29
 msgid "Mouse button to activate the \"Back\" command in browser window"
 msgstr ""
 "Buto ya souris mpo na kolamwisa camande ya \"bozongisi sima\" na kati ya "
 "lininisa ya muluki"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:30
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:30
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Back\" command in a browser window. "
@@ -286,11 +286,11 @@ msgstr ""
 "wana ekoluka buto nini ya ko lamuisa na ntango ya \"Zonga\" na lininisa ya "
 "moluki.mbenza esengami bizali kati ya 6 ti 14."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:31
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:31
 msgid "When to show thumbnails of files"
 msgstr "Ntango ya bolakisi bilili mike ya ba fisyé"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:32
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:32
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to \"always\" "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -304,11 +304,11 @@ msgstr ""
 "Soki otie na \"Te\" elili ya moke moko te ekomonana, kaka ikone ya ba fisyé. "
 "Ata epesi yo nkombo, ekosala na lolenge ya bonisi liboso lolenge ya fisyé."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:33
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:33
 msgid "Maximum image size for thumbnailing"
 msgstr "Bonene ya suka ya bilili ya mike"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:34
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:34
 msgid ""
 "Images over this size (in bytes) won't be thumbnailed. The purpose of this "
 "setting is to avoid thumbnailing large images that may take a long time to "
@@ -318,11 +318,11 @@ msgstr ""
 "Palametele oyo ezali mpo na kopekisa bokomi moke ya bilili ya monene mpo "
 "ekoki kozua ngonga ebele na bofungoli oyo ekoki kozua memuále nyonso."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:35
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:35
 msgid "Show folders first in windows"
 msgstr "Lakisa yambo dosyé na kati ya maninisa"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:36
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:36
 msgid ""
 "If set to true, then Nautilus shows folders prior to showing files in the "
 "icon and list views."
@@ -330,11 +330,11 @@ msgstr ""
 "Soki otie solo, Nautilus ekobanda yambo kolakisa ba fisyé na lolenge ya "
 "liste na ba ikone."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:37
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:37
 msgid "Default sort order"
 msgstr "Molongo mwa boponi na bozangi"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:38
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:38
 msgid ""
 "The default sort-order for items in the icon view. Possible values are \"name"
 "\", \"size\", \"type\" and \"mtime\"."
@@ -342,11 +342,11 @@ msgstr ""
 "Molongo ya maponi ya biloko soki emonani na lolenge ya ikone.Mbenza "
 "misangemi bizali \"nkombo\",\"bonene\",\"lolenge\" na \"ngonga\""
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:39
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:39
 msgid "Reverse sort order in new windows"
 msgstr "Bongola molongo ya maponi na maninisa ya nsika"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:40
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:40
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from \"a\" to \"z\", they "
@@ -359,11 +359,11 @@ msgstr ""
 "molongo ya bonene kobanda na \"moke\" ti na \"monene\", ekolakisa na molongo "
 "mwa \"bonene\" ti na ya \"moke\"."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:41
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:41
 msgid "Default folder viewer"
 msgstr "Komonisa dosyé na ntango ya bozangi"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:42
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:42
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
 "another view for that particular folder. Possible values are \"list-view\", "
@@ -373,11 +373,11 @@ msgstr ""
 "komonisa dosyé mosusu.Mbenza esengami bizali \"komonisa na liste\" mpe "
 "\"komonisa na ikone\"."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:43
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:43
 msgid "Whether to show hidden files"
 msgstr "Motindo nini ya kolakisa ba fisyé ebombami"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:44
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:44
 msgid ""
 "This key is deprecated and ignored. The \"show-hidden\" key from \"org.gtk."
 "Settings.FileChooser\" is now used instead."
@@ -385,22 +385,22 @@ msgstr ""
 "Tusi oyo ekoma ya kala mpe babosana yango. Tusi \"lakisa-bomba\" ya \"org."
 "gtk.Settings.FileChooser\" nde ezo sala."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:45
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:45
 msgid "What viewer should be used when searching"
 msgstr "Olingi elakisa ndenge nini na ntango ya boluki"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:46
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:46
 msgid ""
 "When searching Nautilus will switch to the type of view in this setting."
 msgstr ""
 "Soki ozo sala boluki Nautiluse eko mema yo na lolenge yako monisa na yango."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:47
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:47
 msgid "Bulk rename utility"
 msgstr "Ntomo ya ko pesa nkombo ebele na mbala"
 
 # A completer plus tard
-#: ../data/org.gnome.nautilus.gschema.xml.h:48
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:48
 msgid ""
 "If set, Nautilus will append URIs of selected files and treat the result as "
 "a command line for bulk renaming. Bulk rename applications can register "
@@ -411,7 +411,7 @@ msgstr ""
 "Soki otié eloko,Nautilus akobakisa ba URIs ya ba fisyé oyo oponi mpe "
 "akosalisa yango lokola bitámboseli ya kobalusa nkombo ebele na mbala."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:49
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:49
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -419,7 +419,7 @@ msgstr ""
 "Ata kofungola dosyé oyo otamboli likolo na nsima ya mwa ngonga eleki na "
 "ntango ya opelaso ya benda mpe tika"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:50
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:50
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -427,11 +427,11 @@ msgstr ""
 "Soki otie na solo, ntango ya ko sala opelaso ya benda mpe tika dosyé oyo "
 "oleki likolo na yango ekofungwama yango moko na sima ya mwa ngonga."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:51
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:51
 msgid "List of possible captions on icons"
 msgstr "Liste ekoki kozala mpo na nkombo ya ikone"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:52
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:52
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -443,19 +443,19 @@ msgstr ""
 "\"bonene\", \"lolenge\", \"mokolo_ebongwami\", \"nkolo\", \"lisanga\", "
 "\"ndingisa\", mpe \"lolenge_mime\"."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:53
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:53
 msgid "Default icon zoom level"
 msgstr "Bonene ya zume ya ikone na ndenge ya bozangi"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:54
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:54
 msgid "Default zoom level used by the icon view."
 msgstr "Bonene ya zume mpo na bomonisi ikone"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:55
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:55
 msgid "Default Thumbnail Icon Size"
 msgstr "Bonene ya ikone ya moke na ndenge ya bozangi"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:56
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:56
 msgid ""
 "The default size of an icon for a thumbnail in the icon view when using "
 "NAUTILUS_ICON_SIZE_STANDARD size."
@@ -463,11 +463,11 @@ msgstr ""
 "Bonene bwa elili ya ikone na ntango ya bozangi soki osaleli bonene ya "
 "NAUTILUS_ICON_SIZE_STANDARD."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:57
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:57
 msgid "Text Ellipsis Limit"
 msgstr "Mondelo ya nkoma ya elipse"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:58
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:58
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
 "ellipses, depending on the zoom level. Each of the list entries is of the "
@@ -497,37 +497,37 @@ msgstr ""
 "not shorten file names for other zoom levels. Available zoom levels: small, "
 "standard, large."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:59
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:59
 msgid "Default list zoom level"
 msgstr "Bonene ya zume ya bolakisi liste"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:60
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:60
 msgid "Default zoom level used by the list view."
 msgstr "Bonene ya Zume mpo na komonisa liste na ndenge ya bozangi."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:61
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:61
 msgid "Default list of columns visible in the list view"
 msgstr ""
 "Liste ya colone na ndenge ya bozangi emonana na kati ya limonisi ya ba liste"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:62
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:62
 msgid "Default list of columns visible in the list view."
 msgstr ""
 "Liste ya colone na ndenge ya bozangi emonana na kati ya limonisi ya ba liste"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:63
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:63
 msgid "Default column order in the list view"
 msgstr "Molongo ya komonisa liste mwa likonzi na ndenge ya bozalngi"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:64
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:64
 msgid "Default column order in the list view."
 msgstr "Molongo ya komonisa liste mwa likonzi na ndenge ya bozalngi."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:65
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:65
 msgid "Use tree view"
 msgstr "Salela bolakisi ya moété"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:66
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:66
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -535,99 +535,99 @@ msgstr ""
 "Soki lolenge yako monisa liste eza na moété na ntina ya liste ya lolenge ya "
 "patapalu."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:67
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:67
 msgctxt "desktop-font"
 msgid "''"
 msgstr "''"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:68
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:68
 msgid "Desktop font"
 msgstr "Polósi ya biló"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:69
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:69
 msgid "The font description used for the icons on the desktop."
 msgstr "Polosi ya ndimbola oya ekosala na ba ikone ya bilo."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:70
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:70
 msgid "Home icon visible on desktop"
 msgstr "Ikoni ya ndaku emonana na bilo"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:71
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:71
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
 msgstr "Soki otie na solo, ikoni ya dosyé ya ndaku ekotiama na bilo."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:72
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:72
 msgid "Trash icon visible on desktop"
 msgstr "Ikoni ya Fulu emonana na bilo"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:73
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:73
 msgid ""
 "If this is set to true, an icon linking to the Trash will be put on the "
 "desktop."
 msgstr "Soki otie na solo, ikone ya Fulu ekotiama na bilo."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:74
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:74
 msgid "Show mounted volumes on the desktop"
 msgstr "Lakisa ba disiki ebakemi na bilo"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:75
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:75
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
 msgstr "Soki otie ya solo, ba ikone ya disiki oyo ebakemi ekotiama na bilo."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:76
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:76
 msgid "Network Servers icon visible on the desktop"
 msgstr "Ikoni ya rézo emonana na bilo"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:77
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:77
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
 msgstr "Soki otie ya solo, ikone moko ya ekangiseli ya rézo ekotiama na bilo."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:78
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:78
 msgctxt "home-icon-name"
 msgid "'Home'"
 msgstr "'Ndaku'"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:79
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:79
 msgid "Desktop home icon name"
 msgstr "Nkombo ya ikone ya ndaku na bilo"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:80
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:80
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
 msgstr "Okoki kopesa nkombo soki olingi nkombo ya ikoni ya ndaku ebongwama."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:81
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:81
 msgctxt "trash-icon-name"
 msgid "'Trash'"
 msgstr "'Fulu'"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:82
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:82
 msgid "Desktop Trash icon name"
 msgstr "Nkombo ya Fulu ya bilo"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:83
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:83
 msgid ""
 "This name can be set if you want a custom name for the Trash icon on the "
 "desktop."
 msgstr "Nkombo oyo okoki ko mpesa na ikone ya bilo"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:84
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:84
 msgctxt "network-icon-name"
 msgid "'Network Servers'"
 msgstr "'Rézo ya ba servere'"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:85
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:85
 msgid "Network servers icon name"
 msgstr "Nkombo ya ikoni ya Rézo ya ba servere"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:86
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:86
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -635,7 +635,7 @@ msgstr ""
 "Nkombo oyo ekoki kopesama soki olingi kopesa nkombo ya ikone ya servere na "
 "bilo."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:87
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:87
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -647,11 +647,11 @@ msgstr ""
 "ekoleka te motuya opesi na ba linye. Soki motuya opesi eza moke na 0, oza na "
 "mondelu te mpo na motuya na ba linye oyo ekomonana."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:88
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:88
 msgid "Fade the background on change"
 msgstr "Niangwisa sima mpo ebongwama"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:89
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:89
 msgid ""
 "If set to true, then Nautilus will use a fade effect to change the desktop "
 "background."
@@ -659,11 +659,11 @@ msgstr ""
 "Soki otie na solo, Nautilus ako salela lolenge ya koniangwana na sima ya "
 "bilo."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:90
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:90
 msgid "The geometry string for a navigation window"
 msgstr "Zometeli ya nkomi yako tambola na lininisa"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:91
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:91
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
@@ -671,39 +671,39 @@ msgstr ""
 "Nkomi oyo ezali na zometeli oyo ebombami mpe kosangisa ba nkomi ya kotambola "
 "na lininia."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:92
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:92
 msgid "Whether the navigation window should be maximized"
 msgstr "Ezala na botamboli kati ya lininisa ekoki kozala kongangolama"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:93
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:93
 msgid "Whether the navigation window should be maximized by default."
 msgstr ""
 "Ezala na botamboli kati ya lininisa ekoki kozala kongangolama na ndenge ya "
 "bozangi."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:94
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:94
 msgid "Width of the side pane"
 msgstr "Bonene ya pano ya mopanzi"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:95
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:95
 msgid "The default width of the side pane in new windows."
 msgstr "Bonene ya bozangi ya pano ya mopanzi na kati ya lininisa."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:96
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:96
 msgid "Show location bar in new windows"
 msgstr "Monisa esika ya bare na kati ya lininisa"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:97
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:97
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""
 "Soki otie na solo,lininisa oyo efungwami sika ekozala kolakisa esika ya bare."
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:98
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:98
 msgid "Show side pane in new windows"
 msgstr "Monisa pano ya mopanzi na kati ya lininisa"
 
-#: ../data/org.gnome.nautilus.gschema.xml.h:99
+#: ../data/io.github.punkmaxxx.Fathom.gschema.xml.h:99
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr ""
 "Soki otie na solo,lininisa oyo efungwami sika ekozala kolakisa esika ya pano."

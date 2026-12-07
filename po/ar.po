@@ -60,11 +60,11 @@ msgstr "مجلد;مدير;ملفات;قرص;تصفح;نطام الملفات;ن�
 msgid "New Window"
 msgstr "نافذة جديدة"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "استخدم دائما مُدخل الموقع بدلا من شريط المسار"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid ""
 "If set to true, Files will always use a textual input entry for the location "
 "toolbar, instead of the pathbar."
@@ -72,11 +72,11 @@ msgstr ""
 "إذا ضبط كصحيح، فستستخدم دائما نوافذ متصفح الملفات عنصر دَخْل نصي لشريط أدوات "
 "الموقع بدلا من شريط المسار."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "فيما إذا سيفعل البحث التكراري"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid ""
 "Locations in which Files should search subfolders. Available values are "
 "“local-only”, “always”, “never”."
@@ -84,33 +84,33 @@ msgstr ""
 "المواقع التي سيبحث الملفات فيها المجلدات الفرعية. الخيارات المتاحة هي: «محلي-"
 "فقط» و «دائما» و «أبداَ»."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr "صفي تواريخ البحث بتاريخ آخر استخدام أو آخر تعديل"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr "صفي تواريخ البحث بتاريخ آخر استخدام أو آخر تعديل."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "فيما إذا سيظهر عنصر للحذف النهائي في قائمة السياق"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid ""
 "If set to true, Files will show a delete permanently context menu item to "
 "bypass the Trash."
 msgstr ""
 "إذا ضبط كصحيح، فسيُظهر الملفات عنصر قائمة للحذف النهائي متخطياً المهملات."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
 msgstr ""
 "فيما إذا سيظهر عنصر قائمة سياق لإنشاء وصلات من الملفات المنسوخة أو المحددة"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "If set to true, Files will show context menu items to create links from the "
 "copied or selected files."
@@ -118,11 +118,11 @@ msgstr ""
 "إذا ضبط كصحيح، فسيُظهر الملفات عنصر قائمة سياق لإنشاء وصلات من الملفات "
 "المنسوخة أو المحددة."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "متى يعرض عدد العناصر في مجلد"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -134,11 +134,11 @@ msgstr ""
 "only» فلن يظهر التعداد إلا لنظم الملفات المحلية. أما إذا ضبط ل‍\"never\" فلن "
 "يحسب تعداد العناصر أبداً."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "نوع النقر المستخدم لبدأ/فتح الملفات"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -146,11 +146,11 @@ msgstr ""
 "القيم الممكنة هي «single» لبدء الملفات بنقرة واحدة، أو «double» لبدئها بنقر "
 "مزدوج."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Use extra mouse button events in Files"
 msgstr "استخدام أحداث زر الفأرة في الملفات"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Files when either is pressed."
@@ -158,11 +158,11 @@ msgstr ""
 "سيحدد هذا المفتاح إذا ما سيأخذ الملفات أي إجراء للمستخدمين بفأرة لديها أزرار "
 "«رجوع» و «إلى الأمام» عند نقر إحداهما."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "زر الفأرة الذي سيفعل أمر «إلى الأمام» في نافذة المتصفح"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -171,11 +171,11 @@ msgstr ""
 "للمستخدمين بفأرة لديها أزرار «رجوع» و «إلى الأمام»، سينشط هذا المفتاح أمر "
 "«إلى الأمام» في نافذة المتصفح. القيم الممكنة في المدى ما بين ٦ و ١٤."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "زر الفأرة الذي سيفعل أمر «رجوع» في نافذة المتصفح"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -184,11 +184,11 @@ msgstr ""
 "للمستخدمين بفأرة لديها أزرار «رجوع» و «إلى الأمام»، سينشط هذا المفتاح أمر "
 "«إلى الأمام» في نافذة المتصفح. القيم الممكنة في المدى ما بين ٦ و ١٤."
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid "When to show thumbnails of files"
 msgstr "متى تعرض مُصغّرة للملفّات"
 
-#: data/org.gnome.nautilus.gschema.xml:135
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:135
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -202,11 +202,11 @@ msgstr ""
 "أيقونات عامةٌ فقط. عكس ما يوحي به الاسم، سينطبق هذا على أي نوع ملف قابل "
 "للمعاينة."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "Maximum image size for thumbnailing"
 msgstr "حجم الصور الأقصى لعرض المُصّغرات"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -216,11 +216,11 @@ msgstr ""
 "صنع مُصّغرات للصور الكبيرة التي قد تستغرق وقتا طويلا لتحميلها أو قد تستهلك "
 "الكثير من الذاكرة."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "ترتيب التصنيف المبدئي"
 
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -229,11 +229,11 @@ msgstr ""
 "و «size» (الحجم) و «type» (النوع) و «mtime» (تاريخ التعديل) و «atime» (تاريخ "
 "الوصول) و «starred» (عليه نجمة)."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Reverse sort order in new windows"
 msgstr "اقلب ترتيب التصنيف في النوافذ الجديدة"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -244,11 +244,11 @@ msgstr ""
 "الترتيب حسب الاسم سترتب الملفات من \"ي\" إلى \"ا\" عوض أن ترتّب من \"ا\" إلى "
 "\"ي\". إذا رتبت بحسب الحجم فسترتب تنازليتا عوضا عن أن ترتب تصاعديا."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Default folder viewer"
 msgstr "عارض المجلدات المبدئي"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -256,11 +256,11 @@ msgstr ""
 "سيستخدم هذا المنظور عند زيارة مجلد. القيم الممكنة هي «list-view» (منظور "
 "القائمة) و «icon-view» (منظور الأيقونات)."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Whether to show hidden files"
 msgstr "فيما إذا ستعرض الملفات المخفية"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from "
 "“org.gtk.Settings.FileChooser” is now used instead."
@@ -268,11 +268,11 @@ msgstr ""
 "المفتاح مهجور ومتجاهل. مفتاح «show-hidden» (أظهر المخفي) من "
 "«org.gtk.Settings.FileChooser» هو المستعمل الآن."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether GTK 4 settings migration happened"
 msgstr "إذا ما تمت هجرة إعدادات GTK 4"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "Whether settings shared with GtkFileChooser have been migrated from their "
 "GTK 3 keys to the GTK 4 ones."
@@ -280,26 +280,26 @@ msgstr ""
 "إذا ما تم تهجير الإعدادات المشتركة مع GtkFileChooser من مفاتيح GTK 3 إلى "
 "مفاتيح GTK 4."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
 msgstr "فيما إذا سيُفتح المجلد المحوم عليه بعد مهلة أثناء عملية السحب والإفلات"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
 msgstr ""
 "إذا ضبط كصحيح، سيفتح المجلد المحوم عليه أثناء عملية السحب والإفلات بعد مهلة."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
 msgstr "فيما إذا سيُمكن البحث داخل النص تلقائياً عند فتح نافذة\\تبويب جديد"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If set to true, Files will also match the file contents besides the name. "
 "This toggles the default active state, which can still be overridden in the "
@@ -308,11 +308,11 @@ msgstr ""
 "إذا ضبط كصحيح، سيطابق الملفات محتويات الملف بجانب الاسم. هذا سيبدل للحالة "
 "المبدئية النشطة والتي يمكنك تخطيها في منبثة البحث"
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid "How to display file timestamps in the views"
 msgstr "كيفية عرض الأختام الزمنية للملفات في المناظير"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise "
 "the exact date without time. If set to 'detailed', it will always show the "
@@ -322,19 +322,19 @@ msgstr ""
 "لذلك، سيظهر التاريخ بالتحديد دون الوقت. إذا ضبط إلى «detailed» (مفصل)، سيظهر "
 "التاريخ بالضبط والوقت."
 
-#: data/org.gnome.nautilus.gschema.xml:196
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:196
 msgid "Default format for compressing files"
 msgstr "التنسيق المبدئي للملفات المضغوطة"
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid "The format that will be selected when compressing files."
 msgstr "التنسيق المستخدم عند ضغط الملفات."
 
-#: data/org.gnome.nautilus.gschema.xml:204
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:204
 msgid "List of possible captions on icons"
 msgstr "قائمة للعناوين الممكنة للأيقونات"
 
-#: data/org.gnome.nautilus.gschema.xml:205
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:205
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -345,53 +345,53 @@ msgstr ""
 "«type» (النوع) و «date_modified» (تاريخ التعديل) و «owner» (المالك) و "
 "«group» (المجموعة) و «permissions» (التصاريح) و «mime_type» (نوع mime)."
 
-#: data/org.gnome.nautilus.gschema.xml:214
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:214
 msgid "Default icon view zoom level"
 msgstr "مستوى التكبير المبدئي في منظور الأيقونات"
 
-#: data/org.gnome.nautilus.gschema.xml:225
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:225
 msgid "Default list view zoom level"
 msgstr "مستوى التكبير المبدئي في منظور القائمة"
 
-#: data/org.gnome.nautilus.gschema.xml:229
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:229
 msgid "Columns visible in list view"
 msgstr " الأعمدة المرئية في منظور القائمة"
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid "Column order in list view"
 msgstr "ترتيب الأعمدة في منظور القائمة"
 
-#: data/org.gnome.nautilus.gschema.xml:237
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:237
 msgid "Use tree view"
 msgstr "استخدم المنظور الشجري"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
 msgstr "إذا ما ستستخدم الشجرة لتصفح منظور القائمة بدلاً من قائمة مسطحة."
 
-#: data/org.gnome.nautilus.gschema.xml:245
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:245
 msgid "Initial size of the window"
 msgstr "الحجم المبدأي للنافذة"
 
-#: data/org.gnome.nautilus.gschema.xml:246
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:246
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "صف علاقاتي يتضمن العرض والإرتفاع المبدأي لنافذة التطبيق."
 
-#: data/org.gnome.nautilus.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
 msgid "Whether the navigation window should be maximized"
 msgstr "ما إذا وجب أن تكون نافذة الإبحار مكبّرة"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 msgid "Whether the navigation window should be maximized by default."
 msgstr "ما إذا وجب أن تكون نافذة الإبحار مكبّرة مبدئيا."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Initial size of the file chooser window"
 msgstr "الحجم المبدأي لنافذة منتقي الملفات"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr "صف علاقاتي يتضمن العرض والإرتفاع المبدأي لنافذة منتقي الملفات."

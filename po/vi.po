@@ -102,11 +102,11 @@ msgstr "folder;thư;mục;thu;muc;manager;quản;lý;quan;ly;explore;khám;phá;
 msgid "New Window"
 msgstr "Cửa sổ mới"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Luôn dùng mục nhập địa chỉ, thay vào thanh đường dẫn"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid ""
 "If set to true, Files will always use a textual input entry for the location "
 "toolbar, instead of the pathbar."
@@ -114,11 +114,11 @@ msgstr ""
 "Khi bật, Trình duyệt Tập tin sẽ luôn sử dụng vùng nhập văn bản cho thanh "
 "công cụ vị trí, thay vì thanh địa chỉ."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "Nơi nào thực hiện tìm kiếm đệ quy"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid ""
 "Locations in which Files should search subfolders. Available values are "
 "“local-only”, “always”, “never”."
@@ -126,23 +126,23 @@ msgstr ""
 "Những vị trí mà trong đó Trình duyệt Tập tin sẽ tìm kiếm những thư mục con. "
 "Các giá trị khả dụng là “chỉ cục bộ”, “luôn luôn”, “tắt”."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "Bộ lọc thời gian cho tìm kiếm được dùng hoặc là dùng lần cuối hoặc là lần "
 "sửa cuối"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Bộ lọc thời gian cho tìm kiếm được dùng hoặc là dùng lần cuối hoặc là lần "
 "sửa cuối."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Có nên hiển thị mục trình đơn người cảnh để xóa vĩnh viễn hay không"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid ""
 "If set to true, Files will show a delete permanently context menu item to "
 "bypass the Trash."
@@ -150,7 +150,7 @@ msgstr ""
 "Khi bật, Trình duyệt Tập tin sẽ hiển thị thêm tuỳ chọn xoá vĩnh viễn thay vì "
 "bỏ vào Thùng rác."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -158,7 +158,7 @@ msgstr ""
 "Có nên hiển thị các mục trình đơn ngữ cảnh để tạo các liên kết từ các tập "
 "tin đã chép hay chọn không"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "If set to true, Files will show context menu items to create links from the "
 "copied or selected files."
@@ -166,11 +166,11 @@ msgstr ""
 "Khi bật, Tập tin sẽ hiển thị thêm tuỳ chọn để tạo liên kết đến các tập tin "
 "đang chọn hoặc sao chép."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "Khi nào hiển thị số mục trong thư mục"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -182,11 +182,11 @@ msgstr ""
 "đặt “local-only” (chỉ tập tin cục bộ) thì chỉ xem số đếm nếu nằm trên hệ "
 "thống tập tin cục bộ. Nếu đặt “never” (không bao giờ) thì không bao giờ đếm."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "Kiểu nhấn chuột được dùng để chạy/mở tập tin"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -194,11 +194,11 @@ msgstr ""
 "Giá trị có thể là “single” để kích hoạt tập tin chỉ bằng một cái nhấp "
 "chuột,  hoặc “double” để kích hoạt khi nhấp đúp."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Show the package installer for unknown MIME types"
 msgstr "Hiển thị bộ cài đặt gói cho những kiểu MIME không biết"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown MIME "
 "type is opened, in order to search for an app to handle it."
@@ -206,11 +206,11 @@ msgstr ""
 "Có hiển thị cho người dùng hộp thoại trình cài đặt gói trong trường hợp loại "
 "MIME không xác định được mở để tìm kiếm ứng dụng xử lý nó hay không."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Use extra mouse button events in Files"
 msgstr "Sử dụng sự kiện nút chuột phụ trong cửa sổ trình duyệt Tập tin"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Files when either is pressed."
@@ -219,11 +219,11 @@ msgstr ""
 "quyết định bất kì hành động nào xảy ra bên trong Trình duyệt Tập tin khi nó "
 "được nhấn."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "Nút chuột để kích hoạt lệnh “Kế tiếp” trong cửa sổ trình duyệt"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -233,11 +233,11 @@ msgstr ""
 "gán giá trị mà nút kích hoạt lệnh “Kế tiếp” trong cửa sổ trình duyệt. Giá "
 "trị có thể giữa 6 và 14."
 
-#: data/org.gnome.nautilus.gschema.xml:133
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:133
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "Nút chuột để kích hoạt lệnh “Lùi” trong cửa sổ trình duyệt"
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -247,11 +247,11 @@ msgstr ""
 "gán giá trị mà nút kích hoạt lệnh “Lùi” trong cửa sổ trình duyệt. Giá trị có "
 "thể giữa 6 và 14."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "When to show thumbnails of files"
 msgstr "Khi để hiển thị ảnh thu nhỏ của tập tin"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -267,11 +267,11 @@ msgstr ""
 "tên có thể gợi ý nội dung, các cài đặt này áp dụng cho tất cả kiểu tập tin "
 "xem thử được."
 
-#: data/org.gnome.nautilus.gschema.xml:144
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:144
 msgid "Maximum image size for thumbnailing"
 msgstr "Kích cỡ ảnh tối đa để tạo ảnh dạng thu nhỏ"
 
-#: data/org.gnome.nautilus.gschema.xml:145
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:145
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -282,11 +282,11 @@ msgstr ""
 "tập tin có kích thước lớn làm mất nhiều thời gian để tải và dùng nhiều bộ "
 "nhớ."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Default sort order"
 msgstr "Thứ tự sắp xếp mặc định"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -295,11 +295,11 @@ msgstr ""
 "tên, “size” - kích cỡ, “type” - kiểu, “mtime” - thời điểm sửa, “atime” - "
 "thời điểm truy cập và “starred” - lúc đánh dấu."
 
-#: data/org.gnome.nautilus.gschema.xml:157
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:157
 msgid "Reverse sort order in new windows"
 msgstr "Đảo lại thứ tự sắp xếp trong cửa sổ mới"
 
-#: data/org.gnome.nautilus.gschema.xml:158
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:158
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -310,11 +310,11 @@ msgstr ""
 "Vd: nếu sắp theo tên thì sắp từ “z” đến “a” thay vì từ “a” đến “z”; nếu sắp "
 "theo kích cỡ, sắp theo thứ tự giảm thay vì tăng."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Default folder viewer"
 msgstr "Kiểu trình bày thư mục mặc định"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -322,11 +322,11 @@ msgstr ""
 "Khi một thư mục được truy cập, kiểu xem này được sử dụng. Các giá trị có thể "
 "là “dạng xem danh sách” và “dạng xem biểu tượng”."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether to show hidden files"
 msgstr "Có hiện các tập tin ẩn hay không"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from "
 "“org.gtk.Settings.FileChooser” is now used instead."
@@ -334,11 +334,11 @@ msgstr ""
 "Khóa này không còn tiếp tục được dùng nữa và sẽ bị bỏ qua. Khóa “show-"
 "hidden” từ “org.gtk.Settings.FileChooser” bây giờ sẽ được dùng để thay thế."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid "Whether GTK 4 settings migration happened"
 msgstr "Có nên nâng cấp các cài đặt sang GTK 4"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "Whether settings shared with GtkFileChooser have been migrated from their "
 "GTK 3 keys to the GTK 4 ones."
@@ -346,7 +346,7 @@ msgstr ""
 "Liệu các cài đặt được chia sẻ với GtkFileChooser đã được nâng cấp từ các "
 "khóa GTK 3 lên GTK 4 không."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -354,7 +354,7 @@ msgstr ""
 "Có cho phép mở thư mục khi con trỏ di chuyển qua sau khi chờ quá lâu khi "
 "thực hiện thao tác kéo thả hay không"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -362,7 +362,7 @@ msgstr ""
 "Nếu được đặt, khi thực hiện thao tác kéo thả thư mục có con chuột di chuyển "
 "qua sẽ tự động mở sau một khoảng thời gian nhất định."
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
@@ -370,7 +370,7 @@ msgstr ""
 "Có để tìm kiếm toàn văn được bật theo mặc định hay không khi mở một cửa sổ "
 "hoặc thẻ mới"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to true, Files will also match the file contents besides the name. "
 "This toggles the default active state, which can still be overridden in the "
@@ -379,11 +379,11 @@ msgstr ""
 "Khi bật, thì Nautilus sẽ mặc định đồng thời khớp nội dung tập tin bên cạnh "
 "tên. Bạn vẫn có thể tạm thời thay đổi trong popover tìm kiếm"
 
-#: data/org.gnome.nautilus.gschema.xml:193
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:193
 msgid "How to display file timestamps in the views"
 msgstr "Cách hiển thị mục thời gian trong bộ hiển thị "
 
-#: data/org.gnome.nautilus.gschema.xml:194
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:194
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise "
 "the exact date without time. If set to 'detailed', it will always show the "
@@ -393,19 +393,19 @@ msgstr ""
 "với thời gian, còn lại sẽ hiển thị chính xác ngày giờ. Nếu đặt dạng 'chi "
 "tiết', luôn hiển thị chính xác ngày giờ."
 
-#: data/org.gnome.nautilus.gschema.xml:201
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:201
 msgid "Default format for compressing files"
 msgstr "Định dạng mặc định khi nén các tập tin"
 
-#: data/org.gnome.nautilus.gschema.xml:202
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:202
 msgid "The format that will be selected when compressing files."
 msgstr "Định dạng mà nó sẽ được chọn khi nén các tập tin."
 
-#: data/org.gnome.nautilus.gschema.xml:209
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:209
 msgid "List of possible captions on icons"
 msgstr "Danh sách phụ đề có thể dùng trên biểu tượng"
 
-#: data/org.gnome.nautilus.gschema.xml:210
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:210
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -417,27 +417,27 @@ msgstr ""
 "chủ sở hữu, “group” — nhóm sở hữu, “permissions” — quyền truy cập và "
 "“mime_type” — kiểu MIME."
 
-#: data/org.gnome.nautilus.gschema.xml:219
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:219
 msgid "Default icon view zoom level"
 msgstr "Mức phóng đại biểu tượng mặc định"
 
-#: data/org.gnome.nautilus.gschema.xml:230
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:230
 msgid "Default list view zoom level"
 msgstr "Mức phóng đại mặc định khi xem dưới dạng danh sách"
 
-#: data/org.gnome.nautilus.gschema.xml:234
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:234
 msgid "Columns visible in list view"
 msgstr "Cột hiển thị trong kiểu trình bày danh sách"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid "Column order in list view"
 msgstr "Thứ tự cột trong kiểu trình bày danh sách"
 
-#: data/org.gnome.nautilus.gschema.xml:242
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:242
 msgid "Use tree view"
 msgstr "Xem dạng cây"
 
-#: data/org.gnome.nautilus.gschema.xml:243
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:243
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -445,21 +445,21 @@ msgstr ""
 "Có để một cây sẽ được dùng cho bộ điều hướng hiển thị danh sách thay vì sử "
 "dụng danh sách dạng phẳng hay không."
 
-#: data/org.gnome.nautilus.gschema.xml:250
-#: data/org.gnome.nautilus.gschema.xml:260
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:260
 msgid "Initial size of the window"
 msgstr "Cỡ của cửa sổ khi khởi tạo"
 
-#: data/org.gnome.nautilus.gschema.xml:251
-#: data/org.gnome.nautilus.gschema.xml:261
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:261
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "Bản ghi chứa chiều rộng và cao khi khởi động của cửa sổ ứng dụng."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Whether the navigation window should be maximized"
 msgstr "Có để cửa sổ điều hướng phóng to hết cỡ không"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Có mặc định phóng to cửa sổ không."
 

@@ -2003,11 +2003,11 @@ msgstr "Ҷустуҷӯи “%s”"
 msgid "Unable to complete the requested search"
 msgstr "Ҷустуҷӯи дархостшуда ба анҷом нарасид"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:1
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:1
 msgid "Where to position newly open tabs in browser windows."
 msgstr "Ҷойгиршавии варақаҳои кушодашудаи нав дар равзанаҳои браузер."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:2
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:2
 #, fuzzy
 msgid ""
 "If set to \"after-current-tab\", then new tabs are inserted after the "
@@ -2015,11 +2015,11 @@ msgid ""
 "tab list."
 msgstr "_Варақаи нав"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:3
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:3
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Ҳамеша истифодаи воридкунии ҷой_гиршавӣ ба ивази навори ҷойгиршавӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:4
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:4
 #, fuzzy
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
@@ -2028,12 +2028,12 @@ msgstr ""
 "Оё пасванди Nautilus бояд баёнияҳои ислоҳи хатоҳоро намоиш диҳад ё не. Агар "
 "ҷавоб \"ҳа\" бошад, қимат бояд ба \"true\" таъин карда шавад."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:5
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:5
 #, fuzzy
 msgid "Whether to ask for confirmation when deleting files, or emptying Trash"
 msgstr "Пурсидан пеш _аз холӣ кардани сабад ё нест кардани файлҳо"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:6
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:6
 #, fuzzy
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
@@ -2043,11 +2043,11 @@ msgstr ""
 "намепурсад. Агар интиқоли яке аз файлҳо ба партов номумкин бошад, он савол "
 "мепурсад ва ба ҷои он нест мекунад."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:7
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:7
 msgid "Whether to enable immediate deletion"
 msgstr "Имкони фаъол кардани несткунии фаврӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:8
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:8
 #, fuzzy
 msgid ""
 "If set to true, then Nautilus will have a feature allowing you to delete a "
@@ -2058,11 +2058,11 @@ msgstr ""
 "дошта шавад. Барои ин хусусият қисми диски алоҳидаи /boot лозим аст, ки дар "
 "он ҳаста ва initrd нигоҳ дошта мешаванд."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:9
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:9
 msgid "When to show number of items in a folder"
 msgstr "Мавриди намоиш додани миқдори объектҳо дар ҷузвдон"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:10
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:10
 #, fuzzy
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
@@ -2074,22 +2074,22 @@ msgstr ""
 "имконоти 'Агар танҳои як мавсим' (пешфарз), 'ҳамеша' ва 'Ҳеҷ гоҳ' имконпазир "
 "аст."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:11
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:11
 msgid "Type of click used to launch/open files"
 msgstr "Навъи зеркунӣ барои кушодан/иҷро кардани файлҳо"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:12
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:12
 #, fuzzy
 msgid ""
 "Possible values are \"single\" to launch files on a single click, or \"double"
 "\" to launch them on a double click."
 msgstr "зеркунии дубора"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:13
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:13
 msgid "What to do with executable text files when activated"
 msgstr "Фармон барои файлҳои матнии иҷрошаванда баъд аз фаъолсозӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:14
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:14
 #, fuzzy
 msgid ""
 "What to do with executable text files when they are activated (single or "
@@ -2098,23 +2098,23 @@ msgid ""
 "text files."
 msgstr "Чӣ бояд кард"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:15
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:15
 msgid "Show the package installer for unknown mime types"
 msgstr "Намоиш додани насбкунандаи бастаҳо барои намудҳои мими номаълум"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:16
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:16
 #, fuzzy
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown mime "
 "type is opened, in order to search for an application to handle it."
 msgstr "Намуди MIME -и номаълум"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:17
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:17
 #, fuzzy
 msgid "Use extra mouse button events in Nautilus' browser window"
 msgstr "Тугмаи муш барои истифода дар ҳолати сканкунӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:18
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:18
 #, fuzzy
 msgid ""
 "For users with mice that have \"Forward\" and \"Back\" buttons, this key "
@@ -2122,12 +2122,12 @@ msgid ""
 "pressed."
 msgstr "_Сигнали бип барои тугмаи табдилдиҳандаи зершуда"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:19
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:19
 #, fuzzy
 msgid "Mouse button to activate the \"Forward\" command in browser window"
 msgstr "Тугмаи \"Ба пеш\""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:20
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:20
 #, fuzzy
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
@@ -2135,12 +2135,12 @@ msgid ""
 "Possible values range between 6 and 14."
 msgstr "Тугмаи \"Ба пеш\""
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:21
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:21
 #, fuzzy
 msgid "Mouse button to activate the \"Back\" command in browser window"
 msgstr "Тугмаи бозгашт"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:22
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:22
 #, fuzzy
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
@@ -2148,11 +2148,11 @@ msgid ""
 "Possible values range between 6 and 14."
 msgstr "Тугмаи бозгашт"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:23
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:23
 msgid "When to show thumbnails of files"
 msgstr "Мавриди намоиши эскизҳои файлҳо"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:24
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:24
 #, fuzzy
 msgid ""
 "Speed tradeoff for when to show a file as a thumbnail. If set to \"always\" "
@@ -2192,11 +2192,11 @@ msgstr ""
 "NEMO_SCRIPT_NEXT_PANE_CURRENT_URI: URI барои ҷойгиршавии ҷорӣ дар панҷараки "
 "ғайрифаъоли равзанаи намуди тақсимшуда"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:25
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:25
 msgid "Maximum image size for thumbnailing"
 msgstr "Андозаи калонтарин барои эскизи тасвир"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:26
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:26
 #, fuzzy
 msgid ""
 "Images over this size (in bytes) won't be thumbnailed. The purpose of this "
@@ -2208,22 +2208,22 @@ msgstr ""
 "ҷустуҷӯи чуқуртар тасвири ISO-ро пайдо мекунад, аммо ин метавонад вақти "
 "зиёдро гирад."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:27
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:27
 msgid "Show folders first in windows"
 msgstr "Намоиш додани аввал ҷузвдонҳо дар равзанаҳо"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:28
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:28
 #, fuzzy
 msgid ""
 "If set to true, then Nautilus shows folders prior to showing files in the "
 "icon and list views."
 msgstr "Нигоҳ доштани намудҳо барои ҷузвдонҳои алоҳида"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:29
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:29
 msgid "Default sort order"
 msgstr "Тартиби мутаррабсозии пешфарз"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:30
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:30
 #, fuzzy
 msgid ""
 "The default sort-order for items in the icon view. Possible values are \"name"
@@ -2232,11 +2232,11 @@ msgstr ""
 "Кадом меёърҳо барои ба тартиб даровардани файлҳо бояд истифода шавад. "
 "Қиматҳои эҳтимолӣ: ном, андоза, намуд, вақт, масир."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:31
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:31
 msgid "Reverse sort order in new windows"
 msgstr "Баръакс кардани мураттабсозӣ дар равзанаҳои нав"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:32
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:32
 #, fuzzy
 msgid ""
 "If true, files in new windows will be sorted in reverse order. ie, if sorted "
@@ -2245,11 +2245,11 @@ msgid ""
 "incrementally they will be sorted decrementally."
 msgstr "Нигоҳ доштани нишонаҳо дар қаторҳо аз рӯи андоза"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:33
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:33
 msgid "Default folder viewer"
 msgstr "Тамошобини ҷузвдонҳои пешфарз"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:34
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:34
 #, fuzzy
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
@@ -2257,22 +2257,22 @@ msgid ""
 "and \"icon-view\"."
 msgstr "Намоиш додани ҷузвдони ҷорӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:35
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:35
 msgid "Whether to show hidden files"
 msgstr "Интихоби намоиш додани файлҳои ноаён"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:36
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:36
 #, fuzzy
 msgid ""
 "This key is deprecated and ignored. The \"show-hidden\" key from \"org.gtk."
 "Settings.FileChooser\" is now used instead."
 msgstr "*DEPRECATED* ин имкон нодида гирифта мешавад"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:37
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:37
 msgid "Bulk rename utility"
 msgstr "Барномаи номивазкунии гурӯҳӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:38
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:38
 #, fuzzy
 msgid ""
 "If set, Nautilus will append URIs of selected files and treat the result as "
@@ -2285,11 +2285,11 @@ msgstr ""
 "фармоиширо ворид кунед ё интихоб намоед. Шумо метавонед ин фармонро танҳо як "
 "бор истифода баред, ё ин ки онро барои ҳамаи файлҳои ин намуд танзим кунед."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:39
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:39
 msgid "List of possible captions on icons"
 msgstr "Рӯйхати зернависҳои имконпазир барои нишонаҳо"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:40
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:40
 #, fuzzy
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
@@ -2298,27 +2298,27 @@ msgid ""
 "\"permissions\", and \"mime_type\"."
 msgstr "Зернависҳои нишонаҳо"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:41
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:41
 msgid "Default icon zoom level"
 msgstr "Сатҳи танзими андозаи нишонаҳои пешфарз"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:42
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:42
 msgid "Default zoom level used by the icon view."
 msgstr "Сатҳи танзими андозаи пешфарз барои намоиши нишонаҳо."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:43
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:43
 msgid "Default Thumbnail Icon Size"
 msgstr "Андозаи пешфарз барои нишонаи эскиз"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:44
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:44
 msgid "The default size of an icon for a thumbnail in the icon view."
 msgstr "Андозаи пешфарз барои нишонаи эскиз дар намуди нишонаҳо."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:45
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:45
 msgid "Text Ellipsis Limit"
 msgstr "Ҳудуди элипсиси матн"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:47
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:47
 #, fuzzy, no-c-format
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
@@ -2337,54 +2337,54 @@ msgid ""
 "larger (200%), largest (400%)"
 msgstr "Сатҳи танзими андозаи рӯйхати _пешфарз:"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:48
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:48
 msgid "Default list zoom level"
 msgstr "Сатҳи танзими андозаи рӯйхати _пешфарз:"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:49
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:49
 msgid "Default zoom level used by the list view."
 msgstr "Сатҳи танзими андозаи пешфарз барои намоиши рӯйхат."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:50
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:50
 msgid "Default list of columns visible in the list view"
 msgstr "Рӯйхати сутунҳои намоёни пешфарз дар намоиши рӯйхат"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:51
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:51
 msgid "Default list of columns visible in the list view."
 msgstr "Рӯйхати сутунҳои намоёни пешфарз дар намоиши рӯйхат."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:52
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:52
 msgid "Default column order in the list view"
 msgstr "Тартиби сутунҳои пешфарз дар намоиши рӯйхат"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:53
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:53
 msgid "Default column order in the list view."
 msgstr "Тартиби сутунҳои пешфарз дар намоиши рӯйхат."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:54
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:54
 msgid "Use tree view"
 msgstr "Истифодаи намоиши дарахтӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:55
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:55
 #, fuzzy
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat list"
 msgstr "Оё дар намоиши дарахт хатҳои дарахт кашида шаванд"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:56
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:56
 msgid "Desktop font"
 msgstr "Шрифти мизи корӣ "
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:57
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:57
 #, fuzzy
 msgid "The font description used for the icons on the desktop."
 msgstr "Тавсифи шрифт"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:58
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:58
 msgid "Home icon visible on desktop"
 msgstr "Намоиш додани нишонаи ҷузвдони асосӣ дар мизи корӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:59
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:59
 #, fuzzy
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
@@ -2393,44 +2393,44 @@ msgstr ""
 "Агар муҳити мизи корӣ ҷузвдони мизи кориро намоиш диҳад, қимати TRUE-ро "
 "танзим кунед, агар намоиш надиҳад, қимати FALSE-ро танзим кунед."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:60
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:60
 msgid "Trash icon visible on desktop"
 msgstr "Намоиш додани нишонаи сабад дар мизи корӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:61
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:61
 #, fuzzy
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
 msgstr "Намоиш додани нишонаи сабад дар мизи корӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:62
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:62
 msgid "Show mounted volumes on the desktop"
 msgstr "Намоиш додани ҳаҷмҳои васлшуда дар мизи корӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:63
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:63
 #, fuzzy
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
 msgstr "Ҳаҷмҳои васлшуда"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:64
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:64
 msgid "Network Servers icon visible on the desktop"
 msgstr "Намоиш додани нишонаи серверҳои шабакавӣ дар мизи корӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:65
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:65
 #, fuzzy
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
 msgstr "Номи нишонаи серверҳои шабакавӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:66
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:66
 msgid "Desktop home icon name"
 msgstr "Номи нишонаи ҷузвдони асосӣ дар мизи корӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:67
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:67
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
@@ -2438,11 +2438,11 @@ msgstr ""
 "Ин ном метавонад танзим карда шавад, агар шумо хоҳед, ки номи фармоишӣ барои "
 "нишонаи ҷузвдони асосӣ дар мизи корӣ намоиш дода шавад."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:68
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:68
 msgid "Desktop trash icon name"
 msgstr "Номи нишонаи сабад дар мизи корӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:69
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:69
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
@@ -2450,11 +2450,11 @@ msgstr ""
 "Ин ном метавонад танзим карда шавад, агар шумо хоҳед, ки номи фармоишӣ барои "
 "нишонаи сабад дар мизи корӣ намоиш дода шавад."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:70
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:70
 msgid "Network servers icon name"
 msgstr "Номи нишонаи серверҳои шабакавӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:71
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:71
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -2462,7 +2462,7 @@ msgstr ""
 "Ин ном метавонад танзим карда шавад, агар шумо хоҳед, ки номи фармоишӣ барои "
 "нишонаи серверҳои шабакавӣ дар мизи корӣ намоиш дода шавад."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:72
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:72
 #, fuzzy
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
@@ -2471,63 +2471,63 @@ msgid ""
 "limit is imposed on the number of displayed lines."
 msgstr "Миқдори хатҳо"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:73
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:73
 msgid "Fade the background on change"
 msgstr "Мағв кардани пасзамина ҳангоми тағйирдиҳӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:74
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:74
 #, fuzzy
 msgid ""
 "If set to true, then Nautilus will use a fade effect to change the desktop "
 "background."
 msgstr "Тағйир додани пасзаминаи _мизи корӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:75
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:75
 #, fuzzy
 msgid "The geometry string for a navigation window."
 msgstr "Кушодан дар равзанаи идоракунӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:76
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:76
 #, fuzzy
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
 msgstr "САТР"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:77
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:77
 #, fuzzy
 msgid "Whether the navigation window should be maximized."
 msgstr "Интихоби ҳолати равзана дар ҳадди аксар"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:78
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:78
 #, fuzzy
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Интихоби ҳолати равзана дар ҳадди аксар"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:79
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:79
 msgid "Width of the side pane"
 msgstr "Бари панҷараки ҷонибӣ"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:80
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:80
 msgid "The default width of the side pane in new windows."
 msgstr "Бари пешфарзи панҷараки ҷонибӣ дар равзанаҳои нав."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:81
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:81
 msgid "Show location bar in new windows"
 msgstr "Намоиш додани навори ҷойгиршавӣ дар равзанаҳои нав"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:82
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:82
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""
 "Агар ба қимати true танзим шавад, равзанаҳои кушодашудаи нав бо навори "
 "ҷойгиршавӣ кушода мешаванд."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:83
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:83
 msgid "Show side pane in new windows"
 msgstr "Намоиш додан панҷараки ҷонибӣ дар равзанаҳои нав"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:84
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:84
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr ""
 "Агар ба қимати true танзим шавад, равзанаҳои кушодашудаи нав бо навори "

@@ -84,11 +84,11 @@ msgstr "mape;pārvaldnieks;pārlūkot;disks;datņu sistēma;datne;nautilus;"
 msgid "New Window"
 msgstr "Jauns logs"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Vienmēr lietot vietas ievadlauku, nevis ceļa joslu"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid ""
 "If set to true, Files will always use a textual input entry for the location "
 "toolbar, instead of the pathbar."
@@ -96,11 +96,11 @@ msgstr ""
 "Ja iestatīts uz “true” (patiess), Datnes vienmēr lietos teksta ievada lauku "
 "adreses rīkjoslai, nevis ceļa joslai."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "Kur veikt rekursīvo meklēšanu"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid ""
 "Locations in which Files should search subfolders. Available values are "
 "“local-only”, “always”, “never”."
@@ -108,23 +108,23 @@ msgstr ""
 "Vietas, kur Datnes meklēs arī apakšmapēs. Pieejamās vērtības ir “local-"
 "only”, “always” un “never”."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "Filtrēt meklēšanas datumus izmantojot vai nu pēdējo izmantošanas reizi, vai "
 "arī pēdējo modificēšanas reizi"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Filtrēt meklēšanas datumus izmantojot vai nu pēdējo izmantošanas reizi, vai "
 "arī pēdējo modificēšanas reizi."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Vai rādīt konteksta izvēlnes vienumu neatgriezeniskai dzēšanai"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid ""
 "If set to true, Files will show a delete permanently context menu item to "
 "bypass the Trash."
@@ -132,7 +132,7 @@ msgstr ""
 "Ja iestatīts uz “true” (patiess), Datnes konteksta izvēlnē rādīs vienumu "
 "neatgriezeniskai dzēšanai, kas apiet miskasti."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -140,7 +140,7 @@ msgstr ""
 "Vai rādīt konteksta izvēlni, lai veidotu saites no kopētām vai atlasītajām "
 "datnēm"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "If set to true, Files will show context menu items to create links from the "
 "copied or selected files."
@@ -148,11 +148,11 @@ msgstr ""
 "Ja iestatīts uz “true” (patiess), Datnes rādīs konteksta izvēlnes vienumu, "
 "lai veidotu saites no kopētām vai atlasītajām datnēm."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "Kad rādīt vienumu skaitu mapē"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -163,11 +163,11 @@ msgstr ""
 "rāda vienmēr, pat ja mape atrodas uz attāla servera. Ja iestatīts uz “local-"
 "only”, tad rāda tikai vietējām mapēm. Ja iestatīts uz “never”, nerāda nekad."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "Datņu palaišanai/atvēršanai lietotais klikšķa veids"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -175,11 +175,11 @@ msgstr ""
 "Iespējamās vērtības ir “single”, lai atvērtu datnes ar vienu klikšķi, vai "
 "“double”, lai atvērtu datnes ar dubultklikšķi."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Show the package installer for unknown MIME types"
 msgstr "Rādīt pakotņu instalatoru nezināmiem MIME tipiem"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown MIME "
 "type is opened, in order to search for an app to handle it."
@@ -187,11 +187,11 @@ msgstr ""
 "Vai rādīt lietotājam pakotņu instalatora dialogu nezināma MIME tipa "
 "gadījumā, lai meklētu lietotni tā pārvaldīšanai."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Use extra mouse button events in Files"
 msgstr "Izmantot papildus peles pogu notikumus Datnēs"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Files when either is pressed."
@@ -200,11 +200,11 @@ msgstr ""
 "noteikts, vai jebkāda darbība tiek veikta Datnēm, ja kaut viena no šīm pogām "
 "ir nospiesta."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "Peles poga, ar ko aktivizēt “Uz priekšu” komandu pārlūka logā"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -214,11 +214,11 @@ msgstr ""
 "iestatīs, kura poga aktivizēs “Uz priekšu” komandu pārlūka logā. Iespējamās "
 "vērtības ir robežās no 6 līdz 14."
 
-#: data/org.gnome.nautilus.gschema.xml:133
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:133
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "Peles poga, ar ko aktivizēt “Atpakaļ” komandu pārlūka logā"
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -228,11 +228,11 @@ msgstr ""
 "iestatīs, kura poga aktivizēs “Atpakaļ” komandu pārlūka logā. Iespējamās "
 "vērtības ir robežās no 6 līdz 14."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "When to show thumbnails of files"
 msgstr "Kad rādīt datņu sīktēlus"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -247,11 +247,11 @@ msgstr ""
 "ikonu. Neskatoties uz ko varētu norādīt nosaukums, šis attiecas uz jebkuru "
 "priekšskatāmu datnes veidu."
 
-#: data/org.gnome.nautilus.gschema.xml:144
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:144
 msgid "Maximum image size for thumbnailing"
 msgstr "Maksimālais attēla izmērs sīktēlu taisīšanai"
 
-#: data/org.gnome.nautilus.gschema.xml:145
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:145
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -261,11 +261,11 @@ msgstr ""
 "Nolūks ir izvairīties no sīktēlu veidošanas lieliem attēliem - tas var "
 "prasīt daudz laika un atmiņas."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Default sort order"
 msgstr "Noklusējuma secība kārtošanai"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -274,11 +274,11 @@ msgstr ""
 "– nosaukums, “size” – izmērs, “type” – tips,  “mtime” – izmaiņu datums, "
 "“atime” – piekļuves laiks un “starred” – atzīmētās."
 
-#: data/org.gnome.nautilus.gschema.xml:157
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:157
 msgid "Reverse sort order in new windows"
 msgstr "Pretēja kārtošanas secība jaunos logos"
 
-#: data/org.gnome.nautilus.gschema.xml:158
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:158
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -289,11 +289,11 @@ msgstr ""
 "secībā, t.i. tā vietā lai datnes tiktu kārtotas no “a” līdz “z”, tās tiks "
 "kārtotas no “z” un “a”."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Default folder viewer"
 msgstr "Noklusējuma skatītājs mapēm"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -301,11 +301,11 @@ msgstr ""
 "Kad tiek skatīta mape, tiek lietots šis skatītājs. Iespējamās vērtības ir "
 "“list-view” un “icon-view”."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether to show hidden files"
 msgstr "Vai rādīt slēptās datnes"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from “org.gtk."
 "Settings.FileChooser” is now used instead."
@@ -313,11 +313,11 @@ msgstr ""
 "Šī atslēga ir novecojusi un ignorēta. Tagad tiek izmantota atslēga “show-"
 "hidden” no “org.gtk.Settings.FileChooser”"
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid "Whether GTK 4 settings migration happened"
 msgstr "Vai ir notikusi GTK 4 iestatījumu migrēšana"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "Whether settings shared with GtkFileChooser have been migrated from their "
 "GTK 3 keys to the GTK 4 ones."
@@ -325,7 +325,7 @@ msgstr ""
 "Vai iestatījumi, kas ir kopīgi ar GtkFileChooser, ir pārmigrētas no to GTK 3 "
 "atslēgām uz GTK 4 versijām."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -333,7 +333,7 @@ msgstr ""
 "Vai pēc kāda laika atvērt mapi, virs kura ir novietots peles rādītājs, kad "
 "veic “vilkt un nomest”"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -341,7 +341,7 @@ msgstr ""
 "Ja iestatīts, kad veic “vilkt un nomest” darbību, pēc kāda laika automātiski "
 "atvērsies mape, virs kuras atrodas peles rādītājs."
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
@@ -349,7 +349,7 @@ msgstr ""
 "Vai pēc noklusējuma atstāt ieslēgtu pilna teksta meklēšanu, kad atver jaunu "
 "logu vai cilni"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to true, Files will also match the file contents besides the name. "
 "This toggles the default active state, which can still be overridden in the "
@@ -359,11 +359,11 @@ msgstr ""
 "nosaukumu. Tas pārslēdz noklusējuma aktīvo stāvokli, ko var pārrakstīt "
 "meklēšanas joslā"
 
-#: data/org.gnome.nautilus.gschema.xml:193
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:193
 msgid "How to display file timestamps in the views"
 msgstr "Kā skatos attēlot datņu laika nospiedumus"
 
-#: data/org.gnome.nautilus.gschema.xml:194
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:194
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise "
 "the exact date without time. If set to 'detailed', it will always show the "
@@ -373,19 +373,19 @@ msgstr ""
 "laiku, citādi precīzu datumu bez laika. Ja iestatīts uz “detalizēts”, "
 "vienmēr rādīs precīzu datumu un laiku."
 
-#: data/org.gnome.nautilus.gschema.xml:201
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:201
 msgid "Default format for compressing files"
 msgstr "Noklusējuma formāts datņu saspiešanai"
 
-#: data/org.gnome.nautilus.gschema.xml:202
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:202
 msgid "The format that will be selected when compressing files."
 msgstr "Formāts, ko izmantos, saspiežot datnes."
 
-#: data/org.gnome.nautilus.gschema.xml:209
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:209
 msgid "List of possible captions on icons"
 msgstr "Saraksts ar ikonu iespējamajiem parakstiem"
 
-#: data/org.gnome.nautilus.gschema.xml:210
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:210
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -396,27 +396,27 @@ msgstr ""
 "“date_modified”, “date_changed”, “owner”, “group”, “permissions”, un "
 "“mime_type”."
 
-#: data/org.gnome.nautilus.gschema.xml:219
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:219
 msgid "Default icon view zoom level"
 msgstr "Noklusējuma līmenis ikonu skata tālummaiņai"
 
-#: data/org.gnome.nautilus.gschema.xml:230
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:230
 msgid "Default list view zoom level"
 msgstr "Noklusējuma līmenis saraksta skata tālummaiņai"
 
-#: data/org.gnome.nautilus.gschema.xml:234
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:234
 msgid "Columns visible in list view"
 msgstr "Saraksta skatā redzamo kolonnu saraksts"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid "Column order in list view"
 msgstr "Kolonnu secība saraksta skatā"
 
-#: data/org.gnome.nautilus.gschema.xml:242
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:242
 msgid "Use tree view"
 msgstr "Lietot koka skatu"
 
-#: data/org.gnome.nautilus.gschema.xml:243
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:243
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -424,21 +424,21 @@ msgstr ""
 "Vai saraksta skata navigācijai jāizmanto koka skats, nevis vienkāršs "
 "saraksts."
 
-#: data/org.gnome.nautilus.gschema.xml:250
-#: data/org.gnome.nautilus.gschema.xml:260
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:260
 msgid "Initial size of the window"
 msgstr "Loga sākotnējais izmērs"
 
-#: data/org.gnome.nautilus.gschema.xml:251
-#: data/org.gnome.nautilus.gschema.xml:261
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:261
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "Kortežs, kas satur lietotnes loga sākotnējo platumu un augstumu."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Whether the navigation window should be maximized"
 msgstr "Vai navigācijas logam pēc noklusējuma jābūt minimizētam"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Vai navigācijas logam pēc noklusējuma jābūt maksimizētam."
 

@@ -42,11 +42,11 @@ msgstr "folder;manager;explore;disk;filesystem;nautilus;"
 msgid "New Window"
 msgstr "ახალი ფანჯარა"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "გეზის ზოლის ნაცვლად, ყოველთვის მისამართის ზოლის გამოყენება"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid ""
 "If set to true, Files will always use a textual input entry for the location "
 "toolbar, instead of the pathbar."
@@ -54,11 +54,11 @@ msgstr ""
 "თუ მონიშნულია, Files ბილიკის ზოლის მაგიერ ტექსტის შეყვანის შესაძლებლობის "
 "მქონე მისამართის ზოლს გამოიყენებს."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "სად მოხდება რეკურსიული ძებნა"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid ""
 "Locations in which Files should search subfolders. Available values are "
 "“local-only”, “always”, “never”."
@@ -67,21 +67,21 @@ msgstr ""
 "მნიშვნელობებია \"local-only\" (მხოლოდ ლოკალური), \"always\" (ყოველთვის) და "
 "\"never\" (არასოდეს)."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "გაფილტრეთ ძებნის თარიღები ბოლოს გამოყენებული ან ბოლო ცვლილების თარიღებით"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "გაფილტრეთ ძებნის თარიღები ბოლოს გამოყენებული ან ბოლო ცვლილების თარიღებით."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "კონტექსტურ მენიუში სამუდამოდ წაშლის ფუნქციის ჩვენება"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid ""
 "If set to true, Files will show a delete permanently context menu item to "
 "bypass the Trash."
@@ -89,7 +89,7 @@ msgstr ""
 "თუ მონიშნულია, Files მოითხოვს დადასტურებას ნაგვის ყუთის დაცარიელების ან "
 "ფაილების წაშლის შემთხვევაში."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -97,7 +97,7 @@ msgstr ""
 "ვაჩვენო თუ არა კონტექსტური მენიუს პუნქტები დაკოპირებულ ან არჩეულ ფაილებამდე "
 "ბმულების შესაქმნელად"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "If set to true, Files will show context menu items to create links from the "
 "copied or selected files."
@@ -105,11 +105,11 @@ msgstr ""
 "თუ მონიშნულია, Files აჩვენებს კონტექსტური მენიუს ელემენტებს, რომ შექმნათ "
 "ბმულები შექმნილი ან მონიშნული ფაილებიდან."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "საქაღალდეში მყოფი ელემენტების რაოდენობის ჩვენება"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -123,11 +123,11 @@ msgstr ""
 "სისტემებისთვის იქნება ნაჩვენები. თუ დაყენებულია 'არასდროს', ელემენტების "
 "რაოდენობის დათვლით თავს არ შევიწუხებ."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "დაწკაპუნების ტიპი, გამოიყენება ფაილთა გაშვება/გახსნისათვის"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -135,11 +135,11 @@ msgstr ""
 "შესაძლებელი მნიშვნელობებია \"ერთმაგი\": ერთმაგი წკაპით ფაილების გაშვება, ან "
 "\"ორმაგი\": ორმაგი წკაპით ფაილების გაშვება."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Use extra mouse button events in Files"
 msgstr "Files-ში დამატებითი თაგუნას ღილაკის მოვლენების გამოყენება"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Files when either is pressed."
@@ -148,11 +148,11 @@ msgstr ""
 "პარამეტრი განსაზღვრავს, რა მოხდება Files-ის შიგნით, თუ რომელიმე მათგანს "
 "დააწვებით."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "თაგუნას ღილაკი ბრაუზერის ფანჯარაში \"წინ\" ბრძანების გასააქტიურებლად"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -162,11 +162,11 @@ msgstr ""
 "პარამეტრი დააყენებს, რომელი ღილაკი ააქტიურებს \"წინ\" ბრძანებას ბრაუზერის "
 "ფანჯარაში. შესაძლო მნიშვნელობების შუალედია 6-14."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "თაგუნას ღილაკი ბრაუზერის ფანჯარაში \"უკან\" ბრძანების გასააქტიურებლად"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -176,11 +176,11 @@ msgstr ""
 "პარამეტრი დააყენებს, რომელი ღილაკი ააქტიურებს \"უკან\" ბრძანებას ბრაუზერის "
 "ფანჯარაში. შესაძლო მნიშვნელობების შუალედია 6-14."
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid "When to show thumbnails of files"
 msgstr "როდის ვაჩვენო ფაილების მინიატურები"
 
-#: data/org.gnome.nautilus.gschema.xml:135
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:135
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -196,11 +196,11 @@ msgstr ""
 "იმის მიუხედავად, რაც შეიძლება, გეგონოთ, პარამეტრი მხოლოდ გადახედვად ფაილის "
 "ტიპებზე მუშაობს."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "Maximum image size for thumbnailing"
 msgstr "გენერირებადი ესკიზების მაქსიმალური ზომა"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -211,11 +211,11 @@ msgstr ""
 "მინიატურები შექმნა თავიდან აიცილოს, რადგან მას ბევრი მეხსიერება და დრო "
 "დასჭირდება."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "ნაგულისხმევი დახარისხების მიმდევრობა"
 
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -224,11 +224,11 @@ msgstr ""
 "\"სახელი\", \"ზომა\", \"ტიპი\", \"შეცვლის დრო\", \"წვდომის დრო\" და "
 "\"ვარსკვლავდასმული\"."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Reverse sort order in new windows"
 msgstr "ახალ ფანჯარაში დახარისხების მიმდევრობის შებრუნებაშებრუნება"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -239,11 +239,11 @@ msgstr ""
 "სახელით, დალაგება \"z\"-დან \"a\"-მდე მოხდება. თუ დაალაგებთ ზომის მიხედვით, "
 "ისინი ზრდადობის მაგიერ კლებადობის მიხედვით დალაგდება."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Default folder viewer"
 msgstr "საქაღალდის ნაგულისხმევი მნახველი"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -251,11 +251,11 @@ msgstr ""
 "როცა საქაღალდეში შეხვალთ, გამოყენებული იქნება ეს ხედი. შესაძლო "
 "მნიშვნელობებია \"სიის-ხედი\" და \"ხატულის ხედი\"."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Whether to show hidden files"
 msgstr "ფარული ფაილების ჩვენება არ ჩვენება"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from "
 "“org.gtk.Settings.FileChooser” is now used instead."
@@ -263,17 +263,17 @@ msgstr ""
 "პარამეტრი მოძველებული და გამოტოვებულია. ახლა გამოიყენება პარამეტრი \"show-"
 "hidden\" \"org.gtk.Settings.FileChooser\"-დან."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether GTK 4 settings migration happened"
 msgstr "მოხდა თუ არა GTK4-ის პარამეტრების მიგრაცია"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "Whether settings shared with GtkFileChooser have been migrated from their "
 "GTK 3 keys to the GTK 4 ones."
 msgstr "გადმოტანილია თუ არა GtkFileChooser-ის პარამეტრები GTK 3-დან GTK 4-ზე."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -281,7 +281,7 @@ msgstr ""
 "გადათრევა/დაგდების ოპერაციისას საქაღალდის გახსნა, როცა თაგუნა მითითებულ "
 "დროზე მეტხანს ჩერდება ზედ"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -289,7 +289,7 @@ msgstr ""
 "თუ ეს ჩართულია, გადათრევა/დაგდების ოპერაციის განხორცილებებისას, საქაღალდე, "
 "რომელზეც თაგუნას გააჩერებთ, გარკვეული დროის შემდეგ თვითონ გაიხსნება."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
@@ -297,7 +297,7 @@ msgstr ""
 "არის თუ არა სრული ტექსტის ძებნა ჩართული ნაგულისხმევად ახალი ფანჯრის/ჩანართის "
 "გახსნისას"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If set to true, Files will also match the file contents besides the name. "
 "This toggles the default active state, which can still be overridden in the "
@@ -307,11 +307,11 @@ msgstr ""
 "გადართავს ნაგულისხმევად ჩართულ მდგომარეობას, რომელიც ძებნისას შეგიძლიათ, "
 "გადაფაროთ"
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid "How to display file timestamps in the views"
 msgstr "როგორ ვაჩვენო ფაილის დროის შტამპები ხედებში"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise "
 "the exact date without time. If set to 'detailed', it will always show the "
@@ -321,19 +321,19 @@ msgstr ""
 "გაჩვენებთ, სხვა შემთხვევაში კი ზუსტ თარიღს, დროის გარეშე. თუ დაყენებულია "
 "'დეტალურზე', ის ყოველთვის გაჩვენებთ ზუსტ თარიღსა და დროს."
 
-#: data/org.gnome.nautilus.gschema.xml:196
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:196
 msgid "Default format for compressing files"
 msgstr "ფაილების შეკუმშვისას არჩეული ფორმატი"
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid "The format that will be selected when compressing files."
 msgstr "ფაილების შეკუმშვისას არჩეული ფორმატი."
 
-#: data/org.gnome.nautilus.gschema.xml:204
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:204
 msgid "List of possible captions on icons"
 msgstr "ხატულებზე მისამაგრი შესაძლო წარწერების სია"
 
-#: data/org.gnome.nautilus.gschema.xml:205
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:205
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -345,27 +345,27 @@ msgstr ""
 "\"owner\", \"group\", \"permissions\", \"octal_permissions\" და "
 "\"mime_type\"."
 
-#: data/org.gnome.nautilus.gschema.xml:214
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:214
 msgid "Default icon view zoom level"
 msgstr "ხატულების გადიდების ნაგულისხმები დონე"
 
-#: data/org.gnome.nautilus.gschema.xml:225
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:225
 msgid "Default list view zoom level"
 msgstr "ნაგულისხმები სიის მაშტაბი"
 
-#: data/org.gnome.nautilus.gschema.xml:229
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:229
 msgid "Columns visible in list view"
 msgstr "სიის ხედში სვეტების ნაგულისხმებად ჩვენება"
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid "Column order in list view"
 msgstr "სვეტების მიმდევრობა სიის ხედში"
 
-#: data/org.gnome.nautilus.gschema.xml:237
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:237
 msgid "Use tree view"
 msgstr "ხისმაგვარი ხედი"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -373,28 +373,28 @@ msgstr ""
 "უნდა იყოს თუ არა სიის ხედის ნავიგაციისთვის ხე გამოყენებული, ბრტყელი სიის "
 "მაგიერ."
 
-#: data/org.gnome.nautilus.gschema.xml:245
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:245
 msgid "Initial size of the window"
 msgstr "ფანჯრის საწყისი ზომა"
 
-#: data/org.gnome.nautilus.gschema.xml:246
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:246
 msgid "A tuple containing the initial width and height of the app window."
 msgstr ""
 "კორტეჟი, რომელიც აპლიკაციის ფანჯრის საწყის სიგანეს და სიმაღლეს შეიცავს."
 
-#: data/org.gnome.nautilus.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
 msgid "Whether the navigation window should be maximized"
 msgstr "უნდა იყოს თუ არა ნავიგაციის ფანჯარა მაქსიმალურად გაშლილი"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 msgid "Whether the navigation window should be maximized by default."
 msgstr "უნდა იყოს თუ არა ნავიგაციის ფანჯარა მაქსიმალურად გაშლილი."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Initial size of the file chooser window"
 msgstr "ფაილის არჩევის ფანჯრის საწყისი ზომა"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr ""
