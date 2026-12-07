@@ -24,7 +24,7 @@ libnautilus_sources = [
     join_paths(
       meson.project_source_root(), 'data', 'dbus-interfaces2.xml'
     ),
-    interface_prefix: 'org.gnome.Nautilus',
+    interface_prefix: 'io.github.punkmaxxx.Fathom',
     namespace: 'NautilusDBus'
   ),
   gnome.gdbus_codegen(
@@ -201,6 +201,8 @@ libnautilus_sources = [
   'nautilus-recent-servers.h',
   'nautilus-rename-file-popover.c',
   'nautilus-rename-file-popover.h',
+  'nautilus-new-file-popover.c',
+  'nautilus-new-file-popover.h',
   'nautilus-scheme.c',
   'nautilus-scheme.h',
   'nautilus-search-directory.c',
@@ -314,15 +316,14 @@ libnautilus_dep = declare_dependency(
   sources: resources
 )
 
-nautilus = executable(
-  'nautilus',
+nautilus = executable('fathom',
   'nautilus-main.c',
   dependencies: libnautilus_dep,
   install: true
 )
 
 executable(
-  'nautilus-autorun-software',
+  'fathom-autorun-software',
   'nautilus-autorun-software.c',
   include_directories: nautilus_include_dirs,
   dependencies: [

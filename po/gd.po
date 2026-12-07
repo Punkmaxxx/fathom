@@ -31,23 +31,23 @@ msgstr "Ruith bathar-bog"
 msgid "application-x-executable"
 msgstr "application-x-executable"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:6
 msgid "Nautilus"
 msgstr "Nautilus"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:7
-#: data/org.gnome.Nautilus.desktop.in.in:4
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:7
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:4
 msgid "Access and organize files"
 msgstr "Faigh cothrom air faidhlichean is rianaich iad"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:9
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:9
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
 "browsing your file system."
 msgstr "’S e am manaidsear fhaidhlichean tùsail aig an deasga GNOME a th’ anns an Nautilus ris a chanar Faidhlichean cuideachd. Bheir e dòigh simplidh ’s amalaichte dhut gus na faidhlichean agad a stiùireadh ’s an siostam-fhaidhlichean a rùrachadh."
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:13
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:13
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -60,101 +60,101 @@ msgstr "Bheir Nautilus taic do na h-uile foincsean bunasach aig manaidsear fhaid
 #. * an arbitrary and deliberately unlocalized string only shown
 #. * in development builds.
 #.
-#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:107
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 src/nautilus-mime-actions.c:107
 #: src/nautilus-properties-window.c:4574 src/nautilus-window.c:3082
 msgid "Files"
 msgstr "Faidhlichean"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:6
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "pasgan;manaidsear;rannsaich;diosg;siostam-faidhle;"
 
 #. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/org.gnome.Nautilus.desktop.in.in:9
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:9
 msgid "@icon@"
 msgstr "@icon@"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Uinneag ùr"
 
-#: data/org.gnome.nautilus.gschema.xml:80
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:80
 msgid "Where to position newly open tabs in browser windows"
 msgstr "Càit an dèid tabaichean a tha air ùr-fhosgladh a chur ann an uinneagan brabhsair"
 
-#: data/org.gnome.nautilus.gschema.xml:81
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:81
 msgid ""
 "If set to “after-current-tab”, then new tabs are inserted after the current "
 "tab. If set to “end”, then new tabs are appended to the end of the tab list."
 msgstr "Ma thaghas tu “after-current-tab”, nochdaidh tabaichean ùra an dèidh an taba làithrich. Ma thaghas tu “end”, nochdaidh tabaichean ùra aig deireadh liosta nan tabaichean."
 
-#: data/org.gnome.nautilus.gschema.xml:85
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:85
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Cleachd ion-chur an ionaid an-còmhnaidh, na cleachd bàr na slighe"
 
-#: data/org.gnome.nautilus.gschema.xml:86
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:86
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
 msgstr "Ma thaghas tu “true” air a shon, seallaidh uinneagan brabhsair Nautilus innteart teacsa airson bàr-inneal an ionaid seach bàr na slighe."
 
-#: data/org.gnome.nautilus.gschema.xml:90
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:90
 msgid "Where to perform recursive search"
 msgstr "Co-dhiù an dèid lorg ath-chùrsach a dhèanamh gus nach dèid"
 
-#: data/org.gnome.nautilus.gschema.xml:91
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:91
 msgid ""
 "In which locations Nautilus should search on subfolders. Available values "
 "are “local-only”, “always”, “never”."
 msgstr "Na h-ionadan sam bu chòir dha Nautilus lorg sna fo-phasganan. Seo na luachan a tha ri fhaighinn: “local-only”, “always”, “never”."
 
-#: data/org.gnome.nautilus.gschema.xml:95
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:95
 msgid "Filter the search dates using either last used or last modified"
 msgstr "Criathraich cinn-là an luirg a-rèir cleachdadh o chionn goirid no an t-atharrachadh mu dheireadh"
 
-#: data/org.gnome.nautilus.gschema.xml:96
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:96
 msgid "Filter the search dates using either last used or last modified."
 msgstr "Criathraich cinn-là an luirg a-rèir cleachdadh o chionn goirid no an t-atharrachadh mu dheireadh."
 
-#: data/org.gnome.nautilus.gschema.xml:100
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:100
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Co-dhiù an dèid nì clàir-thaice cho-theacsail a shealltainn airson sguabadh às gu buan gus nach dèid"
 
-#: data/org.gnome.nautilus.gschema.xml:101
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:101
 msgid ""
 "If set to true, then Nautilus will show a delete permanently context menu "
 "item to bypass the Trash."
 msgstr "Ma thaghas tu “true” air a shon, seallaidh Nautilus nì air a’ chlàr-taice co-theacsail gus rud a sguabadh às gun a bhith a’ cleachdadh an Sgudal."
 
-#: data/org.gnome.nautilus.gschema.xml:105
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:105
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
 msgstr "Co-dhiù an dèid nithean clàir-thaice cho-theacsail a shealltainn gus ceanglaichean a dhèanamh o na faidhlichean a chaidh a thaghadh no lethbhreac a chur dhan stòr-bhòrd dhiubh"
 
-#: data/org.gnome.nautilus.gschema.xml:106
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:106
 msgid ""
 "If set to true, then Nautilus will show context menu items to create links "
 "from the copied or selected files."
 msgstr "Ma thaghas tu “true” air a shon, seallaidh Nautilus nì air a’ chlàr-taice co-theacsail gus ceanglaichean a dhèanamh o na faidhlichean a chaidh a thaghadh no lethbhreac a chur dhan stòr-bhòrd dhiubh."
 
-#: data/org.gnome.nautilus.gschema.xml:110
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:110
 msgid ""
 "Whether to ask for confirmation when deleting files, or emptying the Trash"
 msgstr "Co-dhùin an iarrar dearbhadh mus dèid faidhle a sguabadh às no an sgudal fhalamhachadh gus nach iarr"
 
-#: data/org.gnome.nautilus.gschema.xml:111
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:111
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
 "delete files, or empty the Trash."
 msgstr "Ma thaghas tu “true” air a shon, faighnichidh Nautilus dhìot mus dèid faidhle a sguabadh às no mus dèid an sgudal fhalamhadh."
 
-#: data/org.gnome.nautilus.gschema.xml:116
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:116
 msgid "When to show number of items in a folder"
 msgstr "Cuin a thèid àireamh nan nithean ann am pasgan a shealltainn"
 
-#: data/org.gnome.nautilus.gschema.xml:117
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:117
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -162,21 +162,21 @@ msgid ""
 "If set to “never” then never bother to compute item counts."
 msgstr "Co-dhùin cuin a thèid àireamh de rudan ann am pasgan a shealltainn, rud aig a bheil buaidh air an astar. Ma thaghas tu “always”, chithear an àireamh an-còmhnaidh fiù ma tha am pasgan air frithealaiche cèin. Ma thaghas tu “local-only”, chan fhaicear an àireamh ach airson siostaman faidhle ionadail. Ma thaghas tu “never”, chan fhaicear àireamh nan nithean idir."
 
-#: data/org.gnome.nautilus.gschema.xml:121
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:121
 msgid "Type of click used to launch/open files"
 msgstr "Seòrsa a’ bhriogaidh a dh’fhosglas no a chuireas gu dol faidhlicheanC"
 
-#: data/org.gnome.nautilus.gschema.xml:122
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:122
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
 msgstr "’S urrainn dhut “single” a thaghadh airson ’s gun dèid faidhlichean a chur gu dol le briogadh singilte no “double” gus an cur gu dol le briogadh dùbailte."
 
-#: data/org.gnome.nautilus.gschema.xml:126
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:126
 msgid "What to do with executable text files when activated"
 msgstr "Na nithear le faidhlichean teacsa so-ghnìomhaichte nuair a thèid an gnìomhachadh"
 
-#: data/org.gnome.nautilus.gschema.xml:127
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:127
 msgid ""
 "What to do with executable text files when they are activated (single or "
 "double clicked). Possible values are “launch” to launch them as programs, "
@@ -184,64 +184,64 @@ msgid ""
 "files."
 msgstr "Na nithear le faidhlichean teacsa so-ghnìomhaichte nuair a thèid an gnìomhachadh (le briogadh singilte no dùbailte). Tha “launch” (gus an cur gu dol mar phrògraman), “ask” (ma tha thu airson ’s gum faighnichear dhìot dè bu toigh leat dèanamh) agus “display” gus an taisbeanadh mar fhaidhlichean teacsa ri làimh ann."
 
-#: data/org.gnome.nautilus.gschema.xml:131
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:131
 msgid "Show the package installer for unknown MIME types"
 msgstr "Seall an stàlaichear pacaid airson seòrsaichean MIME neo-aithnichte"
 
-#: data/org.gnome.nautilus.gschema.xml:132
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:132
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown MIME "
 "type is opened, in order to search for an application to handle it."
 msgstr "Co-dhùin am faicear còmhradh stàlaichear pacaid ma thèid seòrsa MIME neo-aithnichte fhosgladh airson aplacaid a lorg a dh’fhosglas e."
 
-#: data/org.gnome.nautilus.gschema.xml:136
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:136
 msgid ""
 "Show a warning dialog for the change of the shortcut for move to the Trash"
 msgstr "Seall còmhradh rabhaidh airson atharrachadh ath-ghoirid ri a gluasad dhan Sgudal"
 
-#: data/org.gnome.nautilus.gschema.xml:137
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:137
 msgid ""
 "Show a warning dialog for the change of the shortcut for move to the Trash "
 "from Control + Delete to just Delete."
 msgstr "Seall còmhradh rabhaidh airson atharrachadh ath-ghoirid nuair a thèid gluasad dhan sgudal o Control + Delete no Delete a-mhàin."
 
-#: data/org.gnome.nautilus.gschema.xml:141
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:141
 msgid "Use extra mouse button events in Nautilus’ browser window"
 msgstr "Cleachd tachartasan a bharrachd airson putanan na luchaige ann an uinneag brabhsair Nautilus"
 
-#: data/org.gnome.nautilus.gschema.xml:142
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:142
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Nautilus when either is pressed."
 msgstr "Mas e luchag le putain “Air adhart” is “Air ais”, suidhichidh seo an tachair dad am broinn Nautilus nuair a bhrùthar aon seach aon dhiubh."
 
-#: data/org.gnome.nautilus.gschema.xml:146
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:146
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "Putan na luchaige a bheir air adhart thu ann an uinneag a’ bhrabhsair"
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
 "Possible values range between 6 and 14."
 msgstr "Mas e luchag le putain “Air adhart” is “Air ais”, suidhichidh seo dè am putan a ghluaisear air adhart thu ann an uinneag brabhsair. Bidh na luachan seo eadar 6 is 14."
 
-#: data/org.gnome.nautilus.gschema.xml:151
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:151
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "Putan na luchaige a bheir air ais thu ann an uinneag a’ bhrabhsair"
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
 "Possible values range between 6 and 14."
 msgstr "Mas e luchag le putain “Air adhart” is “Air ais”, suidhichidh seo dè am putan a ghluaisear air ais thu ann an uinneag brabhsair. Bidh na luachan seo eadar 6 is 14."
 
-#: data/org.gnome.nautilus.gschema.xml:157
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:157
 msgid "When to show thumbnails of files"
 msgstr "Cuin a thèid dealbhagan de dh’fhaidhlichean a shealltainn"
 
-#: data/org.gnome.nautilus.gschema.xml:158
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:158
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -250,32 +250,32 @@ msgid ""
 "Despite what the name may suggest, this applies to any previewable file type."
 msgstr "Co-dhùin cuin a thèid faidhle deilbh a shealltainn mar dhealbhag, rud aig a bheil buaidh air an astar. Ma thaghas tu “always”, chithear dealbhag an-còmhnaidh fiù ma tha am pasgan air frithealaiche cèin. Ma thaghas tu “local-only”, chan fhaicear dealbhag ach airson siostaman faidhle ionadail. Ma thaghas tu “never”, cha dèanar dealbhag sam bith de dhealbhan idir is chithear ìomhaigheag bhunasach. A dh’aindeoin na tha an t-ainm a’ cur ’nad shùil, bidh buaidh aige seo air faidhle de sheòrsa sam bith a ghabhas a ro-shealladh."
 
-#: data/org.gnome.nautilus.gschema.xml:162
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:162
 msgid "Maximum image size for thumbnailing"
 msgstr "Meud as motha dhealbhan a nithear dealbhagan air an son"
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid ""
 "Images over this size (in bytes) won’t be thumbnailed. The purpose of this "
 "setting is to avoid thumbnailing large images that may take a long time to "
 "load or use lots of memory."
 msgstr "Cha dèanar dealbhagan de dhealbhan a tha nas motha na seo (ann am byte). Cuiridh seo casg air dealbhagan de dhealbhan mòra a bheireadh ùine fhada ’gan luchdadh no cus cuimhne."
 
-#: data/org.gnome.nautilus.gschema.xml:170
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:170
 msgid "Default sort order"
 msgstr "Òrdugh bunaiteach an t-seòrsachaidh"
 
-#: data/org.gnome.nautilus.gschema.xml:171
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:171
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type” and “mtime”."
 msgstr "Òrdugh seòrsachaidh bunaiteach airson nithean san t-sealladh ìomhaigheagan. Tha na leanas ri làimh: “name”, “size”, “type” agus “mtime”."
 
-#: data/org.gnome.nautilus.gschema.xml:175
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:175
 msgid "Reverse sort order in new windows"
 msgstr "Òrdugh seòrsachaidh contrarra ann an uinneagan ùra"
 
-#: data/org.gnome.nautilus.gschema.xml:176
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:176
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -283,65 +283,65 @@ msgid ""
 "they will be sorted decrementally."
 msgstr "Ma thaghas tu “true” air a shon, thèid faidhlichean ann an uinneagan ùra a sheòrsachadh ann an òrdugh contrarra. ’S e sin, ma sheòrsaicheas tu iad a-rèir ainm, bidh iad a’ dol o “z” gu “a” seach an caochladh dòigh; ma sheòrsaicheas tu iad a-rèir meud, bidh an fheadhainn as motha aig an toiseach seach an fheadhainn as lugha."
 
-#: data/org.gnome.nautilus.gschema.xml:186
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:186
 msgid "Default folder viewer"
 msgstr "Sealladair bunaiteach nam pasganan"
 
-#: data/org.gnome.nautilus.gschema.xml:187
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:187
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
 "another view for that particular folder. Possible values are “list-view”, "
 "and “icon-view”."
 msgstr "Nuair thadhailear air pasgan, thèid an sealladair seo a chleachdadh mur an do thagh thu sealladh eile airson a’ phasgain ud. Tha “list-view” agus “icon-view” ceadaichte air a shon."
 
-#: data/org.gnome.nautilus.gschema.xml:191
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:191
 msgid "Whether to show hidden files"
 msgstr "Co-dhùin am faicear faidhlichean falaichte gus nach fhaic"
 
-#: data/org.gnome.nautilus.gschema.xml:192
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:192
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from “org.gtk."
 "Settings.FileChooser” is now used instead."
 msgstr "Cha mholar cleachdadh na h-iuchrach seo tuilleadh ’s chaidh a leigeil seachad. Cleachdar an iuchair “show-hidden” o “org.gtk.Settings.FileChooser” a-nis ’na àite."
 
-#: data/org.gnome.nautilus.gschema.xml:196
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:196
 msgid "What viewer should be used when searching"
 msgstr "Dè an t-sealladair a bu chòir cleachdadh airson lorg"
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid ""
 "When searching Nautilus will switch to the type of view in this setting."
 msgstr "Atharraichidh Nautilus dhan t-seòrsa de shealladh san roghainn seo rè an luirg."
 
-#: data/org.gnome.nautilus.gschema.xml:201
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:201
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
 msgstr "Co-dhiù an dèid am pasgan a thathar a’ fantainn os a chionn fhosgladh às dèidh ùine stèidhichte le gnìomh slaodadh is leigeil às"
 
-#: data/org.gnome.nautilus.gschema.xml:202
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:202
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
 msgstr "Ma thaghas tu “true” air a shon, thèid am pasgan a bhios tu a’ fantainn os a chionn fhosgladh às dèidh ùine stèidhichte nuair a nì thu slaodadh is leigeil às."
 
-#: data/org.gnome.nautilus.gschema.xml:206
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:206
 msgid "Enable new experimental views"
 msgstr "Cuir an comas na seallaidhean deuchainneil ùra"
 
-#: data/org.gnome.nautilus.gschema.xml:207
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:207
 msgid ""
 "Whether to use the new experimental views using the latest GTK+ widgets to "
 "help giving feedback and shaping their future."
 msgstr "Co-dhiù an dèid gus nach dèid na seallaidhean deuchainneil ùra le taic nan widgets GTK+ as ùire a cleachdadh feuch an cuir thu do bheachdan thugainn ach an dealbhamaid dè bhios iad coltach."
 
-#: data/org.gnome.nautilus.gschema.xml:211
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:211
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
 msgstr "Co-dhiù am bi an lorg san teacsa slàn an comas a ghnàth gus nach bi nuair a dh’fhosglas tu uinneag no taba ùr"
 
-#: data/org.gnome.nautilus.gschema.xml:212
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:212
 #| msgid ""
 #| "If set to true, then Nautilus will also match the file contents besides "
 #| "the name. This toggles the default active state, which can still be "
@@ -352,19 +352,19 @@ msgid ""
 "in the search popover"
 msgstr "Mas e “true” a th’ ann, nì Nautilus maidsichean le susbaint nam faidhlichean cuideachd seach an ainmean a-mhàin. Toglaichidh seo an staid ghnìomhach thùsail as urrainn dhut thar-àithneadh ann an còmhradh an luirg an uairsin"
 
-#: data/org.gnome.nautilus.gschema.xml:219
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:219
 msgid "Default format for compressing files"
 msgstr "Am fòrmat tùsail airson faidhlichean dùmhlaichte"
 
-#: data/org.gnome.nautilus.gschema.xml:220
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:220
 msgid "The format that will be selected when compressing files."
 msgstr "Am fòrmat a thèid a thaghadh airson dùmhlachadh fhaidhlichean."
 
-#: data/org.gnome.nautilus.gschema.xml:227
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:227
 msgid "List of possible captions on icons"
 msgstr "Liosta de chaipseanan ceadaichte air ìomhaigheagan"
 
-#: data/org.gnome.nautilus.gschema.xml:228
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:228
 #| msgid ""
 #| "A list of captions below an icon in the icon view and the desktop. The "
 #| "actual number of captions shown depends on the zoom level. Some possible "
@@ -376,16 +376,16 @@ msgid ""
 "“type”, “date_modified”, “owner”, “group”, “permissions”, and “mime_type”."
 msgstr "Liosta de chaipseanan a chithear fo ìomhaigheag ann an sealladh nan ìomhaigheagan. Tha uiread nan caipseanan a’ crochadh air ìre an t-sùm. Tha iad a’ gabhail a-steach: “size”, “type”, “date_modified”, “owner”, “group”, “permissions” agus “mime_type”."
 
-#: data/org.gnome.nautilus.gschema.xml:232
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:232
 #| msgid "Default icon zoom level"
 msgid "Default icon view zoom level"
 msgstr "Ìre sùm bhunaiteach nan ìomhaigheagan"
 
-#: data/org.gnome.nautilus.gschema.xml:236
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:236
 msgid "Text Ellipsis Limit"
 msgstr "Crìoch faid teacsa"
 
-#: data/org.gnome.nautilus.gschema.xml:237
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:237
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
 "ellipses, depending on the zoom level. Each of the list entries is of the "
@@ -402,36 +402,36 @@ msgid ""
 "large."
 msgstr "Sreath a shònraicheas mar a thèid puingean a chur an àite ainmean fhaidhlichean a tha ro fhada, a’ crochadh air ìre an t-sùm. Tha gach innteart air an liosta sa chruth “Ìre an t-sùm:Àireamh”. Airson gach ìre dhen t-sùm a chaidh a shònrachadh, ma tha an àireamh shlàn nas motha na 0, cha dèid ainm an fhaidhle seachad air uiread a loidhnichean. Ma tha an àireamh shlàn ’na neoini no nas lugha, cha dèid cuingeachadh a chur air ìre an t-sùm ud. Tha innteart bunasach leithid “Àireamh” as aonais ìre shònraichte a shùm ceadaichte cuideachd. Sònraichidh e uiread as motha de loidhnichean airson gach ìre sùm eile. Mar eisimpleir: 0 – seall ainmean ro fhada an-còmhnaidh; 3 – giorraich ainmean fhaidhlichean ma tha iad nas fhaide na trì loidhnichean;smallest:5,smaller:4,0 – giorraich ainmean fhaidhlichean ma tha iad nas motha na còig loidhnichean aig an ìre sùm “smallest”. Giorraich ainmean fhaidhlichean ma tha iad nas fhaide na ceithir loidhnichean aig an ìre sùm “smaller”. Na giorraich ainmean aig ìre sam bith eile. Seo na h-ìrean a tha ri làimh: small, standard, large."
 
-#: data/org.gnome.nautilus.gschema.xml:244
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:244
 #| msgid "Default list zoom level"
 msgid "Default list view zoom level"
 msgstr "Ìre sùm bhunaiteach nan liostaichean"
 
-#: data/org.gnome.nautilus.gschema.xml:248
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:248
 #| msgid "Default list of columns visible in the list view"
 msgid "Columns visible in list view"
 msgstr "Na colbhan a chì thu san t-sealladh liosta"
 
-#: data/org.gnome.nautilus.gschema.xml:252
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:252
 #| msgid "Default column order in the list view"
 msgid "Column order in list view"
 msgstr "Òrdugh nan colbhan san t-sealladh liosta"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid "Use tree view"
 msgstr "Cleachd sealladh nan craobhan"
 
-#: data/org.gnome.nautilus.gschema.xml:257
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:257
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
 msgstr "Co-dhiù an dèid craobh a chleachdadh airson seòladaireachd na liosta seach liosta rèidh."
 
-#: data/org.gnome.nautilus.gschema.xml:264
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:264
 msgid "Initial size of the window"
 msgstr "Meud tùsail na h-uinneige"
 
-#: data/org.gnome.nautilus.gschema.xml:265
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:265
 #| msgid ""
 #| "A string containing the saved geometry and coordinates string for "
 #| "navigation windows."
@@ -439,36 +439,36 @@ msgid ""
 "A tuple containing the initial width and height of the application window."
 msgstr "Tupail sa bheil am meud is àirde tùsail aig uinneag na h-aplacaid."
 
-#: data/org.gnome.nautilus.gschema.xml:269
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:269
 msgid "Whether the navigation window should be maximized"
 msgstr "Co-dhùin am bi uinneag na seòladaireachd ’na làn-mheud gus nach bi"
 
-#: data/org.gnome.nautilus.gschema.xml:270
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:270
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Co-dhùin am bi uinneag na seòladaireachd ’na làn-mheud a ghnàth gus nach bi."
 
-#: data/org.gnome.nautilus.gschema.xml:274
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:274
 msgid "Width of the side pane"
 msgstr "Leud an leòsain-taoibh"
 
-#: data/org.gnome.nautilus.gschema.xml:275
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:275
 msgid "The default width of the side pane in new windows."
 msgstr "Meud bunaiteach an leòsain-taoibh ann an uinneagan ùra."
 
-#: data/org.gnome.nautilus.gschema.xml:279
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:279
 msgid "Show location bar in new windows"
 msgstr "Seall bàr an ionaid ann an uinneagan ùra"
 
-#: data/org.gnome.nautilus.gschema.xml:280
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:280
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr "Ma thaghas tu “true” air a shon, chithear bàr an ionaid ann an uinneagan a tha air ùr-fhosgladh."
 
-#: data/org.gnome.nautilus.gschema.xml:284
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:284
 msgid "Show side pane in new windows"
 msgstr "Seall an leòsan-taoibh ann an uinneagan ùra"
 
-#: data/org.gnome.nautilus.gschema.xml:285
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:285
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr "Ma thaghas tu “true” air a shon, chithear an leòsan-taoibh ann an uinneagan a tha air ùr-fhosgladh."
 
@@ -5600,8 +5600,8 @@ msgstr "Ceangail ris an _fhrithealaiche"
 msgid "Enter server address…"
 msgstr "Cuir a-steach seòladh an fhrithealaiche…"
 
-#~ msgid "org.gnome.Nautilus"
-#~ msgstr "org.gnome.Nautilus"
+#~ msgid "io.github.punkmaxxx.Fathom"
+#~ msgstr "io.github.punkmaxxx.Fathom"
 
 #~ msgid "Bulk rename utility"
 #~ msgstr "Uidheam airson ainmean ùra a thoirt air iomadh rud"

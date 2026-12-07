@@ -22,7 +22,7 @@ msgstr ""
 "X-Generator: Lokalize 1.5\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:1
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -32,7 +32,7 @@ msgstr ""
 "व्यवस्थापक आहे. फाइल्स व्यवस्थापीत करण्यासाठी आणि फाइल प्रणालीच्या "
 "संचारनकरिता, ते एक सोपे आणि संलग्न पर्याय आहे."
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:2
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -58,18 +58,18 @@ msgid "Connect to Server"
 msgstr "सर्व्हरशी जुळवणी करा"
 
 #. Set initial window title
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:1
 #: ../src/nautilus-file-management-properties.ui.h:29
 #: ../src/nautilus-properties-window.c:4449 ../src/nautilus-window.c:2119
 #: ../src/nautilus-window.c:2288
 msgid "Files"
 msgstr "फाइल्स्"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:2
 msgid "Access and organize files"
 msgstr "फाइल्स्ला प्रवेश द्वया व संघटित करा"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:3
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:3
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "फोल्डर;मॅनेजर;एक्सप्लोर;डिस्क;फाइलसिस्टम;"
 
@@ -1985,11 +1985,11 @@ msgstr "“%s” करीता शोधा"
 msgid "Unable to complete the requested search"
 msgstr "विनंती केलेले शोध पूर्ण करण्यास अशक्य"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:1
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:1
 msgid "Where to position newly open tabs in browser windows."
 msgstr "ब्राउजर चौकटीत नविन उघडलेले टॅब कुठे स्थीत करायचे."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:2
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:2
 msgid ""
 "If set to \"after-current-tab\", then new tabs are inserted after the "
 "current tab. If set to \"end\", then new tabs are appended to the end of the "
@@ -1999,11 +1999,11 @@ msgstr ""
 "होतात. "
 "\"end\" करीता निश्चित केल्यास, टॅब यादीच्या शेवटी नविन टॅब जोडले जातात."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:3
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:3
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "मार्गपट्टी ऐवजी,नेहमी स्थान प्रवेशाचा वापरा करा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:4
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:4
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
@@ -2012,11 +2012,11 @@ msgstr ""
 "स्थानपट्टीकरीता "
 "पाठ्य आगत नोंदणी वापरेल."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:5
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:5
 msgid "Whether to ask for confirmation when deleting files, or emptying Trash"
 msgstr "कचरापेटी रिक्त करतेवेळी, किंवा फाइल काढुन टाकतेवेळी खात्री करायची"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:6
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:6
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
 "delete files, or empty the Trash."
@@ -2025,11 +2025,11 @@ msgstr ""
 "करतेवेळी नॉटिलस "
 "आपल्याकडुन खात्री करून घेईल."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:7
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:7
 msgid "Whether to enable immediate deletion"
 msgstr "त्वरीत घालवण्याची प्रक्रिया सुरू करायची"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:8
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:8
 msgid ""
 "If set to true, then Nautilus will have a feature allowing you to delete a "
 "file immediately and in-place, instead of moving it to the trash. This "
@@ -2040,11 +2040,11 @@ msgstr ""
 "नॉटिलस एक विशेष उपलब्ध करून देतो. हे विशेष घातकही असु शकते, त्यामुळे सावधानता "
 "बाळगा."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:9
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:9
 msgid "When to show number of items in a folder"
 msgstr "संचयीकेतील एकूण घटके कधी दाखवायचे"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:10
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:10
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "\"always\" then always show item counts, even if the folder is on a remote "
@@ -2058,11 +2058,11 @@ msgstr ""
 "कधिही घटक "
 "प्रमाण मुल्यांकण करण्याची चिंता करू नका."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:11
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:11
 msgid "Type of click used to launch/open files"
 msgstr "फाइल दाखलकरण्यासाठी/उगडण्यासाठी वापरण्यात येणारी क्लिक प्रकार"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:12
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:12
 msgid ""
 "Possible values are \"single\" to launch files on a single click, or \"double"
 "\" to launch them on a double click."
@@ -2071,11 +2071,11 @@ msgstr ""
 "दोनवेळा क्लिक "
 "केल्यावर अपेक्षित मुल्य \"double\" आहे."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:13
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:13
 msgid "What to do with executable text files when activated"
 msgstr "जेव्हा सक्रिय होतात तेव्हा त्या कार्यान्वित मजकूर फाइल्सचे काय करायचे"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:14
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:14
 msgid ""
 "What to do with executable text files when they are activated (single or "
 "double clicked). Possible values are \"launch\" to launch them as programs, "
@@ -2089,11 +2089,11 @@ msgstr ""
 "संवादपटच्या मदतीने विचारण्याकरीता, व \"display\" पाठ्य फाइल स्वरूपी "
 "दर्शविण्याकरीता."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:15
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:15
 msgid "Show the package installer for unknown mime types"
 msgstr "अपरिचीत mime प्रकार करीता संकुल प्रतिष्ठापक दाखवा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:16
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:16
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown mime "
 "type is opened, in order to search for an application to handle it."
@@ -2102,11 +2102,11 @@ msgstr ""
 "वापरकर्त्याला संकुल "
 "प्रतिष्ठापक संवाद दाखवायचे का."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:17
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:17
 msgid "Use extra mouse button events in Nautilus' browser window"
 msgstr "नॉटिलस च्या ब्राऊजर खिडकीत अगाऊ माऊस बटन घटनांचा वापर करा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:18
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:18
 msgid ""
 "For users with mice that have \"Forward\" and \"Back\" buttons, this key "
 "will determine if any action is taken inside of Nautilus when either is "
@@ -2116,11 +2116,11 @@ msgstr ""
 "कुठलिही बटन "
 "दाबल्यास नॉटिलस मध्ये कुठल्या प्रकारची कृती कार्यान्वीत होते, ते ओळखते."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:19
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:19
 msgid "Mouse button to activate the \"Forward\" command in browser window"
 msgstr "ब्राऊजर खिडकीत \"Forward\" आदेश सक्रीय करण्यासाठी माऊस बटन"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:20
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:20
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Forward\" command in a browser window. "
@@ -2132,11 +2132,11 @@ msgstr ""
 "संभाव्य मूल्यांची "
 "व्यप्ती 6 व 14 च्या अंतर्गत आहे."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:21
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:21
 msgid "Mouse button to activate the \"Back\" command in browser window"
 msgstr "ब्राऊजर खिडकीत \"Back\" आदेश सक्रीय करण्यासाठी माऊस बटन"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:22
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:22
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Back\" command in a browser window. "
@@ -2148,11 +2148,11 @@ msgstr ""
 "संभाव्य मूल्यांची "
 "व्यप्ती 6 व 14 च्या अंतर्गत आहे."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:23
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:23
 msgid "When to show thumbnails of files"
 msgstr "फाइल्सचे थंबनेल्स केव्हा दाखवायचे"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:24
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:24
 msgid ""
 "Speed tradeoff for when to show a file as a thumbnail. If set to \"always\" "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -2170,11 +2170,11 @@ msgstr ""
 "असल्यास, "
 "हे कोणत्याहि पूर्वावलोकनजोगी फाइल प्रकारकरीता लागू होते."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:25
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:25
 msgid "Maximum image size for thumbnailing"
 msgstr "थंबनेलिंग करीता कमाल चित्राचे आकार"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:26
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:26
 msgid ""
 "Images over this size (in bytes) won't be thumbnailed. The purpose of this "
 "setting is to avoid thumbnailing large images that may take a long time to "
@@ -2186,11 +2186,11 @@ msgstr ""
 "वायला अधिक "
 "वेळ किंवा जास्त स्मृतीची गरज भासते."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:27
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:27
 msgid "Show folders first in windows"
 msgstr "चौकटीत प्रथम फोल्डर्स् दाखवा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:28
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:28
 msgid ""
 "If set to true, then Nautilus shows folders prior to showing files in the "
 "icon and list views."
@@ -2200,11 +2200,11 @@ msgstr ""
 "संपादन व दर्शवयास परवानगी देतो, काहिक गुपीत पर्याय वापरण्यास देखिल प्रवेश "
 "देतो."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:29
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:29
 msgid "Default sort order"
 msgstr "मुलभूत क्रमवारी"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:30
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:30
 msgid ""
 "The default sort-order for items in the icon view. Possible values are \"name"
 "\", \"size\", \"type\" and \"mtime\"."
@@ -2213,11 +2213,11 @@ msgstr ""
 "\"size\", "
 "\"type\", व \"mtime\"."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:31
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:31
 msgid "Reverse sort order in new windows"
 msgstr "नवीन चौकटीत छाणणीची पध्दती उलटी करा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:32
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:32
 msgid ""
 "If true, files in new windows will be sorted in reverse order. ie, if sorted "
 "by name, then instead of sorting the files from \"a\" to \"z\", they will be "
@@ -2231,11 +2231,11 @@ msgstr ""
 "\" या क्रमानुसारे लावा; जर आकारनुसारे क्रमवारी लावल्यास, वाढीव रूपी क्रमवारी "
 "करण्याऐवजी ढासळत्या रूपी क्रमवारी केली जाईल."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:33
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:33
 msgid "Default folder viewer"
 msgstr "मुलभूत फोल्डर दर्शिका"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:34
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:34
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
 "another view for that particular folder. Possible values are \"list-view\", "
@@ -2247,11 +2247,11 @@ msgstr ""
 "\"icon_view"
 "\" आहे."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:35
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:35
 msgid "Whether to show hidden files"
 msgstr "लपवलेल्या फाइल्स दाखवायचे"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:36
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:36
 msgid ""
 "This key is deprecated and ignored. The \"show-hidden\" key from \"org.gtk."
 "Settings.FileChooser\" is now used instead."
@@ -2260,11 +2260,11 @@ msgstr ""
 "पासूनचे "
 "\"show-hidden\" किचा आता त्याऐवजी वापर केला जातो."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:37
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:37
 msgid "Bulk rename utility"
 msgstr "मोठे पुनःनामांकन युटिलिटि"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:38
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:38
 msgid ""
 "If set, Nautilus will append URIs of selected files and treat the result as "
 "a command line for bulk renaming. Bulk rename applications can register "
@@ -2281,11 +2281,11 @@ msgstr ""
 "एक्जिक्यूटेबल नावाला पूर्ण मार्गकरीता सेट न केल्यास, त्याला शोध मार्गात शोधले "
 "जाईल."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:39
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:39
 msgid "List of possible captions on icons"
 msgstr "चिन्हांवरील स्वीकार्य कॅपशनची यादी"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:40
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:40
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -2298,27 +2298,27 @@ msgstr ""
 "\"type\", "
 "\"date_modified\", \"owner\", \"group\", \"permissions\", व \"mime_type\"."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:41
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:41
 msgid "Default icon zoom level"
 msgstr "मुलभूत चिन्ह लहान मोठे करण्याचे स्थर"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:42
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:42
 msgid "Default zoom level used by the icon view."
 msgstr "मुलभूत लहान मोठे करण्याचे स्थर चिन्ह दाखवातर्फे वापरले जाते."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:43
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:43
 msgid "Default Thumbnail Icon Size"
 msgstr "मुलभूत थंबनेल चिन्ह आकार"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:44
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:44
 msgid "The default size of an icon for a thumbnail in the icon view."
 msgstr "चिन्ह दाखवातील थंबनेल करीता मुलभूत चिन्ह आकार."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:45
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:45
 msgid "Text Ellipsis Limit"
 msgstr "पाठ्य एलीपसीस् मर्यादा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:47
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:47
 #, no-c-format
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
@@ -2360,53 +2360,53 @@ msgstr ""
 "मोठे "
 "(200%), सर्वात मोठे (400%)"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:48
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:48
 msgid "Default list zoom level"
 msgstr "लहान मोठे स्थर करण्याची मुलभूत यादी"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:49
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:49
 msgid "Default zoom level used by the list view."
 msgstr "मुलभूत लहान मोठे करण्याचे स्थर यादी दाखवा तर्फे वापरले जाते."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:50
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:50
 msgid "Default list of columns visible in the list view"
 msgstr "यादी दृश्यातील दृश्यीत मुलभूत स्तंभ क्रमवारी"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:51
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:51
 msgid "Default list of columns visible in the list view."
 msgstr "यादी दृश्यातील दृश्यीत मुलभूत स्तंभ क्रमवारी."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:52
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:52
 msgid "Default column order in the list view"
 msgstr "यादी दृश्यातील मुलभूत स्तंभ क्रमवारी"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:53
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:53
 msgid "Default column order in the list view."
 msgstr "यादी दृश्यातील मुलभूत स्तंभ क्रमवारी."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:54
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:54
 msgid "Use tree view"
 msgstr "वृक्ष रूपचा वापर करा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:55
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:55
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat list"
 msgstr "वृक्ष रूपचा वापर सूची ऐवजी सूची दृष्य संचारनकरीता करायचा किंवा नाही"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:56
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:56
 msgid "Desktop font"
 msgstr "डेस्कटॉप फाँट"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:57
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:57
 #| msgid "The font _description used for the icons on the desktop."
 msgid "The font description used for the icons on the desktop."
 msgstr "डेस्कटॉपवरील चिन्हांकरीता वापरलेले फाँट वर्णन."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:58
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:58
 msgid "Home icon visible on desktop"
 msgstr "डेस्कटॉपवर दिसणारे मुख्य चिन्ह"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:59
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:59
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
@@ -2414,22 +2414,22 @@ msgstr ""
 "मुल्य खरे निश्चित केल्यास, मुख्य फोल्डरशी जुळवणी करणारे चिन्ह डेस्कटॉपवर "
 "दिसेल."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:60
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:60
 msgid "Trash icon visible on desktop"
 msgstr "डेस्कटॉपवर दिसणारे कचरापेटी चिन्ह"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:61
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:61
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
 msgstr ""
 "मुल्य खरे निश्चित केल्यास, कचरापेटीशी जुळवणी करणारे चिन्ह डेस्कटॉपवर दिसेल."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:62
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:62
 msgid "Show mounted volumes on the desktop"
 msgstr "डेस्कटॉपवर आरोहीत खंड दाखवा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:63
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:63
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
@@ -2437,11 +2437,11 @@ msgstr ""
 "हे खरे असल्यास, आरोहीत खंडकरीता जुळवणी स्थापीत करणारी चिन्ह डेस्कटॉपवर "
 "दर्शविल्या जातील."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:64
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:64
 msgid "Network Servers icon visible on the desktop"
 msgstr "नेटवर्क सर्व्हर चिन्ह डेस्कटॉपवर दिसत आहे"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:65
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:65
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
@@ -2449,11 +2449,11 @@ msgstr ""
 "मुल्य खरे निश्चित केल्यास, नेटवर्क सर्व्हर दृश्यशी जुळवणी करणारे चिन्ह "
 "डेस्कटॉपवर दिसेल."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:66
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:66
 msgid "Desktop home icon name"
 msgstr "डेस्कटॉपवरील मुख्य चिन्हाचे नाव"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:67
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:67
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
@@ -2462,11 +2462,11 @@ msgstr ""
 "निश्चित केल्या "
 "जाऊ शकते."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:68
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:68
 msgid "Desktop trash icon name"
 msgstr "डेस्कटॉपवरील कचरापेटी चिन्हाचे नाव"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:69
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:69
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
@@ -2475,11 +2475,11 @@ msgstr ""
 "नाव निश्चित "
 "केल्या जाऊ शकते."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:70
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:70
 msgid "Network servers icon name"
 msgstr "नेटवर्क सर्व्हर चिन्ह"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:71
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:71
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -2488,7 +2488,7 @@ msgstr ""
 "तर हे नाव "
 "निश्चित केल्या जाऊ शकते."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:72
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:72
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -2503,11 +2503,11 @@ msgstr ""
 "केली जात "
 "नाही."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:73
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:73
 msgid "Fade the background on change"
 msgstr "बदल केल्यावर पार्श्वभूमी निस्तेच करा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:74
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:74
 msgid ""
 "If set to true, then Nautilus will use a fade effect to change the desktop "
 "background."
@@ -2515,11 +2515,11 @@ msgstr ""
 "खरे असल्यास, डेस्कटॉप पार्श्वभूमी बदलण्यासाठी नॉटिलस निस्तेज करा प्रभावाचा "
 "वापर करेल."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:75
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:75
 msgid "The geometry string for a navigation window."
 msgstr "संचारन पटलकरीता जिओमेट्रि स्ट्रिंग."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:76
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:76
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
@@ -2527,37 +2527,37 @@ msgstr ""
 "साठवलेली जिओमेट्रि व संचारन पटलकरीता कोऑर्डिनेट्स् स्ट्रिंग समाविष्ट असलेली "
 "स्ट्रिंग."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:77
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:77
 msgid "Whether the navigation window should be maximized."
 msgstr "संचारन पटल पूर्वनिर्धारितपणे कमी करायचे."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:78
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:78
 msgid "Whether the navigation window should be maximized by default."
 msgstr "संचारन पटल पूर्वनिर्धारितपणे वाढवायचे."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:79
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:79
 msgid "Width of the side pane"
 msgstr "बाजूच्या कप्पयाची रूंद"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:80
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:80
 msgid "The default width of the side pane in new windows."
 msgstr "नव्या चौकटीतील बाजुच्या पटलाची मुलभूत रूंदी."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:81
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:81
 msgid "Show location bar in new windows"
 msgstr "नविन चौकटीत ठिकाणदर्शक पट्टी दाखवा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:82
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:82
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""
 "मुल्य खरे निश्चित केल्यास, नुकतेच उघडलेल्या चौकटीत स्थान पट्टी दृश्यास येईल."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:83
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:83
 msgid "Show side pane in new windows"
 msgstr "नवीन चौकटीत बाजूचे पटल दाखवा"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:84
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:84
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr ""
 "मुल्य खरे निश्चित केल्यास, नुकतेच उघडलेल्या चौकटीत बाजुचे पटल दृश्यास येईल."

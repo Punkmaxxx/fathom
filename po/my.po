@@ -30,275 +30,275 @@ msgstr ""
 msgid "Run Software"
 msgstr "ဆော့ဖ်ဝဲလ်မောင်းနှင်"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5
-#: data/org.gnome.Nautilus.desktop.in.in:2 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2 src/nautilus-mime-actions.c:102
 #: src/nautilus-portal.c:535 src/resources/ui/nautilus-window.ui:123
 msgid "Files"
 msgstr "ဖိုင်"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
-#: data/org.gnome.Nautilus.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
 msgid "Access and organize files"
 msgstr "ဖိုင်များစီမံရန်"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid "Files, also known as Nautilus, is the default file manager of the GNOME desktop. It provides a simple and integrated way of managing your files and browsing your file system."
 msgstr "နောတီလပ် ဟုအသိများသော ဖိုင် သည် နုန်ဒက်စ်တော့ပ်၏ဖိုင်မန်နေဂျာဖြစ်ပါသည်။"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid "Nautilus supports all the basic functions of a file manager and more. It can search and manage your files and folders, both locally and on a network, read and write data to and from removable media, run scripts, and launch apps. It has three views: Icon Grid, Icon List, and Tree List. Its functions can be extended with plugins and scripts."
 msgstr "Nautilus သည် ဖိုင်မန်နေဂျာတစ်ခု၏ ရှိရမည့် အခြေခံလုပ်ဆောင်ချက်များကို လုပ်နိုင်သည့်အပြင် သင်၏ဖိုင်နှင့်ဖိုင်တွဲများကို စက်တွင်း သာမက ကွန်ရက်တွင်လည်း ဒေတာများ ရေးဖတ်နိုင်ပါသည်။ စေခိုင်းကုဒ်များ မောင်းနှင်ပေး၍ အပ္ပလီကေးရှင်းများကိုလည်း လွှင့်တင်ပေးနိုင်ပါသည်။ ၎င်းတွင် အိုင်ကွန် တိုင်-တန်း၊ အိုင်ကွန် စာစဉ်၊ နှင့် သစ်ပစ်စာစဉ် စသည့် မြင်ကွင်းသုံးမျိုး သုံးထားပါသည်။ ၎င်း၏စွမ်းရည်များကိုလည်း ပလပ်ဂင်များ၊ ညွှန်ကြားစာများသုံး၍လည်း တိုးချဲ့နိုင်ပါသေးသည်။"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:60 src/nautilus-files-view.c:9660
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:60 src/nautilus-files-view.c:9660
 msgid "Grid View"
 msgstr "ဇယားမြင်ကွင်း"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:64 src/nautilus-files-view.c:9667
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:64 src/nautilus-files-view.c:9667
 msgid "List View"
 msgstr "စာစဉ်မြင်ကွင်း"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:68
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:68
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "ရှာဖွေရေး"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:72
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:72
 msgid "Selection of Multiple Files"
 msgstr "ဖိုင်အများအပြားရွေးချယ်ခြင်း"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "ဖိုင်တွဲ;မန်နေဂျာ;ရှာဖွေ;သိမ်းဆည်း;နေရာ;နောတီလပ်;folder;manager;explore;disk;filesystem;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "ဝင်းဒိုးအသစ်"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "လမ်းကြောင်းပြတန်းအစား တည်နေရာရေးသွင်းဖောင်ကိုအမြဲတမ်းသုံးမည်"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid "If set to true, Files will always use a textual input entry for the location toolbar, instead of the pathbar."
 msgstr "အမှန်ခြစ်ထားပါက နောတီလပ်သည် လမ်းကြောင်းပြတန်းအစား စာရေးသွင်းဖောင်ကို အသုံးပြုသွားမည်"
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "ဘယ်နေရာတွင် recursiveရှာဖွေမှုလုပ်ဆောင်မလဲ"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid "Locations in which Files should search subfolders. Available values are “local-only”, “always”, “never”."
 msgstr "ဖိုင်တွဲအခွဲများပေါ်တွင် Nautilus ရှာဖွေသင့်သည့်နေရာများ။ ရနိုင်သည်များမှာ \"စက်တွင်းသီးသန့်\"၊ \"အမြဲတမ်း\"၊ \"ဘယ်တော့မှ\" ဖြစ်သည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr "နောက်ဆုံးအသုံးပြုခဲ့သော သို့မဟုတ် နောက်ဆုံးပြုပြင်ထားသော နေ့ရက်များကို အသုံးပြု၍ ရှာဖွေသည့်ရက်စွဲများကို စစ်ထုတ်ပါ"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr "နောက်ဆုံးအသုံးပြုခဲ့သော သို့မဟုတ် နောက်ဆုံးပြုပြင်ထားသော နေ့ရက်များကို အသုံးပြု၍ ရှာဖွေသည့်ရက်စွဲများကို စစ်ထုတ်ပါ။"
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "အမြဲတမ်းဖျက်ရန်ဆက်စပ်မီနူးအိုင်တမ် ပြ၊ မပြ"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid "If set to true, Files will show a delete permanently context menu item to bypass the Trash."
 msgstr "အမှန်ခြစ်ထားပါက နောတီလမ်သည် အပြီးအပိုင်ဖျက်ပစ်သည့် ဆက်စပ်မီနူးအိုင်တမ်ကို ပြပါမည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid "Whether to show context menu items to create links from copied or selected files"
 msgstr "ကူးယူထားသော သို့မဟုတ် ရွေးချယ်ထားသောဖိုင်များမှ ကွင်းဆက်များဖန်တီးရန်အတွက် ဆက်စပ်မီနူးအိုင်တမ်ကို ပြမည်လား"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid "If set to true, Files will show context menu items to create links from the copied or selected files."
 msgstr "အမှန်ခြစ်ထားပါက နောတီလပ်သည် ကူးယူ သို့ ရွေးချယ်ဖိုင်များသို့ကွင်းဆက်ဖန်တီးရန် ဆက်စပ်မီနူးအိုင်တမ် ပြမည်"
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "ဖိုင်တွဲရှိ ဖိုင်အရေအတွက်ပြမည့်အနေအထား"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid "Speed tradeoff for when to show the number of items in a folder. If set to “always” then always show item counts, even if the folder is on a remote server. If set to “local-only” then only show counts for local file systems. If set to “never” then never bother to compute item counts."
 msgstr "\"always\"သို့ သတ်မှတ်ထားပါက ဖိုင်တွဲသည် အဝေးဆာဗာတွင် ရှိနေတောင်မှ ဖိုင်အရေအတွက်ဖော်ပြမည်။ \"local-only\"သို့ သတ်မှတ်ထားပါက အရေအတွက်ကို စက်တွင်းဖိုင်စနစ်များတွင်သာပြမည်။ \"never\"သို့ သတ်မှတ်ထားပါ အရေအတွက် တွက်ချက်မှုမလုပ်တော့ပါ။"
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "ဖိုင်ဖွင့်ရန်,လွှင့်တင်ရန် ကလစ်နှိပ်အမျိုးအစား"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid "Possible values are “single” to launch files on a single click, or “double” to launch them on a double click."
 msgstr "ဖြစ်နိုင်သောတန်ဖိုးများမှာ ဖိုင်များကို တစ်ချက်ကလစ်၍ လွှင့်တင်မည့် \"တစ်ချက်\"၊ သို့မဟုတ် နှစ်ချက်ကလစ်၍လွှင့်တင်မည့် \"နှစ်ချက်\" တို့ဖြစ်သည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Show the package installer for unknown MIME types"
 msgstr "အမည်မသိ MIME အမျိုးအစားများအတွက် အထုပ်တပ်ဆင်ကိရိယာကို ပြမည်"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid "Whether to show the user a package installer dialog in case an unknown MIME type is opened, in order to search for an app to handle it."
 msgstr "အမည်မသိ MIME တစ်ခုဖွင့်ပါက အသုံးပြုသူကို ပက်ကေ့ဂျ်ထည့်သွင်းသည့် ဒိုင်ယာလော့ခ်ကို ပြသမည်လား။ ၎င်းကိုကိုင်တွယ်ရန်အတွက် အပ်ရှာဖွေရန်လိုအပ်သည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Use extra mouse button events in Files"
 msgstr "နောတီလပ်တွင် မောက်စ်၏အပိုခလုတ်များကိုအသုံးပြုမည်"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid "For users with mice that have “Forward” and “Back” buttons, this key will determine if any action is taken inside of Files when either is pressed."
 msgstr "\"ရှေ့သို့\" နှင့် \"နောက်သို့\" ခလုတ်များပါရှိသော မောက်စ်အသုံးပြုသူများအတွက် ခလုတ်နှိပ်လိုက်ပါက ဤကီးသည် နောတီလပ် အတွင်းရှိ မည်သည့်လုပ်ဆောင်ချက်ကို ဆောင်ရွက်ကြောင်း ဆုံးဖြတ်ပေးမည်ဖြစ်သည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "ဘရောက်ဆာဝင်းဒိုးတွင် “ရှေ့သို့” အမိန့် အသုံးပြုရန်အတွက် မောက်စ်ခလုတ်"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid "For users with mice that have buttons for “Forward” and “Back”, this key will set which button activates the “Forward” command in a browser window. Possible values range between 6 and 14."
 msgstr "\"ရှေ့သို့\" နှင့် \"နောက်သို့\" ခလုတ်များပါရှိသော မောက်စ်အသုံးပြုသူများအတွက် ဤကီးသည် ဘရောက်ဆာဝင်းဒိုးရှိ \"ရှေ့သို့\" အမိန့် ကို လုပ်ဆောင်စေမည့်ခလုတ်ကို သတ်မှတ်ပေးမည်ဖြစ်သည်။ ဖြစ်နိုင်ချေမှာ ၆ နှင့် ၁၄ ကြားအကွာအဝေးဖြစ်သည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:133
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:133
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "ရှောက်ကြည့်ဝင်းဒိုးတွင် “နောက်သို့” အမိန့် အသုံးပြုရန်အတွက် မောက်စ်ခလုတ်"
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid "For users with mice that have buttons for “Forward” and “Back”, this key will set which button activates the “Back” command in a browser window. Possible values range between 6 and 14."
 msgstr "\"ရှေ့သို့\" နှင့် \"နောက်သို့\" ခလုတ်များပါရှိသော မောက်စ်အသုံးပြုသူများအတွက် ဤကီးသည် ရှောက်ကြည့်ဝင်ဒိုးရှိ \"နောက်သို့\" Command ကို လုပ်ဆောင်စေမည့်ခလုတ်ကို သတ်မှတ်ပေးမည်ဖြစ်သည်။ ဖြစ်နိုင်ချေမှ ၆ နှင့် ၁၄ ကြားအကွာအဝေးဖြစ်သည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "When to show thumbnails of files"
 msgstr "ဖိုင်ပုံရိပ်အသေးများအားပြရန်အချိန်"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid "Speed trade-off for when to show a file as a thumbnail. If set to “always” then always thumbnail, even if the folder is on a remote server. If set to “local-only” then only show thumbnails for local file systems. If set to “never” then never bother to thumbnail files, just use a generic icon. Despite what the name may suggest, this applies to any previewable file type."
 msgstr "\"always\"သတ်မှတ်ထားပါက အဝေးဆာဗာတွင် ရှိနေတောင်မှ ပုံရိပ်အသေးဖန်တီး၍ ပြမည်။ \"local-only\"သတ်မှတ်ထားပါက စက်တွင်းဖိုင်စနစ်များအတွက်သာပြမည်။ \"never\"သတ်မှတ်ထားပါ ယေဘုယျအိုင်ကွန်ကိုသာ အသုံးပြုမည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:144
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:144
 msgid "Maximum image size for thumbnailing"
 msgstr "ဖိုင်ပုံရိပ်အသေးပြုလုပ်ရန်အတွက် ပုံရိပ်အရွယ်အစားအကြီးဆုံး"
 
-#: data/org.gnome.nautilus.gschema.xml:145
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:145
 msgid "Images over this size (in megabytes) won’t be thumbnailed. The purpose of this setting is to avoid thumbnailing large images that may take a long time to load or use lots of memory."
 msgstr "ဤအရွယ်အစား (မီဂါဘိုက်ဖြင့်)ကို ကျော်လွန်သောပုံရိပ်များကို ပုံရိပ်အသေးဖန်တီး၍ပြမည်မဟုတ်ပါ။"
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Default sort order"
 msgstr "မူလစီသည့်အစဉ်"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid "The default sort-order for items in the icon view. Possible values are “name”, “size”, “type”, “mtime”, “atime” and “starred”."
 msgstr "အိုင်ကွန်မြင်ကွင်းရှိ အရာများအတွက် မူလပုံစံစီထားခြင်း။ ဖြစ်နိုင်သည်များမှာ \"အမည်\"၊ \"အရွယ်အစား\"၊ \"အမျိုးအစား\"၊ \"mtime\"၊ \"atime\" နှင့် \"ကြယ်တပ်ထား\" တို့ဖြစ်သည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:157
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:157
 msgid "Reverse sort order in new windows"
 msgstr "စီသောအစဉ်ကို ဝင်းဒိုးအသစ်များတွင် ပြောင်းပြန်လုပ်မည်"
 
-#: data/org.gnome.nautilus.gschema.xml:158
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:158
 msgid "If true, files in new windows will be sorted in reverse order. I.e., if sorted by name, then instead of sorting the files from “a” to “z”, they will be sorted from “z” to “a”; if sorted by size, instead of being incrementally they will be sorted decrementally."
 msgstr "အမှန်ခြစ်ထားပါက ဝင်းဒိုးအသစ်များတွင် ဖိုင်များကို ပြောင်းပြန်အစဉ်ဖြင့် စီထားမည်။ ဥပမာအားဖြင့် \"က\"မှ\"အ\"သို့ စီထားပါက \"အ\"မှ\"က\"သို့ ပြန်စီမည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Default folder viewer"
 msgstr "မူလဖိုင်တွဲမြင်ကွင်း"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid "When a folder is visited this viewer is used. Possible values are “list-view”, and “icon-view”."
 msgstr "ဖိုင်တွဲတစ်ခုသို့ ဝင်ကြည့်သောအခါ ဤကြည့်ရှုပုံစံကို အသုံးပြုသည်။ ဖြစ်နိုင်သည်များမှာ “စာစဉ်မြင်ကွင်း” နှင့် “အိုင်ကွန်-မြင်ကွင်း” တို့ဖြစ်သည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether to show hidden files"
 msgstr "ဖွက်ထားသောဖိုင်များ ပြ၊ မပြ"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid "This key is deprecated and ignored. The “show-hidden” key from “org.gtk.Settings.FileChooser” is now used instead."
 msgstr "ဤကီးကိုရပ်ဆိုင်းထားပြီးဖြစ်၍ လျစ်လျူရှုထားပါသည်။ ယခုတွင် “org.gtk.Settings.FileChooser” မှ “show-hidden” ကီးကို သုံးနေပြီဖြစ်သည်"
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid "Whether GTK 4 settings migration happened"
 msgstr "GTK 4 သတ်မှတ်ချက်များ ရွှေ့ပြောင်းမှု ဖြစ်၊မဖြစ်"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid "Whether settings shared with GtkFileChooser have been migrated from their GTK 3 keys to the GTK 4 ones."
 msgstr "GtkFileChooser နှင့် မျှဝေထားသော သတ်မှတ်ချက်များကို GTK 3 မှ GTK 4 သို့ ရွှေ့ပြောင်းမှု ဖြစ်၊မဖြစ်"
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid "Whether to open the hovered folder after a timeout when drag and drop operation"
 msgstr "ဆွဲ၍ပစ်ချမှုလုပ်ဆောင်ချက် အချိန်စေ့သွားလျှင် ဝဲနေသော ဖိုင်တွဲ ဖွင့်၊ မဖွင့်"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid "If this is set to true, when performing a drag and drop operation the hovered folder will open automatically after a timeout."
 msgstr "အမှန်သတ်မှတ်ထားပါက ဆွဲ၍ပစ်ချ လုပ်ဆောင်စဉ်တွင် အချိန်စေ့သွားပါက ဝဲနေသော ဖိုင်တွဲကို အလိုအလျောက်ဖွင့်မည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid "Whether to have full text search enabled by default when opening a new window/tab"
 msgstr "ဝင်းဒိုး/တက်ဘ်အသစ် ဖွင့်ထားသည့်အခါတွင် မူအဖြစ် စာသားရှာဖွေမှုကို ဖွင့်ထားမည်လား"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid "If set to true, Files will also match the file contents besides the name. This toggles the default active state, which can still be overridden in the search popover"
 msgstr "အမှန်ခြစ်ထားပါက Nautilusသည် ဖိုင်အမည်ဘေးတွင် ဖိုင်ပါအကြောင်းအရာပြမည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:193
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:193
 msgid "How to display file timestamps in the views"
 msgstr "မြင်ကွင်းများတွင် ဖိုင်များ၏အချိန်တံဆိပ် ဘယ်လိုပြရမလဲဆိုတာ"
 
-#: data/org.gnome.nautilus.gschema.xml:194
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:194
 msgid "If set to 'simple', Files will show Today and Yesterday with time, otherwise the exact date without time. If set to 'detailed', it will always show the exact date and time."
 msgstr "'ရိုးရှင်း' ဟု သတ်မှတ်ထားပါက၊ ဖိုင် သည် အချိန်နာရီနှင့် ယနေ့၊ မနေ့ ပဲဖော်ပြသောနေ့စွဲသာပြမည်။ မသတ်မှတ်ထားလျှင့် နေ့စွဲအပြည့်အစုံပြမည်။ 'အသေးစိတ်' ဟု သတ်မှတ်ပါက နေ့စွဲနှင့်အချိန်ပါ ပြမည်"
 
-#: data/org.gnome.nautilus.gschema.xml:201
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:201
 msgid "Default format for compressing files"
 msgstr "ဖိုင်များဖိသိပ်ရန် သတ်မှတ်ထား မူလပုံစံ"
 
-#: data/org.gnome.nautilus.gschema.xml:202
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:202
 msgid "The format that will be selected when compressing files."
 msgstr "ဖိုင်များဖိသိပ်ရာတွင် ရွေးချယ်ထားမည့်ပုံစံ"
 
-#: data/org.gnome.nautilus.gschema.xml:209
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:209
 msgid "List of possible captions on icons"
 msgstr "ဖြစ်နိုင်သောအိုင်ကွန်ပုံညွှန်းစာများစာရင်း"
 
-#: data/org.gnome.nautilus.gschema.xml:210
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:210
 msgid "A list of captions below an icon in the icon view. The actual number of captions shown depends on the zoom level. Some possible values are: “size”, “type”, “date_modified”, “owner”, “group”, “permissions”, and “mime_type”."
 msgstr "အိုင်ကွန်မြင်ကွင်းတွင် အိုင်ကွန်အောက် ပေါ်မည့်ပုံညွှန်းစာ စာရင်းဖြစ်သည်။ တကယ်ပြသောအရေအတွက်မှာ မြင်ကွင်းချုံ့၊ချဲ့ပမာဏပေါ်မူတည်သည်။ ဖြစ်နိုင်သော တန်ဖိုးအချို့မှာ \"အရွယ်အစား\"၊ \"အမျိုးအစား\"၊ မွမ်းမံခဲ့သော\"၊ \"ပိုင်ရှင်\"၊ \"အုပ်စု\"၊ \"ခွင့်ပြုချက်များ\" နှင့် \"mime_type\" စသည်တို့ဖြစ်သည်။"
 
-#: data/org.gnome.nautilus.gschema.xml:219
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:219
 msgid "Default icon view zoom level"
 msgstr "အိုင်ကွန်မြင်ကွင်း၏ မူလချုံ့၊ချဲ့ပမာဏ"
 
-#: data/org.gnome.nautilus.gschema.xml:230
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:230
 msgid "Default list view zoom level"
 msgstr "စာစဉ်မြင်ကွင်း၏ မူလချုံ့၊ချဲ့ပမာဏ"
 
-#: data/org.gnome.nautilus.gschema.xml:234
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:234
 msgid "Columns visible in list view"
 msgstr "စာစဉ်မြင်ကွင်းတွင် တွေ့နိုင်သော တိုင်များ"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid "Column order in list view"
 msgstr "စာစဉ်မြင်ကွင်း၏တိုင်များအစဉ်"
 
-#: data/org.gnome.nautilus.gschema.xml:242
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:242
 msgid "Use tree view"
 msgstr "သစ်ပင်မြင်ကွင်းသုံးမည်"
 
-#: data/org.gnome.nautilus.gschema.xml:243
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:243
 msgid "Whether a tree should be used for list view navigation instead of a flat list."
 msgstr "စာစဉ်မြင်ကွင်းတွင် အတန်းလိုက်စာရင်းအစား သစ်ပင်ပုံစံ သုံး၊မသုံး။"
 
-#: data/org.gnome.nautilus.gschema.xml:250
-#: data/org.gnome.nautilus.gschema.xml:260
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:260
 msgid "Initial size of the window"
 msgstr "ဝင်းဒိုးမူလအရွယ်"
 
-#: data/org.gnome.nautilus.gschema.xml:251
-#: data/org.gnome.nautilus.gschema.xml:261
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:261
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "အပ်ဝင်းဒိုး၏မူလအကျယ်နှင့်အမြင့်တန်ဖိုးပါသော အတွဲ"
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Whether the navigation window should be maximized"
 msgstr "မူအရ လမ်းညွှန်ဝင်းဒိုးကို အကျယ်ဆုံးထားသင့်၊ မထားသင့်"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid "Whether the navigation window should be maximized by default."
 msgstr "လမ်းညွှန်ဝင်းဒိုးကို မူအရ အကျယ်ဆုံးဖြစ်အောင် လုပ်၊ မလုပ်။"
 

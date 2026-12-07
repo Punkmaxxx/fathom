@@ -38,9 +38,9 @@
 #include <gdk/x11/gdkx.h>
 #endif
 
-#define PREVIEWER2_DBUS_IFACE "org.gnome.NautilusPreviewer2"
+#define PREVIEWER2_DBUS_IFACE "io.github.punkmaxxx.FathomPreviewer2"
 
-static const char *previewer_dbus_name = "org.gnome.NautilusPreviewer" PROFILE;
+static const char *previewer_dbus_name = "io.github.punkmaxxx.FathomPreviewer" PROFILE;
 static const char *previewer_dbus_path = "/org/gnome/NautilusPreviewer" PROFILE;
 
 static gboolean previewer_ready = FALSE;
@@ -149,9 +149,9 @@ on_ping_finished (GObject      *object,
                                                               NULL,
                                                               NULL);
     }
-    else if (g_strcmp0 (previewer_dbus_name, "org.gnome.NautilusPreviewerDevel") == 0)
+    else if (g_strcmp0 (previewer_dbus_name, "io.github.punkmaxxx.FathomPreviewerDevel") == 0)
     {
-        previewer_dbus_name = "org.gnome.NautilusPreviewer";
+        previewer_dbus_name = "io.github.punkmaxxx.FathomPreviewer";
         previewer_dbus_path = "/org/gnome/NautilusPreviewer";
         create_new_bus ();
     }
@@ -179,9 +179,9 @@ on_bus_ready (GObject      *object,
                            G_DBUS_CALL_FLAGS_NONE, G_MAXINT,
                            cancellable, on_ping_finished, NULL);
     }
-    else if (g_strcmp0 (previewer_dbus_name, "org.gnome.NautilusPreviewerDevel") == 0)
+    else if (g_strcmp0 (previewer_dbus_name, "io.github.punkmaxxx.FathomPreviewerDevel") == 0)
     {
-        previewer_dbus_name = "org.gnome.NautilusPreviewer";
+        previewer_dbus_name = "io.github.punkmaxxx.FathomPreviewer";
         previewer_dbus_path = "/org/gnome/NautilusPreviewer";
         create_new_bus ();
     }

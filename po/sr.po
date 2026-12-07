@@ -28,34 +28,34 @@ msgstr ""
 msgid "Run Software"
 msgstr "Покрени програм"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:101
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:101
 #: src/nautilus-portal.c:581 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "Датотеке"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "Приступите датотекама и организујте их"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr ""
 "фасцикла;фолдер;управник;менаџер;истражи;диск;систем "
 "датотека;фајлсистем;наутилус;fascikla;folder;upravnik;menadžer;menadzer;istraži;istrazi;sistem "
 "datoteka;fajlsistem;folder;manager;explore;disk;filesystem;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Нови прозор"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Увек користи поље за место уместо траке за путању"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid ""
 "If set to true, Files will always use a textual input entry for the location "
 "toolbar, instead of the pathbar."
@@ -63,11 +63,11 @@ msgstr ""
 "Уколико је постављено на true (тачно), програм Датотеке ће увек користити "
 "текстуално поље за унос места уместо траке са путањом до места."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "Где треба вршити рекурзивну претрагу"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid ""
 "Locations in which Files should search subfolders. Available values are "
 "“local-only”, “always”, “never”."
@@ -75,23 +75,23 @@ msgstr ""
 "Места унутар којих програм Датотеке може да претражује подфасцикле. Доступне "
 "вредности су „local-only“ (само локално), „always“ (свуда) и „never“ (нигде)."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "Филтрирај датуме претраге користећи или последње коришћено или последње "
 "мењано"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Филтрирај датуме претраге користећи или последње коришћено или последње "
 "мењано."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Да ли да прикаже ставку за трајно брисање у приручном менију"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid ""
 "If set to true, Files will show a delete permanently context menu item to "
 "bypass the Trash."
@@ -99,7 +99,7 @@ msgstr ""
 "Уколико је постављено на true (тачно), програм Датотеке ће приказати ставку "
 "за трајно брисање у приручном менију чиме се заобилази смеће."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -107,7 +107,7 @@ msgstr ""
 "Да ли да прикаже ставке за прављење веза из копираних или изабраних датотека "
 "у приручном менију"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "If set to true, Files will show context menu items to create links from the "
 "copied or selected files."
@@ -115,11 +115,11 @@ msgstr ""
 "Уколико је постављено на true (тачно), програм Датотеке ће приказати ставке "
 "за прављење веза из копираних или изабраних датотека у приручном менију."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "Када приказати број ставки у фасцикли"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -132,11 +132,11 @@ msgstr ""
 "локалне), приказује се број ставки само за локалне фасцикле. Уколико је "
 "постављено на „never“ (никад), онда се никад не приказује број ставки."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "Врста клика којом се покрећу/отварају датотеке"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -144,11 +144,11 @@ msgstr ""
 "Дозвољене вредности су „single“ (један) за покретање датотека помоћу једног "
 "клика, или „double“ (два) за покретање помоћу двоструког клика."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Use extra mouse button events in Files"
 msgstr "Користи додатне дугмиће миша за радње у Датотекама"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Files when either is pressed."
@@ -157,11 +157,11 @@ msgstr ""
 "одређује да ли се ишта дешава унутар Датотека када се притисне било који од "
 "њих."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "Дугме миша за покретање наредбе „Напред“ у прозору прегледача"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -171,11 +171,11 @@ msgstr ""
 "подешава који тастер покреће наредбу „Напред“ у прозору прегледача. Могуће "
 "вредности су у опсегу од 6 до 14."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "Дугме миша за покретање наредбе „Назад“ у прозору прегледача"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -185,11 +185,11 @@ msgstr ""
 "подешава који тастер покреће наредбу „Назад“ у прозору прегледача. Могуће "
 "вредности су у опсегу од 6 до 14."
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid "When to show thumbnails of files"
 msgstr "Када приказати сличице датотека"
 
-#: data/org.gnome.nautilus.gschema.xml:135
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:135
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -204,11 +204,11 @@ msgstr ""
 "користи се општа иконица. Упркос ономе што предлаже назив, ово се примењује "
 "на било коју врсту датотеке."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "Maximum image size for thumbnailing"
 msgstr "Највећа величина за сличице"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -218,11 +218,11 @@ msgstr ""
 "сличица. Сврха овога је да се избегне прављење сличица великих слика зато "
 "што то може захтевати много времена или меморије."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "Подразумевани редослед сортирања"
 
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -230,11 +230,11 @@ msgstr ""
 "Подразумевани редослед сортирања за ставке у прегледу иконицама. Дозвољене "
 "вредности су: „name“, „size“, „type“, „mtime“, „atime“ и „starred“."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Reverse sort order in new windows"
 msgstr "Обрнути редослед сортирања у новим прозорима"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -246,11 +246,11 @@ msgstr ""
 "ређања од „а“ до „ш“, ређати од „ш“ до „а“; уколико су поређане према "
 "величини, уместо у растућем, биће у опадајућем поретку."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Default folder viewer"
 msgstr "Подразумевани прегледач фасцикли"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -258,11 +258,11 @@ msgstr ""
 "Овај прегледач се користи када посетите фасциклу. Могуће вредности су „list-"
 "view“ и „icon-view“."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Whether to show hidden files"
 msgstr "Да ли приказивати сакривене датотеке"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from "
 "“org.gtk.Settings.FileChooser” is now used instead."
@@ -270,11 +270,11 @@ msgstr ""
 "Овај кључ је застарео и занемарен. Сада се уместо њега користи кључ „show-"
 "hidden“ из „org.gtk.Settings.FileChooser“."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether GTK 4 settings migration happened"
 msgstr "Да ли је извршена миграција ГТК4 подешавања"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "Whether settings shared with GtkFileChooser have been migrated from their "
 "GTK 3 keys to the GTK 4 ones."
@@ -282,7 +282,7 @@ msgstr ""
 "Да ли су подешавања дељена са GtkFileChooser-ом мигрирана из својих ГТК3 "
 "кључева у ГТК4 кључеве."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -290,7 +290,7 @@ msgstr ""
 "Да ли треба отворити фасциклу над којом се лебди након истека времена "
 "приликом радње превлачења и пуштања"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -299,7 +299,7 @@ msgstr ""
 "пуштања, фасцикла над којом се лебди ће се аутоматски отворити након истека "
 "времена."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
@@ -307,7 +307,7 @@ msgstr ""
 "Да ли ће претраживање целог текста бити подразумевано омогућено приликом "
 "отварања новог прозора/језичка"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If set to true, Files will also match the file contents besides the name. "
 "This toggles the default active state, which can still be overridden in the "
@@ -317,11 +317,11 @@ msgstr ""
 "датотека поред назива. Ово мења подразумевано активно стање, које се и даље "
 "може преклопити у искоку претраге"
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid "How to display file timestamps in the views"
 msgstr "Одређује како се приказују временске ознаке датотека у прегледима"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise "
 "the exact date without time. If set to 'detailed', it will always show the "
@@ -331,19 +331,19 @@ msgstr ""
 "„Данас“ и „Јуче“ уз време, а у супротном тачан датум без времена. Уколико је "
 "постављено на „detailed“ (детаљно), увек ће приказивати тачан датум и време."
 
-#: data/org.gnome.nautilus.gschema.xml:196
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:196
 msgid "Default format for compressing files"
 msgstr "Подразумевани формат за запаковане датотеке"
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid "The format that will be selected when compressing files."
 msgstr "Формат који ће бити примењен приликом паковања датотека."
 
-#: data/org.gnome.nautilus.gschema.xml:204
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:204
 msgid "List of possible captions on icons"
 msgstr "Списак доступних ознака иконица"
 
-#: data/org.gnome.nautilus.gschema.xml:205
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:205
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -353,27 +353,27 @@ msgstr ""
 "наслова зависи од нивоа увећања. Неке могуће вредности су: „size“, „type“, "
 "„date_modified“, „owner“, „group“, „permissions“ и „mime_type“."
 
-#: data/org.gnome.nautilus.gschema.xml:214
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:214
 msgid "Default icon view zoom level"
 msgstr "Подразумевани ниво увећања приказа иконица"
 
-#: data/org.gnome.nautilus.gschema.xml:225
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:225
 msgid "Default list view zoom level"
 msgstr "Подразумевани ниво увећања приказа списка"
 
-#: data/org.gnome.nautilus.gschema.xml:229
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:229
 msgid "Columns visible in list view"
 msgstr "Колоне приказане при приказу списка"
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid "Column order in list view"
 msgstr "Редослед колона у приказу списка"
 
-#: data/org.gnome.nautilus.gschema.xml:237
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:237
 msgid "Use tree view"
 msgstr "Користи преглед стаблом"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -381,32 +381,32 @@ msgstr ""
 "Да ли треба користити стабло за навигацију у приказу списка уместо обичног "
 "списка."
 
-#: data/org.gnome.nautilus.gschema.xml:245
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:245
 msgid "Initial size of the window"
 msgstr "Почетна величина прозора"
 
-#: data/org.gnome.nautilus.gschema.xml:246
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:246
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "Торка која садржи почетну ширину и висину прозора програма."
 
-#: data/org.gnome.nautilus.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
 msgid "Whether the navigation window should be maximized"
 msgstr "Да ли навигациони прозор треба да буде увећан"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Да ли навигациони прозор треба да буде подразумевано увећан."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Initial size of the file chooser window"
 msgstr "Почетна величина прозора за бирање датотека"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr "Торка која садржи почетну ширину и висину прозора за бирање датотека."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -416,7 +416,7 @@ msgstr ""
 "радне површи. Оне обезбеђују једноставан и обједињени начин за управљање "
 "вашим датотекама и за разгледање вашег система датотека."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -431,21 +431,21 @@ msgstr ""
 "иконица, списак иконица и преглед у стаблу. Његове функције могу бити "
 "проширене прикључцима и скриптама."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
 msgid "Grid View"
 msgstr "Преглед мрежом"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
 msgid "List View"
 msgstr "Преглед списком"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:67
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:67
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "Претрага"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:71
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:71
 msgid "Selection of Multiple Files"
 msgstr "Избор више датотека"
 

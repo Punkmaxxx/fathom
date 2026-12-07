@@ -1908,53 +1908,53 @@ msgstr "搜尋“%s”"
 msgid "Unable to complete the requested search"
 msgstr "無法完成要求的搜尋"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:1
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:1
 msgid "Where to position newly open tabs in browser windows."
 msgstr "要在瀏覽視窗的哪個位置開啟新分頁。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:2
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:2
 msgid ""
 "If set to \"after-current-tab\", then new tabs are inserted after the "
 "current tab. If set to \"end\", then new tabs are appended to the end of the "
 "tab list."
 msgstr "如果設為「after_current_tab」，則新的分頁會插入到目前分頁之後。如果設為「end」，則新的分頁會加到分頁清單的最後端。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:3
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:3
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "總是使用需要輸入的位置列，而非路徑列"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:4
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:4
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
 msgstr "如設定為‘true’，Nautilus 瀏覽器視窗會使用輸入文字項目的位置工具列，而非路徑列。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:5
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:5
 msgid "Whether to ask for confirmation when deleting files, or emptying Trash"
 msgstr "刪除檔案或清空回收筒時是否需要確認"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:6
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:6
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
 "delete files, or empty the Trash."
 msgstr "如設定為‘true’，Nautilus 會在你嘗試刪除檔案或清空回收筒時先進行確認。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:7
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:7
 msgid "Whether to enable immediate deletion"
 msgstr "是否啟用立即刪除功能"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:8
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:8
 msgid ""
 "If set to true, then Nautilus will have a feature allowing you to delete a "
 "file immediately and in-place, instead of moving it to the trash. This "
 "feature can be dangerous, so use caution."
 msgstr "如設定為‘true’，Nautilus 會提供另一種功能，讓你即時刪除檔案，而不是將檔案丟進回收筒。本功能是比較危險，所以請小心使用。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:9
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:9
 msgid "When to show number of items in a folder"
 msgstr "何時會在資料夾中顯示有多少個項目"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:10
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:10
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "\"always\" then always show item counts, even if the folder is on a remote "
@@ -1962,11 +1962,11 @@ msgid ""
 "systems. If set to \"never\" then never bother to compute item counts."
 msgstr "有關顯示目錄中的檔案數目在速度方面的權衡。如果設定為“always”，即使是遠端目錄仍然會顯示數目。如果設定為“local-only”則只會在本地檔案系統的目錄顯示數目。如果設定為“never”則不會計算數目。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:11
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:11
 msgid "Type of click used to launch/open files"
 msgstr "啟動/開啟檔案的按滑鼠按鈕方式"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:12
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:12
 msgid ""
 "Possible values are \"single\" to launch files on a single click, or \"double"
 "\" to launch them on a double click."
@@ -1975,11 +1975,11 @@ msgstr ""
 "“single”：按一下滑鼠按鈕\n"
 "“double”：連按兩下滑鼠按鈕"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:13
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:13
 msgid "What to do with executable text files when activated"
 msgstr "當按下可執行的文字檔時，會以哪種方式處理"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:14
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:14
 msgid ""
 "What to do with executable text files when they are activated (single or "
 "double clicked). Possible values are \"launch\" to launch them as programs, "
@@ -1991,54 +1991,54 @@ msgstr ""
 "“ask”會顯示對話盒詢問使用者，\n"
 "“display”會以文字檔方式顯示內容。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:15
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:15
 msgid "Show the package installer for unknown mime types"
 msgstr "是否對不明的 mime 類型顯示套件安裝程式"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:16
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:16
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown mime "
 "type is opened, in order to search for an application to handle it."
 msgstr "是否在開啟不明的 mime 類型時顯示套件安裝程式對話盒，以便搜尋能處理它的應用程式。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:17
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:17
 msgid "Use extra mouse button events in Nautilus' browser window"
 msgstr "是否在 Nautilus 瀏覽器視窗中使用額外的滑鼠按鈕事件"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:18
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:18
 msgid ""
 "For users with mice that have \"Forward\" and \"Back\" buttons, this key "
 "will determine if any action is taken inside of Nautilus when either is "
 "pressed."
 msgstr "用於使用者的滑鼠有「往前」和「往後」按鈕時，這個設定鍵會決定當 Nautilus 被按下時所進行的行動。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:19
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:19
 msgid "Mouse button to activate the \"Forward\" command in browser window"
 msgstr "用來觸發瀏覽器視窗中「下一頁」指令的滑鼠按鈕"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:20
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:20
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Forward\" command in a browser window. "
 "Possible values range between 6 and 14."
 msgstr "用於使用者的滑鼠有「往前」和「往後」按鈕時，這個設定鍵會決定哪個按鈕會觸發瀏覽器視窗中的「下一頁」指令。可能的數值範圍在 6 到 14 之間。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:21
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:21
 msgid "Mouse button to activate the \"Back\" command in browser window"
 msgstr "用來觸發瀏覽器視窗中「上一頁」指令的滑鼠按鈕"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:22
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:22
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Back\" command in a browser window. "
 "Possible values range between 6 and 14."
 msgstr "用於使用者的滑鼠有「往前」和「往後」按鈕時，這個設定鍵會決定哪個按鈕會觸發瀏覽器視窗中的「上一頁」指令。可能的數值範圍在 6 到 14 之間。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:23
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:23
 msgid "When to show thumbnails of files"
 msgstr "何時會顯示檔案的縮圖"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:24
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:24
 msgid ""
 "Speed tradeoff for when to show a file as a thumbnail. If set to \"always\" "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -2047,42 +2047,42 @@ msgid ""
 "Despite what the name may suggest, this applies to any previewable file type."
 msgstr "有關顯示檔案時是否以縮圖來代替在速度方面的權衡。如果設定為“always”，即使是遠端伺服器上的資料夾仍然會顯示縮圖。如果設定為“local-only”則只會顯示本地檔案系統的縮圖。如果設定為“never”則不會顯示縮圖，只會用一般的圖示代替。不論可能建議的名稱為何，這個選項會套用到任何可預覽的檔案類型。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:25
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:25
 msgid "Maximum image size for thumbnailing"
 msgstr "所產生的縮圖的圖片大小上限"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:26
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:26
 msgid ""
 "Images over this size (in bytes) won't be thumbnailed. The purpose of this "
 "setting is to avoid thumbnailing large images that may take a long time to "
 "load or use lots of memory."
 msgstr "不會為超過指定大小（以位元組計算）的圖片產生縮圖。這個設定的目的是避免為太大的圖片產生縮圖，消耗過多的時間或記憶體。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:27
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:27
 msgid "Show folders first in windows"
 msgstr "在視窗中先顯示資料夾"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:28
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:28
 msgid ""
 "If set to true, then Nautilus shows folders prior to showing files in the "
 "icon and list views."
 msgstr "如設定為‘true’，Nautilus 會在圖示顯示模式及清單顯示模式中先顯示目錄，然後才顯示檔案。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:29
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:29
 msgid "Default sort order"
 msgstr "預設排列次序"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:30
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:30
 msgid ""
 "The default sort-order for items in the icon view. Possible values are \"name"
 "\", \"size\", \"type\" and \"mtime\"."
 msgstr "在圖示顯示模式中，各項目的預設排列方式。可接受的值為“name”、“size”、“type”和“mtime”。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:31
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:31
 msgid "Reverse sort order in new windows"
 msgstr "在新的視窗中以相反次序排列"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:32
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:32
 msgid ""
 "If true, files in new windows will be sorted in reverse order. ie, if sorted "
 "by name, then instead of sorting the files from \"a\" to \"z\", they will be "
@@ -2090,32 +2090,32 @@ msgid ""
 "incrementally they will be sorted decrementally."
 msgstr "如設定為‘true’，在新的視窗中檔案會以相反次序排列。譬如說，如果是以檔案名稱來排列，本來從“a”至“z”排列的檔案會改為從“z”至“a”排列；如果是以檔案大小來排列，本來是遞增排列的，現在會變成遞減。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:33
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:33
 msgid "Default folder viewer"
 msgstr "預設的資料夾顯示模式"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:34
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:34
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
 "another view for that particular folder. Possible values are \"list-view\", "
 "and \"icon-view\"."
 msgstr "當開啟資料夾時，除非特地為該資料夾選取了顯示模式，否則預設會使用這個顯示模式。可接受的值為「list-view」及「icon-view」。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:35
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:35
 msgid "Whether to show hidden files"
 msgstr "是否顯示隱藏檔案"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:36
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:36
 msgid ""
 "This key is deprecated and ignored. The \"show-hidden\" key from \"org.gtk."
 "Settings.FileChooser\" is now used instead."
 msgstr "這個設定鍵已廢棄並忽略。現在使用「org.gtk.Settings.FileChooser」的「show-hidden」設定鍵。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:37
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:37
 msgid "Bulk rename utility"
 msgstr "大量重新命名公用程式"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:38
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:38
 msgid ""
 "If set, Nautilus will append URIs of selected files and treat the result as "
 "a command line for bulk renaming. Bulk rename applications can register "
@@ -2124,11 +2124,11 @@ msgid ""
 "is not set to a full path, it will be searched for in the search path."
 msgstr "如果設定，Nautilus 會加入選取檔案的 URI 並將結果當成大量重新命名的指令。大量重新命名程式可以將它們自身註冊於這個設定鍵，只要把設定鍵設為以空白分隔的字串，包含它們的執行名稱與任何命令列選項。如果執行名稱沒有設為完整路徑，將會在搜尋路徑中自動搜尋。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:39
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:39
 msgid "List of possible captions on icons"
 msgstr "圖示下方可以出現的標題"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:40
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:40
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -2136,27 +2136,27 @@ msgid ""
 "\"permissions\", and \"mime_type\"."
 msgstr "這是在圖示顯示模式中，或者在桌面中，圖示下方附帶的一系列標題文字。實際會顯示的標題數目取決於縮放倍率。可接受的值為：「size」、「type」、「date_modified」、「owner」、「group」、「permissions」及「mime_type」。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:41
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:41
 msgid "Default icon zoom level"
 msgstr "預設的圖示縮放倍率"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:42
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:42
 msgid "Default zoom level used by the icon view."
 msgstr "圖示顯示模式的預設縮放倍率。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:43
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:43
 msgid "Default Thumbnail Icon Size"
 msgstr "預設的縮圖大小"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:44
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:44
 msgid "The default size of an icon for a thumbnail in the icon view."
 msgstr "圖示顯示模式中預設顯示的圖示大小。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:45
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:45
 msgid "Text Ellipsis Limit"
 msgstr "文字省略限制"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:47
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:47
 #, no-c-format
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
@@ -2175,118 +2175,118 @@ msgid ""
 "larger (200%), largest (400%)"
 msgstr "根據據縮放等級，決定過長的檔案名稱的一部分要以省略符號替換的字串值。每個清單項目的格式為 \"縮放等級:整數值\"。針對每個指定的縮放等級，如果所給的整數值大於 0，則檔案名稱的長度將不會超過該整數值的列數。如果該整數值小於或等於 0，表示對指定的縮放等級不予限制長度。若以 \"整數值\" 的格式不指定縮放等級也可以接受為項目的預設值，它將會定義所有未指定的縮放等級的最大列數。例如： 0 - 永遠完整顥示過長的檔案名稱：3 - 如果超過 3 行則截短檔案名稱：smallest:5,smaller:4,0 - 在縮放等級 \"smallest\" 中超過 5 行就截短檔案名稱；在縮放等級 \"smaller\" 中超過 4 行就截短檔案名稱；其他的縮放等級則不會截短檔案名稱。可用的縮放等級有：smallest (33%)、 smaller (50%)、 small (66%)、 standard (100%)、 large (150%)、 larger (200%)、 largest (400%)"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:48
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:48
 msgid "Default list zoom level"
 msgstr "預設的清單縮放倍率"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:49
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:49
 msgid "Default zoom level used by the list view."
 msgstr "清單顯示模式的預設縮放倍率。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:50
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:50
 msgid "Default list of columns visible in the list view"
 msgstr "清單顯示模式中預設顯示的欄位"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:51
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:51
 msgid "Default list of columns visible in the list view."
 msgstr "清單顯示模式中預設顯示的欄位。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:52
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:52
 msgid "Default column order in the list view"
 msgstr "清單顯示模式中預設的欄位次序"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:53
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:53
 msgid "Default column order in the list view."
 msgstr "清單顯示模式中預設的欄位次序。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:54
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:54
 msgid "Use tree view"
 msgstr "使用樹狀檢視"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:55
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:55
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat list"
 msgstr "樹狀檢視是否用於清單檢視導覽以取代普通清單"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:56
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:56
 msgid "Desktop font"
 msgstr "桌面字型"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:57
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:57
 msgid "The font description used for the icons on the desktop."
 msgstr "桌面圖示所使用的字型描述。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:58
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:58
 msgid "Home icon visible on desktop"
 msgstr "在桌面中顯示「個人資料夾」圖示"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:59
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:59
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
 msgstr "如設定為‘true’，則桌面上會有一個圖示連結至「個人資料夾」。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:60
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:60
 msgid "Trash icon visible on desktop"
 msgstr "在桌面上顯示「回收筒」圖示"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:61
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:61
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
 msgstr "如設定為‘true’，則桌面上會有一個圖示連結至回收筒。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:62
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:62
 msgid "Show mounted volumes on the desktop"
 msgstr "在桌面上顯示已掛載的儲存區"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:63
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:63
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
 msgstr "如設定為‘true’，則桌面上會出現連結到已掛載的儲存區的圖示。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:64
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:64
 msgid "Network Servers icon visible on the desktop"
 msgstr "在桌面中顯示網絡伺服器圖示"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:65
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:65
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
 msgstr "如設定為‘true’，則桌面上會有一個圖示連結至顯示網絡伺服器。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:66
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:66
 msgid "Desktop home icon name"
 msgstr "桌面中「個人資料夾」圖示的名稱"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:67
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:67
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
 msgstr "如果你想為桌面上的「個人資料夾」圖示自選名稱，可以在這裏設定。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:68
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:68
 msgid "Desktop trash icon name"
 msgstr "桌面中「回收筒」圖示的名稱"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:69
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:69
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
 msgstr "如果你想為桌面上的「回收筒」圖示自選名稱，可以在這裏設定。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:70
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:70
 msgid "Network servers icon name"
 msgstr "網絡伺服器圖示名稱"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:71
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:71
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
 msgstr "如果你想為桌面上的「網絡伺服器」圖示自選名稱，可以在這裏設定。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:72
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:72
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -2294,56 +2294,56 @@ msgid ""
 "limit is imposed on the number of displayed lines."
 msgstr "決定桌面上過長的檔案名稱的一部分要以省略符號替換的字串值。如果所給的整數值大於 0，則檔案名稱的長度將不會超過該整數值的列數。如果該整數值小於或等於 0，表示對指定的縮放等級不予限制長度。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:73
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:73
 msgid "Fade the background on change"
 msgstr "更改時淡化背景"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:74
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:74
 msgid ""
 "If set to true, then Nautilus will use a fade effect to change the desktop "
 "background."
 msgstr "如設定為「true」，Nautilus 會在改變桌面背景時使用淡化效果。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:75
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:75
 msgid "The geometry string for a navigation window."
 msgstr "導覽視窗的位置大小字串。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:76
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:76
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
 msgstr "包含儲存導覽視窗大小和坐標的字串。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:77
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:77
 msgid "Whether the navigation window should be maximized."
 msgstr "導覽視窗是否該被最大化。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:78
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:78
 msgid "Whether the navigation window should be maximized by default."
 msgstr "導覽視窗是否預設最大化。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:79
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:79
 msgid "Width of the side pane"
 msgstr "側面窗格闊度"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:80
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:80
 msgid "The default width of the side pane in new windows."
 msgstr "側面窗格在新的視窗中的預設闊度。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:81
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:81
 msgid "Show location bar in new windows"
 msgstr "在新的視窗中顯示位置列"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:82
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:82
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr "如設定為‘true’，新的視窗會顯示位置列。"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:83
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:83
 msgid "Show side pane in new windows"
 msgstr "在新的視窗中顯示側面窗格"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:84
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:84
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr "如設定為‘true’，新開啟的視窗會顯示側面窗格。"
 

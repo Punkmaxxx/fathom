@@ -30,33 +30,33 @@ msgstr ""
 msgid "Run Software"
 msgstr "Pornește programul"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
 #: src/nautilus-portal.c:535 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "Fișiere"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "Accesează și organizează fișiere"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr ""
 "folder;manager;explore;disk;filesystem;nautilus;dosar;administrator;explorează;disc;sistem "
 "de fișiere;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Fereastră nouă"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Afișează mereu locul folosind o rubrică de text în loc de butoane"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid ""
 "If set to true, Files will always use a textual input entry for the location "
 "toolbar, instead of the pathbar."
@@ -64,11 +64,11 @@ msgstr ""
 "Dacă este ales „true” (adevărat), Fișiere va utiliza mereu un spațiu de "
 "introducere a textului pentru cale în loc de butoane."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "Unde să se execute căutarea recursivă"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid ""
 "Locations in which Files should search subfolders. Available values are "
 "“local-only”, “always”, “never”."
@@ -76,21 +76,21 @@ msgstr ""
 "Locuri în care aplicația trebuie să caute subdosare. Valorile disponibile "
 "sunt „local-only” (doar local), „always” (mereu), „never” (niciodată)."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "Filtrează datele căutării folosind ultima utilizare sau ultima modificare"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Filtrează datele căutării folosind ultima utilizare sau ultima modificare."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Dacă să se arate ștergerea definitivă"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid ""
 "If set to true, Files will show a delete permanently context menu item to "
 "bypass the Trash."
@@ -98,7 +98,7 @@ msgstr ""
 "Dacă este ales „true” (adevărat), Fișiere va arăta în opțiunile contextuale "
 "un element pentru ștergerea definitivă ce va ocoli coșul de gunoi."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -106,7 +106,7 @@ msgstr ""
 "Dacă să se arate opțiunea pentru a crea legături de la fișierele copiate sau "
 "selecționate"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "If set to true, Files will show context menu items to create links from the "
 "copied or selected files."
@@ -114,11 +114,11 @@ msgstr ""
 "Dacă este ales „true” (adevărat), Fișiere va arăta în opțiunile contextuale "
 "elemente pentru a crea legături de la fișiere copiate sau selecționate."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "Când să se arate numărul de elemente din dosar"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -132,11 +132,11 @@ msgstr ""
 "pentru dosarele locale, iar dacă valoarea este „never” (niciodată) sistemul "
 "nu se va obosi să numere elementele."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "Tipul de clic folosit pentru a lansa/deschide fișiere"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -144,11 +144,11 @@ msgstr ""
 "Valorile posibile sunt „single” (singur) pentru deschiderea fișierelor cu un "
 "singur clic, sau „double” (dublu) pentru deschiderea acestora cu dublu clic."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Use extra mouse button events in Files"
 msgstr "Folosește în Fișiere evenimentele butoanelor suplimentare ale mausului"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Files when either is pressed."
@@ -157,12 +157,12 @@ msgstr ""
 "această tastă este utilizată pentru a decide dacă acțiunea trebuie efectuată "
 "în „Fișiere” atunci când este apăsat unul dintre aceste butoane."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr ""
 "Butonul mausului pentru a activa comanda „Înainte” în fereastra de navigare"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -172,12 +172,12 @@ msgstr ""
 "această tastă va stabili care buton activează comanda „Înainte” într-o "
 "fereastră de navigare. Valorile posibile variază între 6 și 14."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr ""
 "Butonul mausului pentru a activa comanda „Înapoi” în fereastra de navigare"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -187,11 +187,11 @@ msgstr ""
 "această tastă va stabili care buton activează comanda „Înapoi” într-o "
 "fereastră de navigare. Valorile posibile variază între 6 și 14."
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid "When to show thumbnails of files"
 msgstr "Când să se afișeze miniaturile fișierelor"
 
-#: data/org.gnome.nautilus.gschema.xml:135
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:135
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -207,11 +207,11 @@ msgstr ""
 "miniatură, ci vor fi utilizate simboluri. Acest lucru este valabil pentru "
 "orice tip de fișier care poate fi previzualizat."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "Maximum image size for thumbnailing"
 msgstr "Mărimea maximă a imaginii de miniaturizat"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -221,11 +221,11 @@ msgstr ""
 "Scopul acestei opțiuni este evitarea miniaturizării imaginilor foarte mari, "
 "proces ce ar putea dura foarte mult sau ar putea folosi foarte multă memorie."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "Aranjare prestabilită"
 
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -234,11 +234,11 @@ msgstr ""
 "Valorile posibile sunt „name” (nume), „size” (mărime), „type” (tip), „mtime” "
 "(timp modificare), „atime” (timp de acces) și „starred” (cu stea)."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Reverse sort order in new windows"
 msgstr "Ordine inversă de aranjare în noile ferestre"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -251,11 +251,11 @@ msgstr ""
 "mărime, în loc să fie aranjate în ordine crescătoare, vor fi aranjate în "
 "ordine descrescătoare."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Default folder viewer"
 msgstr "Afișarea prestabilită a dosarelor"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -264,11 +264,11 @@ msgstr ""
 "posibile sunt „list-view” (afișare tip listă) și „icon-view” (afișare cu "
 "simboluri)."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Whether to show hidden files"
 msgstr "Dacă să se afișeze fișierele ascunse"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from "
 "“org.gtk.Settings.FileChooser” is now used instead."
@@ -276,11 +276,11 @@ msgstr ""
 "Această cheie este învechită și ignorată. Cheia „show-hidden” (arată "
 "ascunse) din „org.gtk.Settings.FileChooser” este acum utilizată."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether GTK 4 settings migration happened"
 msgstr "Dacă au fost migrate configurările la GTK 4"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "Whether settings shared with GtkFileChooser have been migrated from their "
 "GTK 3 keys to the GTK 4 ones."
@@ -288,7 +288,7 @@ msgstr ""
 "Dacă au fost migrate configurările împărtășite cu GtkFileChooser de la "
 "cheile GTK 3 la cele GTK 4."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -296,7 +296,7 @@ msgstr ""
 "Dacă să se deschidă după un timp limită dosarul peste care se așează ceva "
 "care a fost tras"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -304,14 +304,14 @@ msgstr ""
 "Dacă este ales „true” (adevărat), dosarul peste care se așează ceva care a "
 "fost tras va fi deschis automat după un anumit interval de timp."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
 msgstr ""
 "Dacă să fie activată căutarea de text când se deschide o nouă fereastră/filă"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If set to true, Files will also match the file contents besides the name. "
 "This toggles the default active state, which can still be overridden in the "
@@ -321,11 +321,11 @@ msgstr ""
 "fișierelor pe lângă numele lor. Aceasta schimbă starea activă prestabilită, "
 "care poate fi suprascrisă de opțiunile contextuale de căutare"
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid "How to display file timestamps in the views"
 msgstr "Cum să se afișeze timpii de modificare a fișierelor"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise "
 "the exact date without time. If set to 'detailed', it will always show the "
@@ -335,19 +335,19 @@ msgstr ""
 "ora, altfel data exactă va fi afișată fără oră. Dacă este ales „detaliat”, "
 "va arăta mereu data și ora exacte."
 
-#: data/org.gnome.nautilus.gschema.xml:196
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:196
 msgid "Default format for compressing files"
 msgstr "Formatul prestabilit de comprimare a fișierelor"
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid "The format that will be selected when compressing files."
 msgstr "Formatul care va fi ales la comprimarea fișierelor."
 
-#: data/org.gnome.nautilus.gschema.xml:204
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:204
 msgid "List of possible captions on icons"
 msgstr "Lista descrierilor posibile pentru simboluri"
 
-#: data/org.gnome.nautilus.gschema.xml:205
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:205
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -359,27 +359,27 @@ msgstr ""
 "„owner” (proprietar), „group” (grup), „permissions” (permisiuni) și "
 "„mime_type” (tip mime)."
 
-#: data/org.gnome.nautilus.gschema.xml:214
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:214
 msgid "Default icon view zoom level"
 msgstr "Mărimea prestabilită a simbolurilor"
 
-#: data/org.gnome.nautilus.gschema.xml:225
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:225
 msgid "Default list view zoom level"
 msgstr "Mărimea prestabilită pentru afișarea tip listă"
 
-#: data/org.gnome.nautilus.gschema.xml:229
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:229
 msgid "Columns visible in list view"
 msgstr "Coloane vizibile în afișarea tip listă"
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid "Column order in list view"
 msgstr "Ordinea coloanelor în afișarea tip listă"
 
-#: data/org.gnome.nautilus.gschema.xml:237
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:237
 msgid "Use tree view"
 msgstr "Afișare ramificată"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -387,34 +387,34 @@ msgstr ""
 "Dacă să se utilizeze o listă ramificată în locul unei liste simple pentru "
 "navigarea în lista de elemente."
 
-#: data/org.gnome.nautilus.gschema.xml:245
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:245
 msgid "Initial size of the window"
 msgstr "Mărimea inițială a ferestrei"
 
-#: data/org.gnome.nautilus.gschema.xml:246
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:246
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "Un șir conținând lățimea și înălțimea inițială a ferestrei aplicației."
 
-#: data/org.gnome.nautilus.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
 msgid "Whether the navigation window should be maximized"
 msgstr "Dacă fereastra de navigare să fie maximizată"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Dacă fereastra de navigare să fie maximizată de la început."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Initial size of the file chooser window"
 msgstr "Mărimea inițială a ferestrei de selecționare a fișierelor"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr ""
 "Un șir conținând lățimea și înălțimea inițială a ferestrei de selecționare a "
 "fișierelor."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -425,7 +425,7 @@ msgstr ""
 "integrată de administrare a fișierelor și de navigare prin sistemul de "
 "fișiere."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -441,21 +441,21 @@ msgstr ""
 "ramificată. Funcționalitatea sa poate fi extinsă cu ajutorul modulelor și a "
 "scripturilor."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:59 src/nautilus-files-view.c:9672
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:59 src/nautilus-files-view.c:9672
 msgid "Grid View"
 msgstr "Afișare tip grilă"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:63 src/nautilus-files-view.c:9679
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:63 src/nautilus-files-view.c:9679
 msgid "List View"
 msgstr "Afișare tip listă"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:67
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:67
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "Caută"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:71
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:71
 msgid "Selection of Multiple Files"
 msgstr "Selecția mai multor fișiere"
 

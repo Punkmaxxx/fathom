@@ -23,26 +23,26 @@ msgstr ""
 msgid "Run Software"
 msgstr "Lansar un programma"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:5
-#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:112
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 src/nautilus-mime-actions.c:112
 #: src/nautilus-window.c:2285
 #: src/resources/ui/nautilus-file-properties-change-permissions.ui:39
 msgid "Files"
 msgstr "Files"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:6
-#: data/org.gnome.Nautilus.desktop.in.in:4
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:4
 msgid "Access and organize files"
 msgstr "Accesse e ordina files"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
 "browsing your file system."
 msgstr ""
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -51,20 +51,20 @@ msgid ""
 "functions can be extended with plugins and scripts."
 msgstr ""
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:34 src/nautilus-window.c:2287
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:34 src/nautilus-window.c:2287
 msgid "The GNOME Project"
 msgstr "Li projecte GNOME"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:38 src/nautilus-view.c:150
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:38 src/nautilus-view.c:150
 msgid "Grid View"
 msgstr "Vise de grille"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:42 src/nautilus-view.c:154
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:42 src/nautilus-view.c:154
 #: src/nautilus-view.c:158
 msgid "List View"
 msgstr "Vise de liste"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:46 src/nautilus-query.c:540
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:46 src/nautilus-query.c:540
 #: src/nautilus-search-directory-file.c:178
 #: src/nautilus-search-directory-file.c:235
 #: src/nautilus-search-directory-file.c:275
@@ -73,7 +73,7 @@ msgstr "Vise de liste"
 msgid "Search"
 msgstr "Serchar"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:50 src/nautilus-bookmark.c:109
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:50 src/nautilus-bookmark.c:109
 #: src/nautilus-file.c:4476 src/nautilus-file-utilities.c:322
 #: src/nautilus-pathbar.c:373 src/gtk/nautilusgtkplacesview.ui:158
 #: src/gtk/nautilusgtkplacessidebar.c:1432
@@ -81,39 +81,39 @@ msgid "Other Locations"
 msgstr "Altri localisationes"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:6
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "fólder;gerente;explorar;navigar;disco;unité;file;sistema;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 #: src/resources/ui/nautilus-toolbar.ui:7
 msgid "New Window"
 msgstr "Nov fenestre"
 
-#: data/org.gnome.nautilus.gschema.xml:133
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:133
 msgid "When to show thumbnails of files"
 msgstr "Quande monstrar miniaturas del files"
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 #, fuzzy
 msgid "Maximum image size for thumbnailing"
 msgstr "Max grandore de archive:"
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "Órdine predefinit"
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 #, fuzzy
 msgid "Default folder viewer"
 msgstr "Null installat visor posse monstrar li fólder."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 #, fuzzy
 msgid "Whether to show hidden files"
 msgstr "Monstrar celat files"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from “org.gtk."
 "Settings.FileChooser” is now used instead."
@@ -121,7 +121,7 @@ msgstr ""
 "Ti-ci clave es obsolet e ignorat. Li clave «show-hidden» ex «org.gtk."
 "Settings.FileChooser» es usat nu."
 
-#: data/org.gnome.nautilus.gschema.xml:181
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:181
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -129,27 +129,27 @@ msgstr ""
 "Ca aperter li fólder sub li apuntator pos un retarde durante un operation "
 "drag-and-drop"
 
-#: data/org.gnome.nautilus.gschema.xml:212
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:212
 #, fuzzy
 msgid "Default icon view zoom level"
 msgstr "Adjustar li scale del actual vise"
 
-#: data/org.gnome.nautilus.gschema.xml:223
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:223
 #, fuzzy
 msgid "Default list view zoom level"
 msgstr "Adjustar li scale del actual vise"
 
-#: data/org.gnome.nautilus.gschema.xml:227
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:227
 #, fuzzy
 msgid "Columns visible in list view"
 msgstr "Columnes _visibil..."
 
-#: data/org.gnome.nautilus.gschema.xml:231
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:231
 #, fuzzy
 msgid "Column order in list view"
 msgstr "Órdine de liste"
 
-#: data/org.gnome.nautilus.gschema.xml:235
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:235
 msgid "Use tree view"
 msgstr "Usar li vise de árbor"
 

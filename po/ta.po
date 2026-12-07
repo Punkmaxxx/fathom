@@ -31,7 +31,7 @@ msgstr ""
 "\n"
 "\n"
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:1
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -41,7 +41,7 @@ msgstr ""
 "Files என்றும் அழைக்கப்படுகிறது, இது உங்கள் கோப்புகளை நிர்வகிக்கவும் "
 "கோப்புமுறைமையை உலாவவும் எளிய மற்றும் ஒருங்கிணைந்த வசதியளிக்கிறது."
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:2
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -69,18 +69,18 @@ msgid "Connect to Server"
 msgstr "சேவகனுடன் இணை"
 
 #. Set initial window title
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:1
 #: ../src/nautilus-file-management-properties.ui.h:29
 #: ../src/nautilus-properties-window.c:4449 ../src/nautilus-window.c:2119
 #: ../src/nautilus-window.c:2288
 msgid "Files"
 msgstr "கோப்புகள்"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:2
 msgid "Access and organize files"
 msgstr "கோப்புகளை அணுகு மற்றும் ஒழுங்கு படுத்து"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:3
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:3
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "அடைவு;மேலாளர்;ஆராய்வு;வட்டு;கோப்புமுறைமை;"
 
@@ -2007,11 +2007,11 @@ msgstr "\"%s\"க்கு தேடுகிறது"
 msgid "Unable to complete the requested search"
 msgstr "வேண்டிய தேடலை பூர்த்தி செய்ய முடியவில்லை."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:1
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:1
 msgid "Where to position newly open tabs in browser windows."
 msgstr "உலாவி சாளரங்களில் திறக்கும் கீற்றுகளை எந்த இடத்தில் வைப்பது"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:2
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:2
 msgid ""
 "If set to \"after-current-tab\", then new tabs are inserted after the "
 "current tab. If set to \"end\", then new tabs are appended to the end of the "
@@ -2021,11 +2021,11 @@ msgstr ""
 "கீற்றுக்கு பின் "
 "சொருகப்படும். \"முடிவு\" என அமைத்தால் பட்டியலின் கடைசியில் சேர்க்கப்படும்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:3
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:3
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "பாதை பட்டைக்கு பதிலாக எப்போதும் இட உள்ளீட்டை பயன்படுத்தவும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:4
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:4
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
@@ -2034,11 +2034,11 @@ msgstr ""
 "வகை "
 "உள்ளீட்டை மட்டும் இட கருவிப்பட்டிக்கு பயன்படுத்தும்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:5
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:5
 msgid "Whether to ask for confirmation when deleting files, or emptying Trash"
 msgstr "கோப்பை குப்பைக்கு நகர்த்தும் போது உறுதிச்செய்தியை கேட்க வேண்டுமா"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:6
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:6
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
 "delete files, or empty the Trash."
@@ -2046,11 +2046,11 @@ msgstr ""
 "உண்மை என அமைத்தால், நாடுலஸ் கோப்புகளை குப்பைக்கு அனுப்பும் முன் "
 "உறுதிப்படுத்திக்கொள்ளும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:7
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:7
 msgid "Whether to enable immediate deletion"
 msgstr "உடன நீக்கலை செயல்படுத்த வேண்டுமா"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:8
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:8
 msgid ""
 "If set to true, then Nautilus will have a feature allowing you to delete a "
 "file immediately and in-place, instead of moving it to the trash. This "
@@ -2060,11 +2060,11 @@ msgstr ""
 "நீக்கும். இது "
 "கொஞ்சம் ஆபத்தானது."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:9
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:9
 msgid "When to show number of items in a folder"
 msgstr "அடைவில் உள்ள உருப்படிகளின் எண்ணிக்கையை காட்ட வேண்டுமா"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:10
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:10
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "\"always\" then always show item counts, even if the folder is on a remote "
@@ -2077,11 +2077,11 @@ msgstr ""
 "மட்டும் "
 "எண்ணும்.  \"never\" எனில் எண்ணாது."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:11
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:11
 msgid "Type of click used to launch/open files"
 msgstr "கோப்புகளை திறக்க/துவக்க பயன்படுத்தப்படும் உருவரை"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:12
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:12
 msgid ""
 "Possible values are \"single\" to launch files on a single click, or \"double"
 "\" to launch them on a double click."
@@ -2090,11 +2090,11 @@ msgstr ""
 "க்ளிக் செய்து "
 "திறக்கவும் பயன்படும்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:13
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:13
 msgid "What to do with executable text files when activated"
 msgstr "இயக்க உரைக்கோப்புகள் செயல்படுத்தும் போது என்ன செய்யப்பட வேண்டும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:14
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:14
 msgid ""
 "What to do with executable text files when they are activated (single or "
 "double clicked). Possible values are \"launch\" to launch them as programs, "
@@ -2106,11 +2106,11 @@ msgstr ""
 "மதிப்புகள்  \"launch\" துவக்கு \"ask\" என்ன செய்ய என கேள் மற்றும் \"display\" "
 "காட்டு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:15
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:15
 msgid "Show the package installer for unknown mime types"
 msgstr "தெரியாத மைம் வகைகளுக்கு பொதி நிறுவியை காட்டுவதா"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:16
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:16
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown mime "
 "type is opened, in order to search for an application to handle it."
@@ -2119,11 +2119,11 @@ msgstr ""
 "உரையாடலை "
 "பயனருக்கு காட்டவா"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:17
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:17
 msgid "Use extra mouse button events in Nautilus' browser window"
 msgstr "நாடுலஸ் உலாவி சாளரத்தில் கூடுதல் சொடுக்கி பொத்தான்களை பயன்படுத்துக "
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:18
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:18
 msgid ""
 "For users with mice that have \"Forward\" and \"Back\" buttons, this key "
 "will determine if any action is taken inside of Nautilus when either is "
@@ -2133,11 +2133,11 @@ msgstr ""
 "விசை இரண்டில் "
 "ஒன்றை அழுத்தினாலும் நாடுலஸ் உள்ளே என்ன செயல் நிகழ வேண்டும் என நிர்ணயிக்கிறது."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:19
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:19
 msgid "Mouse button to activate the \"Forward\" command in browser window"
 msgstr "உலாவி சாளரத்தில் \"முன்னே\"  கட்டளையை செயல்படுத்த சுட்டி பொத்தான் "
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:20
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:20
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Forward\" command in a browser window. "
@@ -2149,11 +2149,11 @@ msgstr ""
 "என "
 "நிர்ணயிக்கிறது. இருக்கக்கூடிய மதிப்புகள் 6 முதல் 14 வரை."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:21
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:21
 msgid "Mouse button to activate the \"Back\" command in browser window"
 msgstr "உலாவி சாளரத்தில் \"பின்னே\"  கட்டளையை செயல்படுத்த சுட்டி பொத்தான் "
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:22
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:22
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Back\" command in a browser window. "
@@ -2165,11 +2165,11 @@ msgstr ""
 "என "
 "நிர்ணயிக்கிறது. இருக்கக்கூடிய மதிப்புகள் 6 முதல் 14 வரை."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:23
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:23
 msgid "When to show thumbnails of files"
 msgstr "கோப்புகளின் சிறு பிம்பங்களை காட்ட வேண்டுமா"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:24
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:24
 msgid ""
 "Speed tradeoff for when to show a file as a thumbnail. If set to \"always\" "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -2186,11 +2186,11 @@ msgstr ""
 "வகைக்கும் "
 "பொருந்தும்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:25
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:25
 msgid "Maximum image size for thumbnailing"
 msgstr "சிறுபிம்பமாக்க தேவையான அதிகபட்ச பிம்ப அளவு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:26
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:26
 msgid ""
 "Images over this size (in bytes) won't be thumbnailed. The purpose of this "
 "setting is to avoid thumbnailing large images that may take a long time to "
@@ -2202,11 +2202,11 @@ msgstr ""
 "செய்துகொள்ள "
 "அதிக நேரம் எடுத்துக்கொள்வதே."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:27
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:27
 msgid "Show folders first in windows"
 msgstr "சாளரத்தில் அடைவுகளை முதலில் காட்டு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:28
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:28
 msgid ""
 "If set to true, then Nautilus shows folders prior to showing files in the "
 "icon and list views."
@@ -2214,11 +2214,11 @@ msgstr ""
 "உண்மை என அமைத்தால், நாடுலஸ் முதலில் அடைவுகளை காட்டிவிட்டு பின் சின்னங்களை "
 "காட்டும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:29
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:29
 msgid "Default sort order"
 msgstr "இயல்பான அடுக்கல் முறைமை"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:30
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:30
 msgid ""
 "The default sort-order for items in the icon view. Possible values are \"name"
 "\", \"size\", \"type\" and \"mtime\"."
@@ -2227,11 +2227,11 @@ msgstr ""
 "\"name\", \"size"
 "\", \"type\", மற்றும் \"mtime\"."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:31
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:31
 msgid "Reverse sort order in new windows"
 msgstr "புதிய சாளரங்களை தலைகீழாக அடுக்கு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:32
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:32
 msgid ""
 "If true, files in new windows will be sorted in reverse order. ie, if sorted "
 "by name, then instead of sorting the files from \"a\" to \"z\", they will be "
@@ -2244,11 +2244,11 @@ msgstr ""
 "அளவுவாரியாக "
 "பெரிய அளவு கோப்பிலிருந்து சிறிய அளவு கோப்பாக அடுக்கப்படும்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:33
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:33
 msgid "Default folder viewer"
 msgstr "இயல்பான அடைவு காட்சி"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:34
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:34
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
 "another view for that particular folder. Possible values are \"list-view\", "
@@ -2258,11 +2258,11 @@ msgstr ""
 "பார்க்கும் போது இந்த "
 "காட்சியே தெரியும். மதிப்புகள் \"பட்டியல்-காட்சி\" மற்றும்  \"சின்ன-காட்சி\" "
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:35
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:35
 msgid "Whether to show hidden files"
 msgstr "மறைந்த கோப்புகளை காட்ட வேண்டுமா"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:36
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:36
 msgid ""
 "This key is deprecated and ignored. The \"show-hidden\" key from \"org.gtk."
 "Settings.FileChooser\" is now used instead."
@@ -2271,11 +2271,11 @@ msgstr ""
 "\"org.gtk.Settings.FileChooser\" "
 "இலிருந்து \"show-hidden\" விசை இப்போது பயனாகிறது"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:37
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:37
 msgid "Bulk rename utility"
 msgstr "மொத்த மறு பெயரிடும் பயன்பாடு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:38
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:38
 msgid ""
 "If set, Nautilus will append URIs of selected files and treat the result as "
 "a command line for bulk renaming. Bulk rename applications can register "
@@ -2293,11 +2293,11 @@ msgstr ""
 "பாதையில் "
 "அமைக்கவில்லை எனில் தேடல் பாதையில் இது தேடப்படும்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:39
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:39
 msgid "List of possible captions on icons"
 msgstr "சின்னங்களுக்கான தலைப்புகள்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:40
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:40
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -2311,27 +2311,27 @@ msgstr ""
 "\"date_modified\", \"owner\", \"group\", \"permissions\", மற்றும் \"mime_type"
 "\"."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:41
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:41
 msgid "Default icon zoom level"
 msgstr "இயல்பான சின்ன அளவு "
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:42
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:42
 msgid "Default zoom level used by the icon view."
 msgstr "சின்னத்தின் காட்சியால் பயன்படுத்தப்படும் முன்னிருப்பு அளவிடும் நிலை."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:43
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:43
 msgid "Default Thumbnail Icon Size"
 msgstr "முன்னிருப்பு சிறுசின்ன அளவு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:44
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:44
 msgid "The default size of an icon for a thumbnail in the icon view."
 msgstr "பட்டியல் காட்சியில் தெரிய வேண்டிய நிரல்களின் பட்டியல்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:45
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:45
 msgid "Text Ellipsis Limit"
 msgstr "உரை நீள்வட்ட வரையறை"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:47
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:47
 #, no-c-format
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
@@ -2373,55 +2373,55 @@ msgstr ""
 "(33%), மிகச் சிறியது (50%),  சிறியது (66%), செந்தரம் (100%), பெரியது (150%), "
 "மிகப் பெரியது (200%), மிகமிகப் பெரியது (400%)"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:48
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:48
 msgid "Default list zoom level"
 msgstr "இயல்பான பட்டியல் அளவு மட்டம்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:49
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:49
 msgid "Default zoom level used by the list view."
 msgstr "பட்டியல் காட்சியால் பயன்படுத்தப்படும் முன்னிருப்பு அளவிடும் நிலை."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:50
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:50
 msgid "Default list of columns visible in the list view"
 msgstr "பட்டியல் காட்சியில் தெரிய வேண்டிய நெடுவரிசைகளின் பட்டியல்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:51
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:51
 msgid "Default list of columns visible in the list view."
 msgstr "பட்டியல் காட்சியில் தெரிய வேண்டிய நிரல்களின் பட்டியல்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:52
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:52
 msgid "Default column order in the list view"
 msgstr "இயல்பான நெடுவரிசை பட்டியல் காட்சி"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:53
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:53
 msgid "Default column order in the list view."
 msgstr "முன்னிருப்பு நிரல் பட்டியல் காட்சி வரிசை."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:54
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:54
 msgid "Use tree view"
 msgstr "கிளை பார்வையை பயன்படுத்தவும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:55
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:55
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat list"
 msgstr ""
 "பட்டியல் காட்சி செலவுக்கு தட்டை பட்டியலாக இல்லாமல் கிளை காட்சியை பயன்படுத்த "
 "வேண்டுமா"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:56
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:56
 msgid "Desktop font"
 msgstr "மேல்மேசை எழுத்துரு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:57
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:57
 #| msgid "The font _description used for the icons on the desktop."
 msgid "The font description used for the icons on the desktop."
 msgstr "மேல்மேசையில் உள்ள சின்னங்கள் பயன்படுத்தும் எழுத்துருவின் விளக்கம்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:58
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:58
 msgid "Home icon visible on desktop"
 msgstr "மேல்மேசையில் தெரியும் இல்ல அடைவு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:59
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:59
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
@@ -2429,11 +2429,11 @@ msgstr ""
 "உண்மை என அமைத்தால், இல்ல அடைவோடு தொடர்புடைய சின்னங்கள் மேல்மேசையில் வந்து "
 "சேரும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:60
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:60
 msgid "Trash icon visible on desktop"
 msgstr "மேல் மேசையில் தெரியும் குப்பை தொட்டி"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:61
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:61
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
@@ -2441,11 +2441,11 @@ msgstr ""
 "உண்மை என அமைத்தால், குப்பை தொட்டியோடுோடு தொடர்புடைய சின்னங்கள் மேல்மேசையில் "
 "வந்து சேரும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:62
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:62
 msgid "Show mounted volumes on the desktop"
 msgstr "ஏற்றப்பட்ட ஊடகங்களை மேல்மேசையில் காட்டு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:63
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:63
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
@@ -2454,11 +2454,11 @@ msgstr ""
 "மேல்மேசையில் வந்து "
 "சேரும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:64
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:64
 msgid "Network Servers icon visible on the desktop"
 msgstr "மேல்மேசையில் தெரியும் பிணைய சேவையக சின்னம்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:65
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:65
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
@@ -2466,11 +2466,11 @@ msgstr ""
 "உண்மை என அமைத்தால், பிணைய சேவையகங்களோடு தொடர்புடைய சின்னம் மேல்மேசையில் வந்து "
 "சேரும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:66
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:66
 msgid "Desktop home icon name"
 msgstr "மேல்மேசை இல்ல அடைவின் சின்னம்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:67
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:67
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
@@ -2479,11 +2479,11 @@ msgstr ""
 "பெயரை அமைக்க "
 "வேண்டும்்டும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:68
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:68
 msgid "Desktop trash icon name"
 msgstr "மேல்மேசை குப்பைதொட்டி அடைவின் பெயர்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:69
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:69
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
@@ -2492,11 +2492,11 @@ msgstr ""
 "பெயரை அமைக்க "
 "வேண்டும்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:70
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:70
 msgid "Network servers icon name"
 msgstr "பிணைய சேவையக சின்னத்தின் பெயர்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:71
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:71
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -2505,7 +2505,7 @@ msgstr ""
 "விரும்பிய பெயரை "
 "அமைக்கலாம்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:72
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:72
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -2518,11 +2518,11 @@ msgstr ""
 "போகாது.  "
 "அது 0 அல்லது அதற்கும் குறைவானால் தடை ஏதும் இராது."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:73
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:73
 msgid "Fade the background on change"
 msgstr "மாறும்போது பின்னணியை மங்கலாக்கு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:74
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:74
 msgid ""
 "If set to true, then Nautilus will use a fade effect to change the desktop "
 "background."
@@ -2530,11 +2530,11 @@ msgstr ""
 "உண்மை என அமைத்தால், நாடுலஸ்  மங்கலாகும் பாங்கை மேல்மேசை பின் புலத்துக்கு "
 "பயன்படுத்தும்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:75
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:75
 msgid "The geometry string for a navigation window."
 msgstr "வழிகாணும் சாளரத்திற்கான ஜியோமிதி சரம்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:76
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:76
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
@@ -2542,36 +2542,36 @@ msgstr ""
 "திசை காட்டி சாளரத்துக்கான சேமித்த ஜியோமிதி மற்றும் ஆயத்தொலைவு சரங்களை கொண்ட "
 "சரம்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:77
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:77
 msgid "Whether the navigation window should be maximized."
 msgstr "திசை காட்டி சாளரத்தை பெரிதாக்க வேண்டுமா."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:78
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:78
 msgid "Whether the navigation window should be maximized by default."
 msgstr "முன்னிருப்பாக திசை காட்டி சாளரத்தை பெரிதாக்க வேண்டுமா."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:79
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:79
 msgid "Width of the side pane"
 msgstr "பக்க பலகத்தில் அகலம்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:80
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:80
 msgid "The default width of the side pane in new windows."
 msgstr "புதிய சாளரத்தில் பக்க பலகத்தில் இயல்பான அகலம்"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:81
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:81
 msgid "Show location bar in new windows"
 msgstr "இடப்பட்டியை புதிய சாளரத்தில் காட்டு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:82
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:82
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr "உண்மை என அமைத்தால் , புதிதாக திறந்த சாளரங்களில் இடப்பட்டி தெரியும்."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:83
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:83
 msgid "Show side pane in new windows"
 msgstr "புதிய சாளரத்தில் பக்க பலகத்தை காட்டு"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:84
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:84
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr "உண்மை என அமைத்தால், புதிதாக திறந்த சாளரங்களில் பக்க பலகம் தெரியும்."
 

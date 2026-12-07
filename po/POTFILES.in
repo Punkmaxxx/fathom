@@ -1,9 +1,9 @@
 # List of source files containing translatable strings.
 # Please keep this file sorted alphabetically.
-data/nautilus-autorun-software.desktop.in
-data/org.gnome.Nautilus.desktop.in.in
-data/org.gnome.nautilus.gschema.xml
-data/org.gnome.Nautilus.metainfo.xml.in.in
+data/fathom-autorun-software.desktop.in
+data/io.github.punkmaxxx.Fathom.desktop.in.in
+data/io.github.punkmaxxx.Fathom.gschema.xml
+data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in
 extensions/audio-video-properties/totem-properties-main.c
 extensions/audio-video-properties/totem-properties-view.c
 extensions/image-properties/nautilus-image-properties-model.c
@@ -49,6 +49,7 @@ src/nautilus-mime-actions.c
 src/nautilus-network-address-bar.c
 src/nautilus-network-cell.c
 src/nautilus-network-view.c
+src/nautilus-new-file-popover.c
 src/nautilus-new-folder-dialog.c
 src/nautilus-operations-ui-manager.c
 src/nautilus-pathbar.c
@@ -95,6 +96,7 @@ src/resources/ui/nautilus-history-controls.blp
 src/resources/ui/nautilus-name-cell.blp
 src/resources/ui/nautilus-network-address-bar.blp
 src/resources/ui/nautilus-network-cell.blp
+src/resources/ui/nautilus-new-file-popover.blp
 src/resources/ui/nautilus-new-folder-dialog.blp
 src/resources/ui/nautilus-operations-ui-manager-request-passphrase.blp
 src/resources/ui/nautilus-preferences-dialog.blp

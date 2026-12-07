@@ -23,18 +23,18 @@ msgstr ""
 msgid "Run Software"
 msgstr "Dastur ishga tushirish"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5
-#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 src/nautilus-mime-actions.c:102
 #: src/nautilus-portal.c:521 src/resources/ui/nautilus-window.ui:123
 msgid "Files"
 msgstr "Fayllar"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
-#: data/org.gnome.Nautilus.desktop.in.in:4
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:4
 msgid "Access and organize files"
 msgstr "Fayllarga kirish va tartibga solish"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -45,7 +45,7 @@ msgstr ""
 "tizimingizni ko'rib chiqishning oddiy va integratsiyalashgan usulini taqdim "
 "etadi."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -61,15 +61,15 @@ msgstr ""
 "Tree List. Uning funktsiyalari plaginlar va skriptlar bilan kengaytirilishi "
 "mumkin."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:53 src/nautilus-view.c:150
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:53 src/nautilus-view.c:150
 msgid "Grid View"
 msgstr "Jadval shaklida"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:57 src/nautilus-view.c:154
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:57 src/nautilus-view.c:154
 msgid "List View"
 msgstr "Roʻyxat koʻrinishi"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:61 src/nautilus-query.c:538
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:61 src/nautilus-query.c:538
 #: src/nautilus-search-directory-file.c:225
 #: src/nautilus-search-directory-file.c:265
 #: src/resources/ui/nautilus-search-popover.ui:278
@@ -77,19 +77,19 @@ msgid "Search"
 msgstr "Qidirish"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:6
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "papka;menejer;tadqiq qilish;disk;fayl tizimi;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:21
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:21
 msgid "New Window"
 msgstr "Yangi oyna"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Har doim yo'l paneli o'rniga joylashuv yozuvidan foydalaning"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid ""
 "If set to true, Files will always use a textual input entry for the location "
 "toolbar, instead of the pathbar."
@@ -97,11 +97,11 @@ msgstr ""
 "Agar \"true\" qiymati o'rnatilsa, \"Fayllar\" har doim yo'l paneli o'rniga "
 "joylashuv asboblar paneli uchun matn kiritish yozuvidan foydalanadi."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "Rekursiv qidiruvni qayerda bajarish kerak"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid ""
 "Locations in which Files should search subfolders. Available values are "
 "“local-only”, “always”, “never”."
@@ -109,23 +109,23 @@ msgstr ""
 "Fayllar pastki papkalarni qidirishi kerak bo'lgan joylar. Mavjud qiymatlar "
 "\"faqat mahalliy\", \"har doim\", \"hech qachon\"."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "Qidiruv sanalarini oxirgi ishlatilgan yoki oxirgi oʻzgartirilganidan "
 "foydalanib filtrlang"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Qidiruv sanalarini oxirgi ishlatilgan yoki oxirgi oʻzgartirilganidan "
 "foydalanib filtrlang."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Doimiy o'chirish uchun kontekst menyusi elementini ko'rsatish kerakmi"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid ""
 "If set to true, Files will show a delete permanently context menu item to "
 "bypass the Trash."
@@ -133,7 +133,7 @@ msgstr ""
 "Agar “true” qiymati o‘rnatilsa, “Fayllar” “Chiqindi”ni chetlab o‘tish uchun "
 "doimiy ravishda o‘chirish kontekst menyusini ko‘rsatadi."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -141,7 +141,7 @@ msgstr ""
 "Ko'chirilgan yoki tanlangan fayllardan havolalar yaratish uchun kontekst "
 "menyusi elementlarini ko'rsatish kerakmi"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "If set to true, Files will show context menu items to create links from the "
 "copied or selected files."
@@ -150,11 +150,11 @@ msgstr ""
 "tanlangan fayllardan havolalar yaratish uchun kontekst menyusi bandlarini "
 "ko'rsatadi."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "Jilddagi elementlar sonini qachon ko'rsatish kerak"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -168,11 +168,11 @@ msgstr ""
 "qachon\" ga o'rnatilgan bo'lsa, hech qachon ob'ektlar sonini hisoblash bilan "
 "bezovta qilmang."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "Fayllarni ishga tushirish/ochishda qoʻllaniladigan chertish turi"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -181,11 +181,11 @@ msgstr ""
 "uchun \"bitta\" yoki ularni ikki marta bosish bilan ishga tushirish uchun "
 "\"ikki marta\"."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Show the package installer for unknown MIME types"
 msgstr "Noma'lum MIME turlari uchun paket o'rnatuvchisini ko'rsating"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown MIME "
 "type is opened, in order to search for an app to handle it."
@@ -194,11 +194,11 @@ msgstr ""
 "qidirish uchun foydalanuvchiga paketni o'rnatuvchi dialog oynasini "
 "ko'rsatish kerakmi."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Use extra mouse button events in Files"
 msgstr "Fayllarda qo'shimcha sichqoncha tugmasi hodisalaridan foydalaning"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Files when either is pressed."
@@ -207,13 +207,13 @@ msgstr ""
 "uchun bu tugma bosilganda Fayllar ichida biron-bir harakat bajarilganligini "
 "aniqlaydi."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr ""
 "Brauzer oynasida \"O'tkazish\" buyrug'ini faollashtirish uchun sichqoncha "
 "tugmasi"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -223,13 +223,13 @@ msgstr ""
 "uchun bu tugma brauzer oynasida \"O'tkazish\" buyrug'ini faollashtirishni "
 "belgilaydi. Mumkin qiymatlar 6 dan 14 gacha."
 
-#: data/org.gnome.nautilus.gschema.xml:133
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:133
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr ""
 "Brauzer oynasida \"Orqaga\" buyrug'ini faollashtirish uchun sichqoncha "
 "tugmasi"
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -239,11 +239,11 @@ msgstr ""
 "uchun bu tugma brauzer oynasida \"Orqaga\" buyrug'ini faollashtirishni "
 "belgilaydi. Mumkin qiymatlar 6 dan 14 gacha."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "When to show thumbnails of files"
 msgstr "Fayllarning eskizlarini qachon ko'rsatish kerak"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -259,11 +259,11 @@ msgstr ""
 "foydalaning. Nomi nimani taklif qilishi mumkinligiga qaramay, bu oldindan "
 "ko'rish mumkin bo'lgan har qanday fayl turiga tegishli."
 
-#: data/org.gnome.nautilus.gschema.xml:144
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:144
 msgid "Maximum image size for thumbnailing"
 msgstr "Eskiz uchun maksimal rasm hajmi"
 
-#: data/org.gnome.nautilus.gschema.xml:145
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:145
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -273,11 +273,11 @@ msgstr ""
 "sozlamaning maqsadi uzoq vaqt yuklanishi yoki koʻp xotiradan foydalanishi "
 "mumkin boʻlgan katta hajmdagi rasmlarning eskizini oldini olishdir."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Default sort order"
 msgstr "Andoza saralash tartibi"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -286,11 +286,11 @@ msgstr ""
 "qiymatlar \"nom\", \"o'lcham\", \"turi\", \"mtime\", \"atime\" va "
 "\"yulduzli\"."
 
-#: data/org.gnome.nautilus.gschema.xml:157
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:157
 msgid "Reverse sort order in new windows"
 msgstr "Yangi oynalarda teskari tartiblash tartibi"
 
-#: data/org.gnome.nautilus.gschema.xml:158
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:158
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -303,11 +303,11 @@ msgstr ""
 "bo'yicha tartiblangan bo'lsa, ular bosqichma-bosqich emas, balki kamayuvchi "
 "tartibda tartiblanadi."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Default folder viewer"
 msgstr "Standart jildni ko'ruvchi"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -315,11 +315,11 @@ msgstr ""
 "Jildga tashrif buyurilganda, ushbu tomoshabin ishlatiladi. Mumkin qiymatlar "
 "\"ro'yxat ko'rinishi\" va \"belgi ko'rinishi\" dir."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether to show hidden files"
 msgstr "Fayllarda ko'rsatish"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from "
 "“org.gtk.Settings.FileChooser” is now used instead."
@@ -327,11 +327,11 @@ msgstr ""
 "Bu kalit eskirgan va e'tiborga olinmagan. Endi uning o‘rniga "
 "“org.gtk.Settings.FileChooser” dan “ko‘rsatish-yashirin” kalit ishlatiladi."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid "Whether GTK 4 settings migration happened"
 msgstr "GTK 4 sozlamalari migratsiyasi sodir bo'ldimi"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "Whether settings shared with GtkFileChooser have been migrated from their "
 "GTK 3 keys to the GTK 4 ones."
@@ -339,7 +339,7 @@ msgstr ""
 "GtkFileChooser bilan ulashilgan sozlamalar GTK 3 kalitlaridan GTK 4 "
 "kalitlariga ko‘chirilganmi yoki yo‘qmi."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -347,7 +347,7 @@ msgstr ""
 "Surab olib tashlash amaliyotida kutilgan vaqtdan so'ng ochilgan jildni "
 "ochish kerakmi"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -356,7 +356,7 @@ msgstr ""
 "bajarilganda, sichqonchadagi papka kutish vaqti tugagandan so'ng avtomatik "
 "ravishda ochiladi."
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
@@ -364,7 +364,7 @@ msgstr ""
 "Yangi oyna/tab ochilganda toʻliq matnli qidiruv sukut boʻyicha yoqilganmi "
 "yoki yoʻqmi"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to true, Files will also match the file contents besides the name. "
 "This toggles the default active state, which can still be overridden in the "
@@ -374,11 +374,11 @@ msgstr ""
 "tarkibiga ham mos keladi. Bu standart faol holatni o'zgartiradi, uni hali "
 "ham qidiruv oynasida bekor qilish mumkin"
 
-#: data/org.gnome.nautilus.gschema.xml:193
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:193
 msgid "How to display file timestamps in the views"
 msgstr "Ko'rinishlarda fayl vaqt belgilarini qanday ko'rsatish mumkin"
 
-#: data/org.gnome.nautilus.gschema.xml:194
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:194
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise "
 "the exact date without time. If set to 'detailed', it will always show the "
@@ -388,19 +388,19 @@ msgstr ""
 "bilan, aks holda aniq sanani vaqtsiz koʻrsatadi. Agar \"batafsil\" ga "
 "o'rnatilgan bo'lsa, u har doim aniq sana va vaqtni ko'rsatadi."
 
-#: data/org.gnome.nautilus.gschema.xml:201
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:201
 msgid "Default format for compressing files"
 msgstr "Fayllarni siqish uchun standart format"
 
-#: data/org.gnome.nautilus.gschema.xml:202
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:202
 msgid "The format that will be selected when compressing files."
 msgstr "Fayllarni siqishda tanlanadigan format."
 
-#: data/org.gnome.nautilus.gschema.xml:209
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:209
 msgid "List of possible captions on icons"
 msgstr "Belgilardagi mumkin bo'lgan taglavhalar ro'yxati"
 
-#: data/org.gnome.nautilus.gschema.xml:210
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:210
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -411,27 +411,27 @@ msgstr ""
 "mumkin bo'lgan qiymatlar: \"o'lcham\", \"turi\", \"o'zgartirilgan sana\", "
 "\"egasi\", \"guruh\", \"ruxsatnomalar\" va \"mime_turi\"."
 
-#: data/org.gnome.nautilus.gschema.xml:219
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:219
 msgid "Default icon view zoom level"
 msgstr "Birlamchi piktogramma koʻrinishini kattalashtirish darajasi"
 
-#: data/org.gnome.nautilus.gschema.xml:230
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:230
 msgid "Default list view zoom level"
 msgstr "Standart roʻyxat koʻrinishini kattalashtirish darajasi"
 
-#: data/org.gnome.nautilus.gschema.xml:234
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:234
 msgid "Columns visible in list view"
 msgstr "Jarayonni ko’rish ustunlari tartibi"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid "Column order in list view"
 msgstr "Roʻyxat koʻrinishidagi ustunlarning andoza tartibi"
 
-#: data/org.gnome.nautilus.gschema.xml:242
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:242
 msgid "Use tree view"
 msgstr "Jarayonga bog’liqlikni daraxt shaklida ko’rsatish"
 
-#: data/org.gnome.nautilus.gschema.xml:243
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:243
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -439,23 +439,23 @@ msgstr ""
 "Roʻyxat koʻrinishida navigatsiya uchun tekis roʻyxat oʻrniga daraxtdan "
 "foydalanish kerakmi."
 
-#: data/org.gnome.nautilus.gschema.xml:250
-#: data/org.gnome.nautilus.gschema.xml:260
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:260
 msgid "Initial size of the window"
 msgstr "Oynaning boshlang'ich o'lchami"
 
-#: data/org.gnome.nautilus.gschema.xml:251
-#: data/org.gnome.nautilus.gschema.xml:261
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:261
 msgid "A tuple containing the initial width and height of the app window."
 msgstr ""
 "Ilova oynasining boshlang'ich kengligi va balandligini o'z ichiga olgan "
 "kortej."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Whether the navigation window should be maximized"
 msgstr "Navigatsiya oynasini kattalashtirish kerakmi"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Navigatsiya oynasini sukut bo'yicha kattalashtirish kerakmi."
 

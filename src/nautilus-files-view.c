@@ -62,6 +62,7 @@
 #include "nautilus-network-view.h"
 #include "nautilus-module.h"
 #include "nautilus-new-folder-dialog.h"
+#include "nautilus-new-file-popover.h"
 #include "nautilus-query.h"
 #include "nautilus-previewer.h"
 #include "nautilus-program-choosing.h"
@@ -160,6 +161,9 @@ struct _NautilusFilesView
     NautilusDirectory *outgoing_search;
 
     GtkWidget *rename_file_popover;
+
+    graphene_point_t context_menu_point;
+    gboolean has_context_menu_point;
 
     GList *scripts_directory_list;
     GList *templates_directory_list;
@@ -2397,6 +2401,75 @@ action_empty_trash (GSimpleAction *action,
 }
 
 static void
+on_new_file_name_accepted (NautilusDirectory *directory,
+                           const char        *new_name,
+                           gpointer           user_data)
+{
+    NautilusFilesView *view = NAUTILUS_FILES_VIEW (user_data);
+    g_autoptr (GFile) location = nautilus_directory_get_location (directory);
+    g_autofree char *parent_uri = g_file_get_uri (location);
+
+    nautilus_files_view_new_file_with_initial_contents (view, parent_uri,
+                                                        new_name, "", 0);
+}
+
+static void
+on_view_destroy (GtkWidget *widget,
+                 gpointer   user_data)
+{
+    gtk_widget_unparent (GTK_WIDGET (user_data));
+}
+
+static void
+action_new_blank_file (GSimpleAction *action,
+                       GVariant      *variant,
+                       gpointer       user_data)
+{
+    NautilusFilesView *view = NAUTILUS_FILES_VIEW (user_data);
+    NautilusNewFilePopover *popover;
+    g_autoptr (NautilusDirectory) directory = NULL;
+    GdkRectangle rect;
+
+    if (!nautilus_files_view_supports_creating_files (view))
+    {
+        return;
+    }
+
+    popover = g_object_get_data (G_OBJECT (view), "new-file-popover");
+    if (popover == NULL)
+    {
+        popover = NAUTILUS_NEW_FILE_POPOVER (nautilus_new_file_popover_new ());
+        gtk_widget_set_parent (GTK_WIDGET (popover), GTK_WIDGET (view));
+        g_signal_connect (view, "destroy", G_CALLBACK (on_view_destroy), popover);
+        g_object_set_data (G_OBJECT (view), "new-file-popover", popover);
+    }
+
+    {
+        g_autofree char *uri = nautilus_files_view_get_uri (view);
+        g_autoptr (GFile) location = g_file_new_for_uri (uri);
+        directory = nautilus_directory_get (location);
+    }
+    if (view->has_context_menu_point)
+    {
+        rect.x = (int) view->context_menu_point.x;
+        rect.y = (int) view->context_menu_point.y;
+        view->has_context_menu_point = FALSE;
+    }
+    else
+    {
+        /* Invoked from the keyboard or the app menu: centre in the view. */
+        rect.x = gtk_widget_get_width (GTK_WIDGET (view)) / 2;
+        rect.y = gtk_widget_get_height (GTK_WIDGET (view)) / 2;
+    }
+
+    rect.width = 1;
+    rect.height = 1;
+
+    nautilus_new_file_popover_show_for_directory (popover, directory, &rect,
+                                                  on_new_file_name_accepted, view);
+}
+
+static void
 action_new_folder (GSimpleAction *action,
                    GVariant      *state,
                    gpointer       user_data)
@@ -2416,6 +2489,79 @@ action_new_folder_with_selection (GSimpleAction *action,
     nautilus_files_view_new_folder (NAUTILUS_FILES_VIEW (user_data), TRUE);
 }
 
+static const char *
+get_terminal_command (void)
+{
+    if (g_find_program_in_path ("ptyxis") != NULL)
+    {
+        return "ptyxis";
+    }
+
+    if (g_find_program_in_path ("gnome-terminal") != NULL)
+    {
+        return "gnome-terminal";
+    }
+
+    if (g_find_program_in_path ("x-terminal-emulator") != NULL)
+    {
+        return "x-terminal-emulator";
+    }
+
+    return NULL;
+}
+
+static gboolean
+can_open_console (void)
+{
+    return nautilus_dbus_launcher_is_available (nautilus_dbus_launcher_get (),
+                                                NAUTILUS_DBUS_LAUNCHER_CONSOLE) ||
+           get_terminal_command () != NULL;
+}
+
+static void
+open_console_fallback (NautilusFile *file)
+{
+    const char *terminal = get_terminal_command ();
+    g_autoptr (GFile) location = NULL;
+    g_autofree gchar *path = NULL;
+    g_autofree gchar *working_directory = NULL;
+    g_autoptr (GError) error = NULL;
+    g_autoptr (GSubprocess) process = NULL;
+
+    if (terminal == NULL)
+    {
+        return;
+    }
+
+    location = nautilus_file_get_location (file);
+    path = g_file_get_path (location);
+    if (path == NULL)
+    {
+        return;
+    }
+
+    working_directory = g_strdup_printf ("--working-directory=%s", path);
+
+    if (g_strcmp0 (terminal, "x-terminal-emulator") == 0)
+    {
+        process = g_subprocess_new (G_SUBPROCESS_FLAGS_STDOUT_SILENCE |
+                                    G_SUBPROCESS_FLAGS_STDERR_SILENCE,
+                                    &error, terminal, working_directory, NULL);
+    }
+    else
+    {
+        process = g_subprocess_new (G_SUBPROCESS_FLAGS_STDOUT_SILENCE |
+                                    G_SUBPROCESS_FLAGS_STDERR_SILENCE,
+                                    &error, terminal, "--new-window",
+                                    working_directory, NULL);
+    }
+
+    if (process == NULL)
+    {
+        g_warning ("Failed to open terminal: %s", error->message);
+    }
+}
+
 static void
 real_open_console (NautilusFile      *file,
                    NautilusFilesView *view)
@@ -2424,12 +2570,19 @@ real_open_console (NautilusFile      *file,
     GVariant *parameters;
     g_autofree gchar *uri = NULL;
 
-    uri = nautilus_file_get_uri (file);
-    parameters = g_variant_new_parsed ("([%s], @a{sv} {})", uri);
-    nautilus_dbus_launcher_call (nautilus_dbus_launcher_get (),
-                                 NAUTILUS_DBUS_LAUNCHER_CONSOLE,
-                                 "Open",
-                                 parameters, GTK_WINDOW (window));
+    if (nautilus_dbus_launcher_is_available (nautilus_dbus_launcher_get (),
+                                             NAUTILUS_DBUS_LAUNCHER_CONSOLE))
+    {
+        uri = nautilus_file_get_uri (file);
+        parameters = g_variant_new_parsed ("([%s], @a{sv} {})", uri);
+        nautilus_dbus_launcher_call (nautilus_dbus_launcher_get (),
+                                     NAUTILUS_DBUS_LAUNCHER_CONSOLE,
+                                     "Open",
+                                     parameters, GTK_WINDOW (window));
+        return;
+    }
+
+    open_console_fallback (file);
 }
 
 static void
@@ -6819,6 +6972,7 @@ const GActionEntry view_entries[] =
     { .name = "visible-captions", .activate = action_visible_captions },
     /* Background menu */
     { .name = "empty-trash", .activate = action_empty_trash },
+    { .name = "new-blank-file", .activate = action_new_blank_file },
     { .name = "new-folder", .activate = action_new_folder },
     { .name = "select-all", .activate = action_select_all },
     { .name = "paste", .activate = action_paste_files },
@@ -7591,6 +7745,15 @@ nautilus_files_view_update_actions_state (NautilusFilesView *self)
                                   mode == NAUTILUS_MODE_OPEN_FOLDER ||
                                   mode == NAUTILUS_MODE_OPEN_FOLDERS) &&
                                  can_create_files);
+    action = g_action_map_lookup_action (G_ACTION_MAP (view_action_group),
+                                         "new-blank-file");
+    g_simple_action_set_enabled (G_SIMPLE_ACTION (action),
+                                 (mode == NAUTILUS_MODE_BROWSE ||
+                                  mode == NAUTILUS_MODE_SAVE_FILE ||
+                                  mode == NAUTILUS_MODE_SAVE_FILES ||
+                                  mode == NAUTILUS_MODE_OPEN_FOLDER ||
+                                  mode == NAUTILUS_MODE_OPEN_FOLDERS) &&
+                                 can_create_files);
 
     action = g_action_map_lookup_action (G_ACTION_MAP (view_action_group),
                                          "empty-trash");
@@ -7627,14 +7790,12 @@ nautilus_files_view_update_actions_state (NautilusFilesView *self)
     g_simple_action_set_enabled (G_SIMPLE_ACTION (action),
                                  mode == NAUTILUS_MODE_BROWSE &&
                                  list_len_is_one (selection) && nautilus_file_is_directory (selection->data) &&
-                                 nautilus_dbus_launcher_is_available (nautilus_dbus_launcher_get (),
-                                                                      NAUTILUS_DBUS_LAUNCHER_CONSOLE));
+                                 can_open_console ());
     action = g_action_map_lookup_action (G_ACTION_MAP (view_action_group),
                                          "current-directory-console");
     g_simple_action_set_enabled (G_SIMPLE_ACTION (action),
                                  mode == NAUTILUS_MODE_BROWSE &&
-                                 nautilus_dbus_launcher_is_available (nautilus_dbus_launcher_get (),
-                                                                      NAUTILUS_DBUS_LAUNCHER_CONSOLE));
+                                 can_open_console ());
     action = g_action_map_lookup_action (G_ACTION_MAP (view_action_group),
                                          "properties");
     g_simple_action_set_enabled (G_SIMPLE_ACTION (action),
@@ -8229,6 +8390,16 @@ nautilus_files_view_pop_up_background_context_menu (NautilusFilesView *self,
                                                     graphene_point_t  *point)
 {
     g_assert (NAUTILUS_IS_FILES_VIEW (self));
+
+    if (point != NULL)
+    {
+        self->context_menu_point = *point;
+        self->has_context_menu_point = TRUE;
+    }
+    else
+    {
+        self->has_context_menu_point = FALSE;
+    }
 
     /* Make the context menu items not flash as they update to proper disabled,
      * etc. states by forcing menus to update now.
@@ -9576,7 +9747,8 @@ nautilus_files_view_init (NautilusFilesView *self)
      * make sure the focus is on the files view.
      */
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.paste_accel", "<control>v|<shift>Insert|<shift>KP_Insert");
-    ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.new-folder", "<control><shift>n");
+    ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.new-folder", "<control><shift>f");
+    ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.new-blank-file", "<control><shift>n");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.select-pattern", "<control>s");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.zoom-standard", "<control>0|<control>KP_0");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.current-directory-console", "<control>period");

@@ -22,273 +22,273 @@ msgstr ""
 msgid "Run Software"
 msgstr "Kjør programvare"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:101
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:101
 #: src/nautilus-portal.c:581 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "Filer"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "Finn og organiser filer"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "filer;filutforsker;filbehandler;filsystem;filhåndtering;utforsk;mapper;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Nytt vindu"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Bruk alltid plasseringsfelt i stedet for brødsmulesti"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid "If set to true, Files will always use a textual input entry for the location toolbar, instead of the pathbar."
 msgstr "Hvis denne innstillingen er på, vil Filer alltid bruke et tekstfelt i tittellinjen i stedet for en interaktiv brødsmulesti."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "Område for rekursivt søk"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid "Locations in which Files should search subfolders. Available values are “local-only”, “always”, “never”."
 msgstr "Steder hvor Filer skal søke i mapper. Støttede verdier er «local-only», «always» og «never»."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr "Filtrer søketreff etter enten sist brukt eller sist endret"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr "Filtrer søketreff etter enten sist brukt eller sist endret."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Vis menyelement for å slette permanent"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid "If set to true, Files will show a delete permanently context menu item to bypass the Trash."
 msgstr "Hvis denne innstillingen er på, vil Filer vise et menyelement på filer som lar dem omgå papirkurven og slettes permanent."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid "Whether to show context menu items to create links from copied or selected files"
 msgstr "Vis menyelement for å opprette snarveier fra kopierte eller valgte filer"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid "If set to true, Files will show context menu items to create links from the copied or selected files."
 msgstr "Hvis denne innstillingen er på, vil Filer vise menyelementer på filer for å opprette snarveier fra de kopierte eller valgte filene."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "Visning av antall filer i mappe"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid "Speed tradeoff for when to show the number of items in a folder. If set to “always” then always show item counts, even if the folder is on a remote server. If set to “local-only” then only show counts for local file systems. If set to “never” then never bother to compute item counts."
 msgstr "Denne innstillingen påvirker appens ytelse. Hvis den er satt til «always», vil antallet filer alltid vises, selv hvis mappen er på en nettjener. Hvis den er satt til «local-only», vil antallet filer bare vises i mapper på lokale filsystemer. Hvis den er satt til «never», vil antall filer aldri vises."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "Handling for å åpne filer"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid "Possible values are “single” to launch files on a single click, or “double” to launch them on a double click."
 msgstr "Mulige verdier er «single» for å åpne filer med et enkelttrykk eller «double» for å åpne dem med et dobbelttrykk."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Use extra mouse button events in Files"
 msgstr "Ekstra museknapphandlinger"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid "For users with mice that have “Forward” and “Back” buttons, this key will determine if any action is taken inside of Files when either is pressed."
 msgstr "Hvis denne innstillingen er på, vil eventuelle navigasjonsknapper på mus kunne brukes til å navigere rundt i filsystemet."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "Museknapp til å gå fremover"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid "For users with mice that have buttons for “Forward” and “Back”, this key will set which button activates the “Forward” command in a browser window. Possible values range between 6 and 14."
 msgstr "Denne innstillingen bestemmer hvilken museknapp som brukes til å gå fremover. Mulige verdier er mellom 6 og 14."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "Museknapp til å gå bakover"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid "For users with mice that have buttons for “Forward” and “Back”, this key will set which button activates the “Back” command in a browser window. Possible values range between 6 and 14."
 msgstr "Denne innstillingen bestemmer hvilken museknapp som brukes til å gå bakover. Mulige verdier er mellom 6 og 14."
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid "When to show thumbnails of files"
 msgstr "Visning av miniatyrbilder"
 
-#: data/org.gnome.nautilus.gschema.xml:135
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:135
 msgid "Speed trade-off for when to show a file as a thumbnail. If set to “always” then always thumbnail, even if the folder is on a remote server. If set to “local-only” then only show thumbnails for local file systems. If set to “never” then never bother to thumbnail files, just use a generic icon. Despite what the name may suggest, this applies to any previewable file type."
 msgstr "Denne innstillingen påvirker appens ytelse. Hvis den er satt til «always», vil det alltid vises miniatyrbilder for filer, selv hvis mappen er på en nettjener. Hvis den er satt til «local-only», vil det bare vises miniatyrbilder i mapper på lokale filsystemer. Hvis den er satt til «never», vil det bare vises ikoner som tilsvarer filtypen."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "Maximum image size for thumbnailing"
 msgstr "Maksstørrelse for generering av miniatyrbilde"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid "Images over this size (in megabytes) won’t be thumbnailed. The purpose of this setting is to avoid thumbnailing large images that may take a long time to load or use lots of memory."
 msgstr "Bilder større enn dette (i antall MB) vil ikke få miniatyrbilder generert. Dette er for å unngå at det genereres miniatyrbilder av for store bilder, som kan ta lang tid og bruke mye minne underveis."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "Standard sorteringsrekkefølge"
 
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid "The default sort-order for items in the icon view. Possible values are “name”, “size”, “type”, “mtime”, “atime” and “starred”."
 msgstr "Standard sorteringsrekkefølge for elementer i rutenettvisning. Mulige verdier er «name», «size», «type», «mtime», «atime» og «starred»."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Reverse sort order in new windows"
 msgstr "Omvendt rekkefølge i nye vinduer"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid "If true, files in new windows will be sorted in reverse order. I.e., if sorted by name, then instead of sorting the files from “a” to “z”, they will be sorted from “z” to “a”; if sorted by size, instead of being incrementally they will be sorted decrementally."
 msgstr "Hvis denne innstillingen er slått på, vil filer i nye vinduer vises i omvendt rekkefølge fra hvordan de var sortert i det opprinnelige vinduet."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Default folder viewer"
 msgstr "Mappevisning"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid "When a folder is visited this viewer is used. Possible values are “list-view”, and “icon-view”."
 msgstr "Når en mappe åpnes, vil denne visningsmetoden brukes. Mulige verdier er «list-view» og «icon-view»."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Whether to show hidden files"
 msgstr "Visning av skjulte filer"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid "This key is deprecated and ignored. The “show-hidden” key from “org.gtk.Settings.FileChooser” is now used instead."
 msgstr "Denne innstillingen er ikke i bruk lenger, og ignoreres. Innstillingen «show-hidden» i «org.gtk.Settings.FileChooser» brukes i stedet."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether GTK 4 settings migration happened"
 msgstr "GTK4-innstillinger flyttet"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid "Whether settings shared with GtkFileChooser have been migrated from their GTK 3 keys to the GTK 4 ones."
 msgstr "Om innstillinger delt med GtkFileChooser har blitt flyttet fra GTK3 til GTK4."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid "Whether to open the hovered folder after a timeout when drag and drop operation"
 msgstr "Automatisk åpning av mapper når man holder over dem ved dra-og-slipp-handlinger"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid "If this is set to true, when performing a drag and drop operation the hovered folder will open automatically after a timeout."
 msgstr "Hvis denne innstillingen er på, vil mapper under dra-og-slipp-handlinger åpnes automatisk etter at pekeren har vært over dem en kort periode."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid "Whether to have full text search enabled by default when opening a new window/tab"
 msgstr "Fulltekstsøk i nye vinduer og faner"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid "If set to true, Files will also match the file contents besides the name. This toggles the default active state, which can still be overridden in the search popover"
 msgstr "Hvis denne innstillingen er på, vil Filer også søke etter innhold i filer i tillegg til navn. Denne innstillingen endrer standardmodusen, som kan overstyres individuelt for hvert søk"
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid "How to display file timestamps in the views"
 msgstr "Visning av tidspunkter"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid "If set to 'simple', Files will show Today and Yesterday with time, otherwise the exact date without time. If set to 'detailed', it will always show the exact date and time."
 msgstr "Hvis «simple» er valgt, vil Filer vise «I dag» og «I går» med nøyaktig klokkeslett, og ellers bare datoen. Hvis «detailed» er valgt, vil alltid nøyaktig dato og klokkeslett vises."
 
-#: data/org.gnome.nautilus.gschema.xml:196
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:196
 msgid "Default format for compressing files"
 msgstr "Standard komprimeringsformat"
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid "The format that will be selected when compressing files."
 msgstr "Formatet som brukes til å komprimere filer."
 
-#: data/org.gnome.nautilus.gschema.xml:204
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:204
 msgid "List of possible captions on icons"
 msgstr "Liste over mulige undertitler for ikoner"
 
-#: data/org.gnome.nautilus.gschema.xml:205
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:205
 msgid "A list of captions below an icon in the icon view. The actual number of captions shown depends on the zoom level. Some possible values are: “size”, “type”, “date_modified”, “owner”, “group”, “permissions”, and “mime_type”."
 msgstr "En liste over undertitler for ikoner i rutenettvisningen. Det faktiske antallet undertitler som vises, avhenger av skaleringen. Mulige verdier er «size», «type», «date_modified», «owner», «group», «permissions» og «mime_type»."
 
-#: data/org.gnome.nautilus.gschema.xml:214
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:214
 msgid "Default icon view zoom level"
 msgstr "Standard skalering av rutenettvisning"
 
-#: data/org.gnome.nautilus.gschema.xml:225
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:225
 msgid "Default list view zoom level"
 msgstr "Standard skalering av listevisning"
 
-#: data/org.gnome.nautilus.gschema.xml:229
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:229
 msgid "Columns visible in list view"
 msgstr "Kolonner i listevisning"
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid "Column order in list view"
 msgstr "Kolonnerekkefølge i listevisning"
 
-#: data/org.gnome.nautilus.gschema.xml:237
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:237
 msgid "Use tree view"
 msgstr "Bruk trevisning"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid "Whether a tree should be used for list view navigation instead of a flat list."
 msgstr "Hvis denne innstillingen er på, vil det brukes en trestruktur i listevisning i stedet for en flat liste."
 
-#: data/org.gnome.nautilus.gschema.xml:245
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:245
 msgid "Initial size of the window"
 msgstr "Vindustørrelse"
 
-#: data/org.gnome.nautilus.gschema.xml:246
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:246
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "En tuppel med bredde og høyde for vinduet."
 
-#: data/org.gnome.nautilus.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
 msgid "Whether the navigation window should be maximized"
 msgstr "Maksimert vindu"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Hvis denne innstillingen er på, vil vinduet være maksimert når det åpnes."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Initial size of the file chooser window"
 msgstr "Vindustørrelse til filvelgervinduet"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid "A tuple containing the initial width and height of the file chooser window."
 msgstr "En tuppel med bredde og høyde for filvelgervinduet."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid "Files, also known as Nautilus, is the default file manager of the GNOME desktop. It provides a simple and integrated way of managing your files and browsing your file system."
 msgstr "Filer er filutforskeren til GNOME. Den gjør det mulig å organisere filer og bevege seg rundt i filsystemet på en lettvint og effektiv måte."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid "Nautilus supports all the basic functions of a file manager and more. It can search and manage your files and folders, both locally and on a network, read and write data to and from removable media, run scripts, and launch apps. It has three views: Icon Grid, Icon List, and Tree List. Its functions can be extended with plugins and scripts."
 msgstr "Filer har alt det grunnleggende en filutforsker bør ha, og mer. Den kan søke etter og behandle filer og mapper, utforske filer på nettverket, presentere filer i både liste- og rutenettmodus, lese og skrive data til og fra eksterne medier, kjøre skript og åpne apper. Filer kan dessuten tilpasses med utvidelser og skript."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
 msgid "Grid View"
 msgstr "Rutenettvisning"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
 msgid "List View"
 msgstr "Listevisning"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:67
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:67
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "Søk"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:71
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:71
 msgid "Selection of Multiple Files"
 msgstr "Valg av flere filer"
 

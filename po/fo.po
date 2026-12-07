@@ -21,19 +21,19 @@ msgstr ""
 msgid "Run Software"
 msgstr "Koyr forrit"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:5
-#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:112
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 src/nautilus-mime-actions.c:112
 #: src/nautilus-window.c:2274
 #: src/resources/ui/nautilus-file-properties-change-permissions.ui:39
 msgid "Files"
 msgstr "Fílur"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:6
-#: data/org.gnome.Nautilus.desktop.in.in:4
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:4
 msgid "Access and organize files"
 msgstr "Far til og skipa fílur"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -43,7 +43,7 @@ msgstr ""
 "skriviborðsumhvørvinum. Forriti veitir ein einfaldan og samfeldan hátt at "
 "skipa tínar fílur og kaga fílukervi."
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -58,20 +58,20 @@ msgstr ""
 "skrásýni og træsýni. Forritið kann víðkast við ískoytisforritum og "
 "skeljarritum."
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:34 src/nautilus-window.c:2276
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:34 src/nautilus-window.c:2276
 msgid "The GNOME Project"
 msgstr "GNOME verkætlanin"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:38
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:38
 msgid "Tile View"
 msgstr "Flísasýni"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:42 src/nautilus-view.c:154
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:42 src/nautilus-view.c:154
 #: src/nautilus-view.c:158
 msgid "List View"
 msgstr "Listasýning"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:46 src/nautilus-query.c:540
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:46 src/nautilus-query.c:540
 #: src/nautilus-search-directory-file.c:175
 #: src/nautilus-search-directory-file.c:232
 #: src/nautilus-search-directory-file.c:272
@@ -80,7 +80,7 @@ msgstr "Listasýning"
 msgid "Search"
 msgstr "Leita"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:50 src/nautilus-bookmark.c:109
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:50 src/nautilus-bookmark.c:109
 #: src/nautilus-file.c:4480 src/nautilus-file-utilities.c:324
 #: src/nautilus-pathbar.c:374 src/gtk/nautilusgtkplacesview.ui:158
 #: src/gtk/nautilusgtkplacessidebar.c:1429
@@ -88,20 +88,20 @@ msgid "Other Locations"
 msgstr "Onnnur atsetur"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:6
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "skjátta;mappa;viðger;handfar;kaga;kanna;diskil;fíluskipan;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 #: src/resources/ui/nautilus-toolbar.ui:7
 msgid "New Window"
 msgstr "Nýggjan glugga"
 
-#: data/org.gnome.nautilus.gschema.xml:76
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:76
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Nýt altíð atseturegluna, í staðin fyri leiðveljarin"
 
-#: data/org.gnome.nautilus.gschema.xml:77
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:77
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
@@ -109,11 +109,11 @@ msgstr ""
 "Um sett til \"true\", fara Nautilus kagagluggar altíð at nýta atseturegluna, "
 "í staðin fyri leiðveljarin."
 
-#: data/org.gnome.nautilus.gschema.xml:81
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:81
 msgid "Where to perform recursive search"
 msgstr "Hvar afturvirkandi leiting skal fremjast"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid ""
 "In which locations Nautilus should search on subfolders. Available values "
 "are “local-only”, “always”, “never”."
@@ -121,25 +121,25 @@ msgstr ""
 "Støðini, har ið Nautilus leitar í undirskjáttum. Møgulig virði eru “local-"
 "only”, “always”, “never”."
 
-#: data/org.gnome.nautilus.gschema.xml:86
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:86
 msgid "Filter the search dates using either last used or last modified"
 msgstr ""
 "Síla dagfestingar nýttar í leitingini við annaðhvørt seinast nýtt ella "
 "seinast broytt"
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Síla dagfestingar nýttar í leitingini við annaðhvørt seinast nýtt ella "
 "seinast broytt."
 
-#: data/org.gnome.nautilus.gschema.xml:91
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:91
 msgid "Whether to show a context menu item to delete permanently"
 msgstr ""
 "Um tað skal vísast ein knappur í snarvalmyndini til at fremja varandi "
 "striking"
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid ""
 "If set to true, then Nautilus will show a delete permanently context menu "
 "item to bypass the Trash."
@@ -147,7 +147,7 @@ msgstr ""
 "Um sett til “true”, so vísur Nautilus ein knapp á snarvalmyndini, ið fremur "
 "varandi striking, og harvið fer uttanum ruskílatið."
 
-#: data/org.gnome.nautilus.gschema.xml:96
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:96
 msgid ""
 "Whether to show context menu items to create links from copied or selected "
 "files"
@@ -155,7 +155,7 @@ msgstr ""
 "Um tað skal vísast ein snarvalmyndaknappur, til at skapa leinkjur úr "
 "avritaðum ella valdum fílum"
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid ""
 "If set to true, then Nautilus will show context menu items to create links "
 "from the copied or selected files."
@@ -163,11 +163,11 @@ msgstr ""
 "Um sett til “true”, so vísur Nautilus ein knapp á snarvalmyndini, ið skapar "
 "leinkjur úr avritaðum ella valdum fílum."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid "When to show number of items in a folder"
 msgstr "Nær ið talið av lutum í einari skjáttu skal vísast"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "“always” then always show item counts, even if the folder is on a remote "
@@ -180,11 +180,11 @@ msgstr ""
 "lokalum fíluskipanum. Um sett til “never”, verur talið av lutum í einari "
 "skjáttu ongantíð útroknað."
 
-#: data/org.gnome.nautilus.gschema.xml:107
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:107
 msgid "Type of click used to launch/open files"
 msgstr "Slag av klikk ið skal brúkast til at opna/koyra fílur"
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid ""
 "Possible values are “single” to launch files on a single click, or “double” "
 "to launch them on a double click."
@@ -192,11 +192,11 @@ msgstr ""
 "Møgulig virði eru “single” fyri at koyra fílur við einum einkultklikki og "
 "“double” fyri at koyra tær við einum tvíklikki."
 
-#: data/org.gnome.nautilus.gschema.xml:112
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:112
 msgid "Show the package installer for unknown MIME types"
 msgstr "Vís pakkainnleggingarforrit til ókend MIME-sløg"
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown MIME "
 "type is opened, in order to search for an application to handle it."
@@ -205,11 +205,11 @@ msgstr ""
 "ein fíla við ókendum MIME-slagi verur opnað, fyri at leita eftir einum "
 "forriti, ið kann handfara hetta fíluslag."
 
-#: data/org.gnome.nautilus.gschema.xml:117
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:117
 msgid "Use extra mouse button events in Nautilus’ browser window"
 msgstr "Nýt eyka músaknapphendingar í kagaglugganum hjá Nautilus"
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will "
 "determine if any action is taken inside of Nautilus when either is pressed."
@@ -217,11 +217,11 @@ msgstr ""
 "Fyri brúkarir við mús, ið hava “Framm”- and “Aftur”-knappar, velur hesin "
 "lykil tað gerð, ið skal fremjast tá ið hesir knapparnir verða trýstir."
 
-#: data/org.gnome.nautilus.gschema.xml:122
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:122
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "Músaknappur ið virkjar “Framm”-stýriboðini í kagaglugganum"
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Forward” command in a browser window. "
@@ -231,11 +231,11 @@ msgstr ""
 "lykil tann knapp, ið virkjar “Framm”-stýriboðini í kagaglugganum. Møgulig "
 "virði eru tøl frá 6 til 14."
 
-#: data/org.gnome.nautilus.gschema.xml:127
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:127
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "Músaknappur ið virkjar “Aftur”-stýriboðini í kagaglugganum"
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key "
 "will set which button activates the “Back” command in a browser window. "
@@ -245,11 +245,11 @@ msgstr ""
 "lykil tann knapp, ið virkjar “Aftur”-stýriboðini í kagaglugganum. Møgulig "
 "virði eru tøl frá 6 til 14."
 
-#: data/org.gnome.nautilus.gschema.xml:133
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:133
 msgid "When to show thumbnails of files"
 msgstr "Nær smámynd av fílum skulla vísast"
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” "
 "then always thumbnail, even if the folder is on a remote server. If set to "
@@ -264,11 +264,11 @@ msgstr ""
 "vístar, og í staðin verður ein standaramynd víst. Sama hvat navnið kann "
 "benda á, so er hetta galdandi fyri øll fílusløg sum kunnu undansýnast."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "Maximum image size for thumbnailing"
 msgstr "Hámark fyri myndarstødd til smámyndarframleiðslu"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
 "this setting is to avoid thumbnailing large images that may take a long time "
@@ -278,11 +278,11 @@ msgstr ""
 "Endamáli við hesum er at sleppa undan at framleiða smámyndir fyri stórar "
 "myndir sum kunnu taka langa tíð at taka inn ella brúka nógv minni."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "Forsett raðfylgja"
 
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid ""
 "The default sort-order for items in the icon view. Possible values are "
 "“name”, “size”, “type”, “mtime”, “atime” and “starred”."
@@ -290,11 +290,11 @@ msgstr ""
 "Tann forsetta raðfylgjan fyri lutir í ímyndarsýni. Møgulig virði eru “name”, "
 "“size”, “type”, “mtime”, “atime” og “starred”."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Reverse sort order in new windows"
 msgstr "Vend raðfylgju øvut í nýggjum gluggum"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if "
 "sorted by name, then instead of sorting the files from “a” to “z”, they will "
@@ -306,11 +306,11 @@ msgstr ""
 "til “a”, í staðin fyri frá “a” til “ø”; tá ið raða verur eftir stødd verða "
 "fílurnar raðaðar hækkandi, í staðin fyri lækkandi."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Default folder viewer"
 msgstr "Undanvaldi skjáttusýnari"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid ""
 "When a folder is visited this viewer is used. Possible values are “list-"
 "view”, and “icon-view”."
@@ -318,11 +318,11 @@ msgstr ""
 "Tá ið ein skjátta verur vitja, verður hesin vísarin nýttur. Møgulig virði "
 "eru “list-view” og “icon-view”."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Whether to show hidden files"
 msgstr "Um fjaldar fílur skulu vísast"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from “org.gtk."
 "Settings.FileChooser” is now used instead."
@@ -330,18 +330,18 @@ msgstr ""
 "Hesin lykilin verður stigvíst burturbeindur og sæddur burtur frá. Lykilin "
 "“show-hidden” úr “org.gtk.Settings.FileChooser” verður nú nýttur í staðin."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "What viewer should be used when searching"
 msgstr "Hvør vísari skal brúkast tá ið leita verur"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid ""
 "When searching Nautilus will switch to the type of view in this setting."
 msgstr ""
 "Tá ið leita verur, skiftur Nautilus slagið av leiting til tað, ið er valt í "
 "hesari stilling."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid ""
 "Whether to open the hovered folder after a timeout when drag and drop "
 "operation"
@@ -349,7 +349,7 @@ msgstr ""
 "Um skjáttan, sum vísin heldist yvir, við toga og sleppa, skal opnast eftir "
 "einum steðgi"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "If this is set to true, when performing a drag and drop operation the "
 "hovered folder will open automatically after a timeout."
@@ -357,7 +357,7 @@ msgstr ""
 "Um sett til \"true\", opnast skjáttan sjálvvirkandi eftir einum steðgi, tá "
 "ið mann togar og sleppur skjáttuna."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid ""
 "Whether to have full text search enabled by default when opening a new "
 "window/tab"
@@ -366,7 +366,7 @@ msgstr ""
 "nýggjan glugga, ella eitt nýtt skiljiblað"
 
 # Vi har ikke en vedtaget oversættelse for pop-over, men da dette bare er en gconf-streng gør det ikke noget at den er lidt grim/teknisk
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If set to true, then Nautilus will also match the file contents besides the "
 "name. This toggles the default active state, which can still be overridden "
@@ -376,19 +376,19 @@ msgstr ""
 "fyri at bert navninum. Hetta broytur standarstøðuna, men kann enn "
 "yvirskrivast í leitingar støkkmyndini"
 
-#: data/org.gnome.nautilus.gschema.xml:191
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:191
 msgid "Default format for compressing files"
 msgstr "Standarsnið av fílustapping"
 
-#: data/org.gnome.nautilus.gschema.xml:192
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:192
 msgid "The format that will be selected when compressing files."
 msgstr "Sniðið sum verður valt til fílustapping."
 
-#: data/org.gnome.nautilus.gschema.xml:199
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:199
 msgid "List of possible captions on icons"
 msgstr "Listi yvir møguligir myndartekstir til ímyndir"
 
-#: data/org.gnome.nautilus.gschema.xml:200
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:200
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of "
 "captions shown depends on the zoom level. Some possible values are: “size”, "
@@ -399,27 +399,27 @@ msgstr ""
 "mynddragingarstøðinum. Møgulig virði eru: “size”, “type”, “date_modified”, "
 "“owner”, “group”, “permissions” og “mime_type”."
 
-#: data/org.gnome.nautilus.gschema.xml:209
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:209
 msgid "Default icon view zoom level"
 msgstr "Standarmynddragingarstøði til ímyndarsýni"
 
-#: data/org.gnome.nautilus.gschema.xml:220
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:220
 msgid "Default list view zoom level"
 msgstr "Forsett mynddragingarstøði til listasýni"
 
-#: data/org.gnome.nautilus.gschema.xml:224
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:224
 msgid "Columns visible in list view"
 msgstr "Sjónligir teigar í listasýning"
 
-#: data/org.gnome.nautilus.gschema.xml:228
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:228
 msgid "Column order in list view"
 msgstr "Teigarekkjufylgja í listasýning"
 
-#: data/org.gnome.nautilus.gschema.xml:232
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:232
 msgid "Use tree view"
 msgstr "Nýt træsýni"
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid ""
 "Whether a tree should be used for list view navigation instead of a flat "
 "list."
@@ -427,29 +427,29 @@ msgstr ""
 "Um træsýni skal nýtast til at stýra við í listsýni, í staðin fyri ein flatan "
 "lista."
 
-#: data/org.gnome.nautilus.gschema.xml:240
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:240
 msgid "Initial size of the window"
 msgstr "Glugga byrjanarstødd"
 
-#: data/org.gnome.nautilus.gschema.xml:241
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:241
 msgid ""
 "A tuple containing the initial width and height of the application window."
 msgstr ""
 "Eitt par av tølum, ið inniheldur byrjanar-breidd og -hædd á forritsglugganum."
 
-#: data/org.gnome.nautilus.gschema.xml:245
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:245
 msgid "Whether the navigation window should be maximized"
 msgstr "Um stýrigluggin skal verða mestaður"
 
-#: data/org.gnome.nautilus.gschema.xml:246
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:246
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Um kagagluggin skal verða mestaður sum standari."
 
-#: data/org.gnome.nautilus.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
 msgid "Show location bar in new windows"
 msgstr "Vís atsetunarbjálka í nýggjum gluggum"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""

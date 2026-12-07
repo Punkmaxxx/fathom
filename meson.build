@@ -5,7 +5,7 @@ project('nautilus', 'c',
   ],
 
   # Do not forget when releasing:
-  #  * Set release date in data/org.gnome.Nautilus.metainfo.xml.in.in
+  #  * Set release date in data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in
   version: '50.2.2',
 
   meson_version: '>= 0.60.0',
@@ -127,7 +127,7 @@ dependency('wayland-client', required: gtk_wayland.found())
 selinux = dependency('libselinux', version: '>= 2.0', required: get_option('selinux'))
 cloudproviders = dependency('cloudproviders', version: '>= 0.3.1', required: get_option('cloudproviders'))
 if get_option('extensions')
-  gexiv = dependency('gexiv2-0.16', version: '>= 0.16.0')
+  gexiv = dependency('gexiv2', version: '>= 0.14.2')
   gdkpixbuf = dependency('gdk-pixbuf-2.0', version: '>= 2.30.0')
   gst_tag_dep = dependency('gstreamer-tag-1.0')
   gst_pbutils_dep = dependency('gstreamer-pbutils-1.0')
@@ -151,7 +151,7 @@ if get_option('profile') == 'Devel'
   name_suffix = ' (Development Snapshot)'
 endif
 
-application_id = 'org.gnome.Nautilus' + app_id_suffix
+application_id = 'io.github.punkmaxxx.Fathom' + app_id_suffix
 
 if profile == ''
   # Example: 40.0
@@ -162,11 +162,18 @@ else
 endif
 
 conf.set_quoted('APPLICATION_ID', application_id)
-conf.set_quoted('GETTEXT_PACKAGE', 'nautilus')
+conf.set_quoted('GETTEXT_PACKAGE', 'fathom')
 conf.set_quoted('LOCALEDIR', join_paths(prefix, localedir))
 conf.set_quoted('NAME_SUFFIX', name_suffix)
 conf.set_quoted('NAUTILUS_DATADIR', join_paths(prefix, datadir, 'nautilus'))
 conf.set_quoted('NAUTILUS_EXTENSIONDIR', join_paths(prefix, extensiondir))
+
+if libdir.startswith('/')
+  system_extensiondir = extensiondir
+else
+  system_extensiondir = join_paths('/usr', extensiondir)
+endif
+conf.set_quoted('NAUTILUS_SYSTEM_EXTENSIONDIR', system_extensiondir)
 conf.set_quoted('PACKAGE_VERSION', meson.project_version())
 conf.set_quoted('PROFILE', profile)
 conf.set_quoted('VERSION', version_string)

@@ -24,80 +24,80 @@ msgstr ""
 msgid "Run Software"
 msgstr "Запуск кіраўніка праграм"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2 data/org.gnome.Nautilus.metainfo.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2 data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5
 #: src/nautilus-mime-actions.c:101 src/nautilus-portal.c:581 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "Файлы"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3 data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "Доступ і кіраванне файламі"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr ""
 "folder;manager;explore;disk;filesystem;nautilus;папка;тэчка;праваднік;кіраўнік;менеджар;агляд:прагляд;дыск;файлавая "
 "сістэма;наўтылус;наўцілус;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Новае акно"
 
-#: data/org.gnome.nautilus.gschema.xml:82
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:82
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Заўсёды выкарыстоўваць радок уводу адраса замест адраснай панэлі"
 
-#: data/org.gnome.nautilus.gschema.xml:83
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:83
 msgid "If set to true, Files will always use a textual input entry for the location toolbar, instead of the pathbar."
 msgstr ""
 "Калі значэнне «true», у праграме «Файлы» будзе заўсёды выкарыстоўвацца поле з тэкставым уводам адраса замест "
 "адраснай панэлі."
 
-#: data/org.gnome.nautilus.gschema.xml:87
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:87
 msgid "Where to perform recursive search"
 msgstr "Дзе выконваць рэкурсіўны пошук"
 
-#: data/org.gnome.nautilus.gschema.xml:88
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:88
 msgid "Locations in which Files should search subfolders. Available values are “local-only”, “always”, “never”."
 msgstr ""
 "У якіх месцах праграма «Файлы» павінна выконваць пошук у падпапках. Магчымыя значэнні: «local-only» (толькі "
 "лакальныя), «always» (заўсёды), «never» (ніколі)."
 
-#: data/org.gnome.nautilus.gschema.xml:92
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:92
 msgid "Filter the search dates using either last used or last modified"
 msgstr "Фільтр пошуку па даце, паводле апошняга выкарыстання, або змянення"
 
-#: data/org.gnome.nautilus.gschema.xml:93
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:93
 msgid "Filter the search dates using either last used or last modified."
 msgstr ""
 "Вызначае тып фільтра пошуку па даце. Або «last_used» (апошняе выкарыстанне), або «last_modified» (апошняе змяненне)."
 
-#: data/org.gnome.nautilus.gschema.xml:97
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:97
 msgid "Whether to show a context menu item to delete permanently"
 msgstr "Ці паказваць у кантэкстным меню пункт «Выдаліць незваротна»"
 
-#: data/org.gnome.nautilus.gschema.xml:98
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:98
 msgid "If set to true, Files will show a delete permanently context menu item to bypass the Trash."
 msgstr ""
 "Калі значэнне «true», праграма «Файлы» будзе паказваць у кантэкстным меню пункт «Выдаліць незваротна», які выдаляе "
 "файлы без перамяшчэння ў сметніцу."
 
-#: data/org.gnome.nautilus.gschema.xml:102
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:102
 msgid "Whether to show context menu items to create links from copied or selected files"
 msgstr "Ці паказаць у кантэкстным меню пункт «Стварыць спасылкі» для скапіяваных або вылучаных файлаў"
 
-#: data/org.gnome.nautilus.gschema.xml:103
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:103
 msgid "If set to true, Files will show context menu items to create links from the copied or selected files."
 msgstr ""
 "Калі значэнне «true», праграма «Файлы» будзе паказваць у кантэкстным меню пункт «Стварыць спасылкі» для скапіяваных "
 "або вылучаных файлаў."
 
-#: data/org.gnome.nautilus.gschema.xml:108
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:108
 msgid "When to show number of items in a folder"
 msgstr "Калі паказваць колькасць элементаў у папцы"
 
-#: data/org.gnome.nautilus.gschema.xml:109
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:109
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to “always” then always show item counts, "
 "even if the folder is on a remote server. If set to “local-only” then only show counts for local file systems. If "
@@ -107,20 +107,20 @@ msgstr ""
 "значэнні «always» паказваецца заўсёды, нават калі папка размешчана на аддаленым серверы, пры значэнні «local-only» "
 "— толькі для лакальных папак, а пры значэнні «never» колькасць не паказваецца ніколі."
 
-#: data/org.gnome.nautilus.gschema.xml:113
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:113
 msgid "Type of click used to launch/open files"
 msgstr "Тып націскання для запуску/адкрыцця файлаў"
 
-#: data/org.gnome.nautilus.gschema.xml:114
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:114
 msgid "Possible values are “single” to launch files on a single click, or “double” to launch them on a double click."
 msgstr ""
 "Магчымыя значэнні: «single» для запуску файлаў адзінарным націсканнем, «double» для запуску падвойным націсканнем."
 
-#: data/org.gnome.nautilus.gschema.xml:118
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:118
 msgid "Use extra mouse button events in Files"
 msgstr "Выкарыстоўваць дадатковыя кнопкі мышы ў праграме «Файлы»"
 
-#: data/org.gnome.nautilus.gschema.xml:119
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:119
 msgid ""
 "For users with mice that have “Forward” and “Back” buttons, this key will determine if any action is taken inside "
 "of Files when either is pressed."
@@ -128,11 +128,11 @@ msgstr ""
 "Для карыстальнікаў мышэй з кнопкамі «Наперад» і «Назад», гэты ключ вызначае, ці трэба пры іх націсканні нешта "
 "рабіць у акне праграмы «Файлы»."
 
-#: data/org.gnome.nautilus.gschema.xml:123
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:123
 msgid "Mouse button to activate the “Forward” command in browser window"
 msgstr "Кнопка мышы для каманды «Наперад» у акне браўзера"
 
-#: data/org.gnome.nautilus.gschema.xml:124
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:124
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key will set which button activates the "
 "“Forward” command in a browser window. Possible values range between 6 and 14."
@@ -140,11 +140,11 @@ msgstr ""
 "Для карыстальнікаў мышэй з кнопкамі «Наперад» і «Назад», гэты ключ вызначае, якая кнопка актывуе каманду «Наперад» "
 "у акне браўзера. Магчымыя значэнні знаходзяцца ў дыяпазоне ад 6 да 14."
 
-#: data/org.gnome.nautilus.gschema.xml:128
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:128
 msgid "Mouse button to activate the “Back” command in browser window"
 msgstr "Кнопка мышы для каманды «Назад» у акне браўзера"
 
-#: data/org.gnome.nautilus.gschema.xml:129
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:129
 msgid ""
 "For users with mice that have buttons for “Forward” and “Back”, this key will set which button activates the “Back” "
 "command in a browser window. Possible values range between 6 and 14."
@@ -152,11 +152,11 @@ msgstr ""
 "Для карыстальнікаў мышэй з кнопкамі «Наперад» і «Назад», гэты ключ вызначае, якая кнопка актывуе каманду «Назад» у "
 "акне браўзера. Магчымыя значэнні знаходзяцца ў дыяпазоне ад 6 да 14."
 
-#: data/org.gnome.nautilus.gschema.xml:134
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:134
 msgid "When to show thumbnails of files"
 msgstr "Калі трэба паказваць мініяцюры файлаў"
 
-#: data/org.gnome.nautilus.gschema.xml:135
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:135
 msgid ""
 "Speed trade-off for when to show a file as a thumbnail. If set to “always” then always thumbnail, even if the "
 "folder is on a remote server. If set to “local-only” then only show thumbnails for local file systems. If set to "
@@ -169,11 +169,11 @@ msgstr ""
 "значок тыпа файла. Нягледзячы на назву ключа, гэты параметр уплывае на ўсе тыпы файлаў з магчымасцю папярэдняга "
 "прагляду."
 
-#: data/org.gnome.nautilus.gschema.xml:139
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:139
 msgid "Maximum image size for thumbnailing"
 msgstr "Максімальны памер відарыса для мініяцюр"
 
-#: data/org.gnome.nautilus.gschema.xml:140
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:140
 msgid ""
 "Images over this size (in megabytes) won’t be thumbnailed. The purpose of this setting is to avoid thumbnailing "
 "large images that may take a long time to load or use lots of memory."
@@ -182,12 +182,12 @@ msgstr ""
 "стварэння мініяцюр для вялізных відарысаў, што можа празмерна запавольваць загрузку і павялічваць выкарыстанне "
 "памяці."
 
-#: data/org.gnome.nautilus.gschema.xml:147
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:147
 msgid "Default sort order"
 msgstr "Прадвызначаны парадак сартавання"
 
 # btime birthtime час стварэння
-#: data/org.gnome.nautilus.gschema.xml:148
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:148
 msgid ""
 "The default sort-order for items in the icon view. Possible values are “name”, “size”, “type”, “mtime”, “atime” and "
 "“starred”."
@@ -195,11 +195,11 @@ msgstr ""
 "Прадвызначаны парадак сартавання ў рэжыме значкоў. Магчымыя значэнні: «name» (назва), «size» (памер), «type» (тып), "
 "«mtime» (час змянення), «atime» (час апошняга доступу), «starred» (абраныя)."
 
-#: data/org.gnome.nautilus.gschema.xml:152
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:152
 msgid "Reverse sort order in new windows"
 msgstr "Адваротны парадак сартавання ў новых вокнах"
 
-#: data/org.gnome.nautilus.gschema.xml:153
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:153
 msgid ""
 "If true, files in new windows will be sorted in reverse order. I.e., if sorted by name, then instead of sorting the "
 "files from “a” to “z”, they will be sorted from “z” to “a”; if sorted by size, instead of being incrementally they "
@@ -209,41 +209,41 @@ msgstr ""
 "замест сартавання ад «а» да «я» файлы будуць упарадкаваны ад «я» да «а». Пры сартаванні паводле памеру, замест "
 "упарадкавання паводле павелічэння памеру, яны будуць адсартаваныя паводле памяншэння."
 
-#: data/org.gnome.nautilus.gschema.xml:163
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:163
 msgid "Default folder viewer"
 msgstr "Прадвызначаны рэжым прагляду папак"
 
-#: data/org.gnome.nautilus.gschema.xml:164
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:164
 msgid "When a folder is visited this viewer is used. Possible values are “list-view”, and “icon-view”."
 msgstr ""
 "Пры наведванні папкі будзе ўжыты гэты рэжым прагляду. Магчымыя значэнні: «list-view» (рэжым спіса) і «icon-view» "
 "(рэжым значкоў)."
 
-#: data/org.gnome.nautilus.gschema.xml:168
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:168
 msgid "Whether to show hidden files"
 msgstr "Ці трэба паказваць схаваныя файлы"
 
-#: data/org.gnome.nautilus.gschema.xml:169
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:169
 msgid ""
 "This key is deprecated and ignored. The “show-hidden” key from “org.gtk.Settings.FileChooser” is now used instead."
 msgstr ""
 "Гэты ключ састарэлы і таму ігнаруецца. Цяпер замест яго выкарыстоўваецца ключ «show-hidden» з "
 "«org.gtk.Settings.FileChooser»."
 
-#: data/org.gnome.nautilus.gschema.xml:173
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:173
 msgid "Whether GTK 4 settings migration happened"
 msgstr "Ці адбыўся перанос налад на GTK 4"
 
-#: data/org.gnome.nautilus.gschema.xml:174
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:174
 msgid "Whether settings shared with GtkFileChooser have been migrated from their GTK 3 keys to the GTK 4 ones."
 msgstr "Ці былі налады, які даступны GtkFileChooser, перанесены з ключоў GTK 3 ў ключы GTK 4."
 
-#: data/org.gnome.nautilus.gschema.xml:178
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:178
 msgid "Whether to open the hovered folder after a timeout when drag and drop operation"
 msgstr ""
 "Ці адкрываць папку, над якой замер указальнік, пасля тэрміну чакання пры ажыццяўленні аперацыі перацягнуць і кінуць"
 
-#: data/org.gnome.nautilus.gschema.xml:179
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:179
 msgid ""
 "If this is set to true, when performing a drag and drop operation the hovered folder will open automatically after "
 "a timeout."
@@ -251,11 +251,11 @@ msgstr ""
 "Калі значэнне «true», пры ажыццяўленні аперацыі перацягнуць і кінуць папка, над якой замер указальнік, будзе "
 "аўтаматычна адкрыта пасля тэрміну чакання."
 
-#: data/org.gnome.nautilus.gschema.xml:183
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:183
 msgid "Whether to have full text search enabled by default when opening a new window/tab"
 msgstr "Ці павінен быць паўнатэкставы пошук уключаны, калі адкрываецца новае акно або ўкладка"
 
-#: data/org.gnome.nautilus.gschema.xml:184
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:184
 msgid ""
 "If set to true, Files will also match the file contents besides the name. This toggles the default active state, "
 "which can still be overridden in the search popover"
@@ -263,11 +263,11 @@ msgstr ""
 "Калі значэнне «true», праграма «Файлы» будзе шукаць супадзенні не толькі ў назве, але ў змесціве файла. Гэта "
 "значэнне змяняе прадвызначаны стан актыўнасці, які па-ранейшаму можна змяніць у акне пошуку"
 
-#: data/org.gnome.nautilus.gschema.xml:188
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:188
 msgid "How to display file timestamps in the views"
 msgstr "Як паказваць пазнакі часу"
 
-#: data/org.gnome.nautilus.gschema.xml:189
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:189
 msgid ""
 "If set to 'simple', Files will show Today and Yesterday with time, otherwise the exact date without time. If set to "
 "'detailed', it will always show the exact date and time."
@@ -275,19 +275,19 @@ msgstr ""
 "Калі значэнне «simple» (спрошчана), праграма «Файлы» будзе паказваць словы Сёння або Учора і час, а для іншых "
 "выпадкаў пэўную дату без часу. Калі значэнне «detailed» (падрабязна), будзе заўсёды паказвацца пэўная дата і час."
 
-#: data/org.gnome.nautilus.gschema.xml:196
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:196
 msgid "Default format for compressing files"
 msgstr "Прадвызначаны фармат для сціснутых файлаў"
 
-#: data/org.gnome.nautilus.gschema.xml:197
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:197
 msgid "The format that will be selected when compressing files."
 msgstr "Фармат, які будзе ўжыты для сціскання файлаў."
 
-#: data/org.gnome.nautilus.gschema.xml:204
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:204
 msgid "List of possible captions on icons"
 msgstr "Спіс магчымых подпісаў значкоў"
 
-#: data/org.gnome.nautilus.gschema.xml:205
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:205
 msgid ""
 "A list of captions below an icon in the icon view. The actual number of captions shown depends on the zoom level. "
 "Some possible values are: “size”, “type”, “date_modified”, “owner”, “group”, “permissions”, and “mime_type”."
@@ -296,55 +296,55 @@ msgstr ""
 "некаторыя з магчымых значэнняў: «size» (памер), «type» (тып), «date_modified» (дата змянення), «owner» "
 "(уладальнік), «group» (група), «permissions» (дазволы) і «mime_type» (MIME-тып)."
 
-#: data/org.gnome.nautilus.gschema.xml:214
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:214
 msgid "Default icon view zoom level"
 msgstr "Прадвызначаны ўзровень маштабавання ў рэжыме значкоў"
 
-#: data/org.gnome.nautilus.gschema.xml:225
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:225
 msgid "Default list view zoom level"
 msgstr "Прадвызначаны ўзровень маштабавання ў рэжыме спіса"
 
-#: data/org.gnome.nautilus.gschema.xml:229
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:229
 msgid "Columns visible in list view"
 msgstr "Слупкі, бачныя ў рэжыме спіса"
 
-#: data/org.gnome.nautilus.gschema.xml:233
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:233
 msgid "Column order in list view"
 msgstr "Парадак слупкоў у рэжыме спіса"
 
-#: data/org.gnome.nautilus.gschema.xml:237
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:237
 msgid "Use tree view"
 msgstr "Выкарыстоўваць дрэвападобны рэжым прагляду"
 
-#: data/org.gnome.nautilus.gschema.xml:238
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:238
 msgid "Whether a tree should be used for list view navigation instead of a flat list."
 msgstr "Ці трэба паказваць дрэва папак у рэжыме спіса замест звычайнага неструктураванага спіса."
 
-#: data/org.gnome.nautilus.gschema.xml:245
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:245
 msgid "Initial size of the window"
 msgstr "Пачатковы памер акна"
 
-#: data/org.gnome.nautilus.gschema.xml:246
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:246
 msgid "A tuple containing the initial width and height of the app window."
 msgstr "Пачатковая шырыня і вышыня акна праграмы."
 
-#: data/org.gnome.nautilus.gschema.xml:250
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:250
 msgid "Whether the navigation window should be maximized"
 msgstr "Ці трэба разгортваць навігацыйнае акно"
 
-#: data/org.gnome.nautilus.gschema.xml:251
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:251
 msgid "Whether the navigation window should be maximized by default."
 msgstr "Ці трэба прадвызначана разгортваць навігацыйнае акно."
 
-#: data/org.gnome.nautilus.gschema.xml:255
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:255
 msgid "Initial size of the file chooser window"
 msgstr "Пачатковы памер акна выбару файлаў"
 
-#: data/org.gnome.nautilus.gschema.xml:256
+#: data/io.github.punkmaxxx.Fathom.gschema.xml:256
 msgid "A tuple containing the initial width and height of the file chooser window."
 msgstr "Картэж, які змяшчае пачатковую шырыню і вышыню акна выбару файлаў."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME desktop. It provides a simple and "
 "integrated way of managing your files and browsing your file system."
@@ -352,7 +352,7 @@ msgstr ""
 "Файлы — прадвызначаны кіраўнік файлаў для асяроддзя GNOME, які таксама вядомы як Nautilus. Ён прадастаўляе просты і "
 "зручны спосаб кіравання файламі і файлавымі сістэмамі."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can search and manage your files and "
 "folders, both locally and on a network, read and write data to and from removable media, run scripts, and launch "
@@ -364,20 +364,20 @@ msgstr ""
 "запуск праграм. Праграма мае тры рэжымы працы: у выглядзе сеткі, спіса або дрэва папак. Nautilus падтрымлівае "
 "пашырэнне сваіх функцый з дапамогай плагінаў і сцэнарыяў."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
 msgid "Grid View"
 msgstr "Рэжым сеткі"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
 msgid "List View"
 msgstr "Рэжым спіса"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:67 src/nautilus-search-directory-file.c:230
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:67 src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "Пошук"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:71
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:71
 msgid "Selection of Multiple Files"
 msgstr "Выбар некалькіх файлаў"
 

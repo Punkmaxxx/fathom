@@ -1602,7 +1602,7 @@ msgstr "Refacer Editar"
 msgid "Redo the edit"
 msgstr "Refai la edición"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:1
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:1
 msgid ""
 "A list of captions below an icon in the icon view and the desktop. The "
 "actual number of captions shown depends on the zoom level. Some possible "
@@ -1616,7 +1616,7 @@ msgstr ""
 "«date_accessed», «owner», «group», «permissions», «octal_permissions» y "
 "«mime_type»."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:2
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:2
 msgid ""
 "A string containing the saved geometry and coordinates string for navigation "
 "windows."
@@ -1624,7 +1624,7 @@ msgstr ""
 "Una cadena que contién la cadena de xeometría y coordenaes guardaes pa les "
 "ventanes de navegación."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:4
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:4
 #, no-c-format
 msgid ""
 "A string specifying how parts of overlong file names should be replaced by "
@@ -1659,15 +1659,15 @@ msgstr ""
 "más pequeñu (33%), mui pequeñu (50%), pequeñu (66%), estándar (100%), grande "
 "(150%), mui grande (200%), enforma grande (400%)."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:5
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:5
 msgid "All columns have same width"
 msgstr "Toles columnes tienen el mesmu anchor"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:6
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:6
 msgid "Always use the location entry, instead of the pathbar"
 msgstr "Emplegue siempre la entrada de llugar, n'arróu de la barra de camín"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:7
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:7
 msgid ""
 "An integer specifying how parts of overlong file names should be replaced by "
 "ellipses on the desktop. If the number is larger than 0, the file name will "
@@ -1679,97 +1679,97 @@ msgstr ""
 "nome del ficheru nun superará el númberu de llinies dau. Si'l númberu ye 0 "
 "o menor nun s'impón llimite nel númberu de llinies amosaes."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:8
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:8
 msgid "Bulk rename utility"
 msgstr "Utilida de renomáu por llotes"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:9
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:9
 msgid "Computer icon visible on desktop"
 msgstr "Iconu d'ordenador visible nel escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:10
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:10
 msgid "Date Format"
 msgstr "Formatu de Data"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:11
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:11
 msgid "Default Thumbnail Icon Size"
 msgstr "Tamañu de miniatures por defeutu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:12
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:12
 msgid "Default column order in the list view"
 msgstr "Orde predetermináu de la columna na vista de llista."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:13
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:13
 msgid "Default column order in the list view."
 msgstr "Orde predetermináu de la columna na vista de llista."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:14
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:14
 msgid "Default compact view zoom level"
 msgstr "Nivel d'ampliación predetermináu de la vista compauta"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:15
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:15
 msgid "Default folder viewer"
 msgstr "Visor predetermináu de la carpeta"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:16
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:16
 msgid "Default icon zoom level"
 msgstr "Nivel d'ampliación predetermináu del iconu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:17
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:17
 msgid "Default list of columns visible in the list view"
 msgstr "Llista predeterminada de columnes visibles na vista de llista"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:18
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:18
 msgid "Default list of columns visible in the list view."
 msgstr "Llista predeterminada de columnes visibles na vista de llista"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:19
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:19
 msgid "Default list zoom level"
 msgstr "Nivel d'ampliación predetermináu de la llista"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:20
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:20
 msgid "Default sort order"
 msgstr "Orde predetermináu de colocación"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:21
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:21
 msgid "Default zoom level used by the compact view."
 msgstr "Nivel d'ampliación predetermináu usáu pola vista compauta."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:22
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:22
 msgid "Default zoom level used by the icon view."
 msgstr "Nivel d'ampliación predetermináu usáu pola vista d'iconos."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:23
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:23
 msgid "Default zoom level used by the list view."
 msgstr "Nivel d'ampliación predetermináu usáu pola vista de llista"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:24
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:24
 msgid "Desktop computer icon name"
 msgstr "Nome del iconu del ordenador nel escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:25
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:25
 msgid "Desktop font"
 msgstr "Fonte del escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:26
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:26
 msgid "Desktop home icon name"
 msgstr "Nome del iconu de la carpeta personal del escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:27
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:27
 msgid "Desktop trash icon name"
 msgstr "Nome del iconu de la papelera nel escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:28
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:28
 msgid "Enables the classic Nautilus behavior, where all windows are browsers"
 msgstr ""
 "Activa el comportamientu clásicu de Nautilus, au toles ventanes furrulen "
 "como un restolador"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:29
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:29
 msgid "Fade the background on change"
 msgstr "Esvanecer el fondu nos cambeos"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:30
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:30
 msgid ""
 "For users with mice that have \"Forward\" and \"Back\" buttons, this key "
 "will determine if any action is taken inside of Nautilus when either is "
@@ -1779,7 +1779,7 @@ msgstr ""
 "afitará si cualquier aición se fae dientro de Nautilus cuando se calque "
 "cualquiera de los botones."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:31
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:31
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Back\" command in a browser window. "
@@ -1789,7 +1789,7 @@ msgstr ""
 "afitará qué botón activa'l comandu «Atrás» nuna ventana del restolador. Los "
 "posibles rangos de valores tán ente 6 y 14."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:32
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:32
 msgid ""
 "For users with mice that have buttons for \"Forward\" and \"Back\", this key "
 "will set which button activates the \"Forward\" command in a browser window. "
@@ -1799,11 +1799,11 @@ msgstr ""
 "afitará qué botón activa'l comandu «Alantre» nuna ventana del restolador. "
 "Los posibles rangos de valores tán entre 6 y 14."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:33
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:33
 msgid "Home icon visible on desktop"
 msgstr "Iconu de la carpeta visible nel escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:34
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:34
 msgid ""
 "If set to \"after-current-tab\", then new tabs are inserted after the "
 "current tab. If set to \"end\", then new tabs are appended to the end of the "
@@ -1813,7 +1813,7 @@ msgstr ""
 "dempués de la llingüeta actual. Si s'afita a «end», entós les nueves "
 "llingüetes amiéstense al final de la llista de llingüetes."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:35
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:35
 msgid ""
 "If set to true, Nautilus will only show folders in the tree side pane. "
 "Otherwise it will show both folders and files."
@@ -1821,32 +1821,32 @@ msgstr ""
 "Si s'afita a 'true', Nautilus amosará namái les carpetes nel árbol del panel "
 "llateral. D'otra miente amosará tantu les carpetes como los ficheros."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:36
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:36
 msgid ""
 "If set to true, newly opened windows will have the location bar visible."
 msgstr ""
 "Si s'afita a 'true', les ventanes nueves abiertes tendrán la barra de llugar "
 "visible."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:37
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:37
 msgid "If set to true, newly opened windows will have the side pane visible."
 msgstr ""
 "Si s'afita a 'true', les ventanes nueves abiertes tendrán el panel llateral "
 "visible."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:38
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:38
 msgid "If set to true, newly opened windows will have the status bar visible."
 msgstr ""
 "Si s'afita a 'true', les ventanes nueves abiertes tendrán la barra d'estáu "
 "visible."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:39
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:39
 msgid "If set to true, newly opened windows will have toolbars visible."
 msgstr ""
 "Si s'afita a 'true', les ventanes nueves abiertes tendrán la barra de "
 "ferramientes visible."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:40
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:40
 msgid ""
 "If set to true, then Nautilus browser windows will always use a textual "
 "input entry for the location toolbar, instead of the pathbar."
@@ -1855,7 +1855,7 @@ msgstr ""
 "siempres una entrada testual pa la barra de llugar, n'arróu de la barra de "
 "camín."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:41
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:41
 msgid ""
 "If set to true, then Nautilus lets you edit and display file permissions in "
 "a more unix-like way, accessing some more esoteric options."
@@ -1864,7 +1864,7 @@ msgstr ""
 "los permisos de ficheros d'un mou más asemeyáu a UNIX, accediendo a "
 "dalgunes opciones esotériques más."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:42
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:42
 msgid ""
 "If set to true, then Nautilus shows folders prior to showing files in the "
 "icon and list views."
@@ -1872,7 +1872,7 @@ msgstr ""
 "Si s'afita a 'true', entós Nautilus amosará les carpetes per delantre de los "
 "ficheros nes vistes d'iconos y llista."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:43
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:43
 msgid ""
 "If set to true, then Nautilus will ask for confirmation when you attempt to "
 "delete files, or empty the Trash."
@@ -1880,7 +1880,7 @@ msgstr ""
 "Si s'afita a 'true', entós Nautilus solicitará una confirmación cuando tente "
 "desaniciar ficheros o vaciar la papelera."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:44
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:44
 msgid ""
 "If set to true, then Nautilus will have a feature allowing you to delete a "
 "file immediately and in-place, instead of moving it to the trash. This "
@@ -1890,7 +1890,7 @@ msgstr ""
 "desaniciar un ficheru nel intre, n'arróu de movelu a la basoria. Esta "
 "carauterística pue ser peligrosa, asina qu'úsala con curiáu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:45
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:45
 msgid ""
 "If set to true, then Nautilus will use a fade effect to change the desktop "
 "background."
@@ -1898,7 +1898,7 @@ msgstr ""
 "Si s'afita a braero, entós Nautilus usará un efeutu d'esvanecimientu al "
 "camudar el fondu del escritoriu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:46
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:46
 msgid ""
 "If set to true, then Nautilus will use the user's home folder as the "
 "desktop. If it is false, then it will use ~/Desktop as the desktop."
@@ -1907,7 +1907,7 @@ msgstr ""
 "comu escritoriu. Si s'afita a 'false', entós usará ~/Desktop como "
 "l'escritoriu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:47
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:47
 msgid ""
 "If set to true, then all Nautilus windows will be browser windows. This is "
 "how Nautilus used to behave before version 2.6, and some people prefer this "
@@ -1917,7 +1917,7 @@ msgstr ""
 "navegación. Esto ye como se comportaba Nautilus enantes de la versión 2.6, y "
 "dalguna xente prefier esti comportamientu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:48
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:48
 msgid ""
 "If set to true, then hidden files are shown by default in the file manager. "
 "Hidden files are either dotfiles, listed in the folder's .hidden file or "
@@ -1927,7 +1927,7 @@ msgstr ""
 "ficheros. Los ficheros anubríos son ficheros qu'entamen con un puntu o que "
 "finen con una tilde (~)."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:49
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:49
 msgid ""
 "If set, Nautilus will append URIs of selected files and treat the result as "
 "a command line for bulk renaming. Bulk rename applications can register "
@@ -1942,7 +1942,7 @@ msgstr ""
 "y les opciones de la llinia d'órdenes. Si'l nome del executable nun s'afita "
 "a un camín completu, guetaráse na ruta de gueta."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:50
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:50
 msgid ""
 "If this is set to true, an icon linking to the Network Servers view will be "
 "put on the desktop."
@@ -1950,7 +1950,7 @@ msgstr ""
 "Si s'afita a 'true', allugaráse nel escritoriu un iconu enllazáu a la vista "
 "de «Sirvidores de rede»."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:51
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:51
 msgid ""
 "If this is set to true, an icon linking to the computer location will be put "
 "on the desktop."
@@ -1958,7 +1958,7 @@ msgstr ""
 "Si s'afita a 'true', allugaráse nel escritoriu un iconu enllazáu cola "
 "llocalización del equipu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:52
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:52
 msgid ""
 "If this is set to true, an icon linking to the home folder will be put on "
 "the desktop."
@@ -1966,7 +1966,7 @@ msgstr ""
 "Si s'afita a 'true', allugaráse nel escritoriu un iconu d'enllaz a la "
 "carpeta personal."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:53
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:53
 msgid ""
 "If this is set to true, an icon linking to the trash will be put on the "
 "desktop."
@@ -1974,7 +1974,7 @@ msgstr ""
 "Si s'afita a 'true', allugaráse nel escritoriu un iconu enllazáu a la "
 "papelera."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:54
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:54
 msgid ""
 "If this is set to true, icons linking to mounted volumes will be put on the "
 "desktop."
@@ -1982,7 +1982,7 @@ msgstr ""
 "Si s'afita a 'true', allugaráse nel escritoriu un iconu enllazáu colos "
 "volúmenes montaos."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:55
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:55
 msgid ""
 "If this preference is set, all columns in the compact view have the same "
 "width. Otherwise, the width of each column is determined seperately."
@@ -1991,7 +1991,7 @@ msgstr ""
 "mesmu anchor. D'otra miente, l'anchor de cada columna determínase "
 "separtadamente."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:56
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:56
 msgid ""
 "If true, files in new windows will be sorted in reverse order. ie, if sorted "
 "by name, then instead of sorting the files from \"a\" to \"z\", they will be "
@@ -2003,14 +2003,14 @@ msgstr ""
 "pondránse de la «z» a la «a» ; si s'alluguen per tamañu; n'arróu d'ordenase "
 "incrementalmente ordenaránse decrementalmente."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:57
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:57
 msgid ""
 "If true, labels will be placed beside icons rather than underneath them."
 msgstr ""
 "Si ye 'true', les etiquetes allugaránse a los llaos de los iconos n'arróu de "
 "per baxo d'éstos."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:58
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:58
 msgid ""
 "Images over this size (in bytes) won't be thumbnailed. The purpose of this "
 "setting is to avoid thumbnailing large images that may take a long time to "
@@ -2020,39 +2020,39 @@ msgstr ""
 "L'envís d'esta configuración ye evitar miniaturizar imáxenes grandes que "
 "podríen llevar un llargo tiempu en cargase o usar muncha memoria."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:59
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:59
 msgid "List of possible captions on icons"
 msgstr "Llista de les descripciones dables de los iconos"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:60
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:60
 msgid "Maximum image size for thumbnailing"
 msgstr "Tamañu máximu pa miniaturizar una imaxe"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:61
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:61
 msgid "Mouse button to activate the \"Back\" command in browser window"
 msgstr "Botón del mur p'activar el comandu «Atrás» na ventana del restolador"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:62
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:62
 msgid "Mouse button to activate the \"Forward\" command in browser window"
 msgstr "Botón del mur p'activar el comandu «Alantre» na ventana del restolador"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:63
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:63
 msgid "Nautilus uses the users home folder as the desktop"
 msgstr "Nautilus usa la carpeta personal de los usuarios como escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:64
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:64
 msgid "Network Servers icon visible on the desktop"
 msgstr "Iconu de Sirvidor de Rede visible nel escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:65
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:65
 msgid "Network servers icon name"
 msgstr "Nome del iconu de los sirvidores de rede"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:66
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:66
 msgid "Only show folders in the tree side pane"
 msgstr "Amosar les carpetes namái nel árbol del panel llateral"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:67
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:67
 msgid ""
 "Possible values are \"single\" to launch files on a single click, or \"double"
 "\" to launch them on a double click."
@@ -2060,51 +2060,51 @@ msgstr ""
 "Los valores dables son «single» pa executar los ficheros con una sola "
 "pulsación, o «double» pa llanzalos con una pulsación duble."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:68
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:68
 msgid "Put labels beside icons"
 msgstr "Allugar les etiquetes a los llaos de los iconos"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:69
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:69
 msgid "Reverse sort order in new windows"
 msgstr "Invertir l'orde de colocación nes ventanes nueves"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:70
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:70
 msgid "Show advanced permissions in the file property dialog"
 msgstr "Amosar permisos avanzaos nel diálogu de propiedaes de ficheru"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:71
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:71
 msgid "Show folders first in windows"
 msgstr "Amosar les carpetes en primer llugar nes ventanes"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:72
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:72
 msgid "Show location bar in new windows"
 msgstr "Amosar la barra de llugares nes ventanes nueves"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:73
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:73
 msgid "Show mounted volumes on the desktop"
 msgstr "Amosar volúmenes montaos nel escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:74
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:74
 msgid "Show side pane in new windows"
 msgstr "Amosar el panel llateral nes ventanes nueves"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:75
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:75
 msgid "Show status bar in new windows"
 msgstr "Amosar la barra d'estáu nes ventanes nueves"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:76
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:76
 msgid "Show the package installer for unknown mime types"
 msgstr "Amosar l'instalador de paquetes pa tribes MIME desconocíes"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:77
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:77
 msgid "Show toolbar in new windows"
 msgstr "Amosar la barra de ferramientes nes ventanes nueves"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:78
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:78
 msgid "Side pane view"
 msgstr "Vista del panel llateral"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:79
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:79
 msgid ""
 "Speed tradeoff for when to show a preview of text file contents in the "
 "file's icon. If set to \"always\" then always show previews, even if the "
@@ -2119,7 +2119,7 @@ msgstr ""
 "va previsualizase nos sistemes de ficheros llocales. Si s'afita a «never» "
 "(siempre) entós nun van lleese enxamás los datos pa la vista previa."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:80
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:80
 msgid ""
 "Speed tradeoff for when to show an image file as a thumbnail. If set to "
 "\"always\" then always thumbnail, even if the folder is on a remote server. "
@@ -2135,7 +2135,7 @@ msgstr ""
 "van amosase enxamás les miniatures de les imáxenes, sinón que va amosase un "
 "iconu xenéricu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:81
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:81
 msgid ""
 "Speed tradeoff for when to show the number of items in a folder. If set to "
 "\"always\" then always show item counts, even if the folder is on a remote "
@@ -2149,16 +2149,16 @@ msgstr ""
 "sistemes de ficheros llocales. Si s'afita a «never» (enxamás) entós nun va "
 "contase enxamás el númberu d'elementos."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:82
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:82
 msgid "Text Ellipsis Limit"
 msgstr "Llímite de la elipsis del testu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:83
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:83
 msgid "The default size of an icon for a thumbnail in the icon view."
 msgstr ""
 "El tamañu predetermináu pa la miniatura d'un iconu na vista como iconos."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:84
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:84
 msgid ""
 "The default sort-order for items in the icon view. Possible values are \"name"
 "\", \"size\", \"type\" and \"mtime\"."
@@ -2167,15 +2167,15 @@ msgstr ""
 "dables son «name» (nome), «size» (tamañu), «type» (triba) y "
 "«modification_date» (data de modificación)."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:85
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:85
 msgid "The default width of the side pane in new windows."
 msgstr "El anchor predetermináu pal panel llateral nes ventanes nueves."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:86
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:86
 msgid "The font _description used for the icons on the desktop."
 msgstr "La _descripción de la fonte usada pa los iconos nel escritoriu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:87
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:87
 msgid ""
 "The format of file dates. Possible values are \"locale\", \"iso\", and "
 "\"informal\"."
@@ -2183,15 +2183,15 @@ msgstr ""
 "El formatu de les dates de los ficheros. Los valores dables son «local», "
 "«iso» ya «informal»."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:88
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:88
 msgid "The geometry string for a navigation window."
 msgstr "La cadena de xeometría pa una ventana de navegación."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:89
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:89
 msgid "The side pane view to show in newly opened windows."
 msgstr "La vista del panel llateral que s'amosará nes ventanes nueves abiertes."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:90
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:90
 msgid ""
 "This name can be set if you want a custom name for the computer icon on the "
 "desktop."
@@ -2199,7 +2199,7 @@ msgstr ""
 "Esti nome pue definise, si quier dar un nome personalizáu pal iconu del "
 "equipu nel escritoriu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:91
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:91
 msgid ""
 "This name can be set if you want a custom name for the home icon on the "
 "desktop."
@@ -2207,7 +2207,7 @@ msgstr ""
 "Esti nome pue definise, si quier dar un nome personalizáu pal iconu de la "
 "carpeta personal nel escritoriu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:92
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:92
 msgid ""
 "This name can be set if you want a custom name for the network servers icon "
 "on the desktop."
@@ -2215,7 +2215,7 @@ msgstr ""
 "Esti nome pue definise, si quier dar un nome personalizáu pal iconu de "
 "sirvidores de rede nel escritoriu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:93
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:93
 msgid ""
 "This name can be set if you want a custom name for the trash icon on the "
 "desktop."
@@ -2223,25 +2223,25 @@ msgstr ""
 "Esti nome pue definise, si quier dar un nome personalizáu pal iconu de la "
 "papelera nel escritoriu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:94
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:94
 msgid "Trash icon visible on desktop"
 msgstr "Iconu de basoria visible nel escritoriu"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:95
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:95
 msgid "Type of click used to launch/open files"
 msgstr "El tipu de pulsación usáu pa executar/abrir los ficheros"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:96
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:96
 msgid "Use extra mouse button events in Nautilus' browser window"
 msgstr ""
 "Usar eventos de botones del mur adicionales na ventana del restolador de "
 "Nautilus"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:97
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:97
 msgid "What to do with executable text files when activated"
 msgstr "Qué facer colos ficheros de testu executables cuando son activaos"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:98
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:98
 msgid ""
 "What to do with executable text files when they are activated (single or "
 "double clicked). Possible values are \"launch\" to launch them as programs, "
@@ -2253,7 +2253,7 @@ msgstr ""
 "programes, «ask» pa solicitar una confirmación per aciu d'un diálogu y "
 "«display» pa amosalos como ficheros de testu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:99
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:99
 msgid ""
 "When a folder is visited this viewer is used unless you have selected "
 "another view for that particular folder. Possible values are \"list-view\", "
@@ -2263,47 +2263,47 @@ msgstr ""
 "otru visor pa esta carpeta en particular. Los valores dables son "
 "«list_view», «icon_view» y «compact_view»."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:100
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:100
 msgid "When to show number of items in a folder"
 msgstr "Cuándo amosar el númberu d'elementos nuna carpeta"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:101
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:101
 msgid "When to show preview text in icons"
 msgstr "Cuándo amosar la vista previa del testu nos iconos"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:102
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:102
 msgid "When to show thumbnails of image files"
 msgstr "Cuándo amosar les miniatures de los ficheros d'imáxenes"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:103
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:103
 msgid "Where to position newly open tabs in browser windows."
 msgstr "Aú allugar les nueves llingüetes abiertes nes ventanes del restolador."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:104
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:104
 msgid "Whether the navigation window should be maximized by default."
 msgstr ""
 "Indica si la ventana de navegación tendría de maximizase de mou "
 "predetermináu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:105
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:105
 msgid "Whether the navigation window should be maximized."
 msgstr "Indica si la ventana de navegación tendría de maximizase."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:106
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:106
 msgid "Whether to ask for confirmation when deleting files, or emptying Trash"
 msgstr ""
 "Conseña si hai de solicitar una confirmación al desaniciar ficheros o vaciar "
 "la papelera"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:107
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:107
 msgid "Whether to enable immediate deletion"
 msgstr "Indica si hai d'activar el desaniciáu nel intre"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:108
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:108
 msgid "Whether to show hidden files"
 msgstr "Conseña si hai d'amosar los ficheros anubríos"
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:109
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:109
 msgid ""
 "Whether to show the user a package installer dialog in case an unknown mime "
 "type is opened, in order to search for an application to handle it."
@@ -2312,7 +2312,7 @@ msgstr ""
 "una triba MIME desconocida, pa guetar una aplicación afayaíza que pueda "
 "remanalu."
 
-#: ../libnautilus-private/org.gnome.nautilus.gschema.xml.in.h:110
+#: ../libnautilus-private/io.github.punkmaxxx.Fathom.gschema.xml.in.h:110
 msgid "Width of the side pane"
 msgstr "Anchor del panel llateral"
 
