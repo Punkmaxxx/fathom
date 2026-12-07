@@ -127,7 +127,7 @@ dependency('wayland-client', required: gtk_wayland.found())
 selinux = dependency('libselinux', version: '>= 2.0', required: get_option('selinux'))
 cloudproviders = dependency('cloudproviders', version: '>= 0.3.1', required: get_option('cloudproviders'))
 if get_option('extensions')
-  gexiv = dependency('gexiv2-0.16', version: '>= 0.16.0')
+  gexiv = dependency('gexiv2', version: '>= 0.14.2')
   gdkpixbuf = dependency('gdk-pixbuf-2.0', version: '>= 2.30.0')
   gst_tag_dep = dependency('gstreamer-tag-1.0')
   gst_pbutils_dep = dependency('gstreamer-pbutils-1.0')
@@ -162,7 +162,7 @@ else
 endif
 
 conf.set_quoted('APPLICATION_ID', application_id)
-conf.set_quoted('GETTEXT_PACKAGE', 'nautilus')
+conf.set_quoted('GETTEXT_PACKAGE', 'fathom')
 conf.set_quoted('LOCALEDIR', join_paths(prefix, localedir))
 conf.set_quoted('NAME_SUFFIX', name_suffix)
 conf.set_quoted('NAUTILUS_DATADIR', join_paths(prefix, datadir, 'nautilus'))
