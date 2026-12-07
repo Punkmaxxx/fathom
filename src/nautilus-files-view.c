@@ -2429,7 +2429,6 @@ action_new_blank_file (GSimpleAction *action,
     NautilusNewFilePopover *popover;
     g_autoptr (NautilusDirectory) directory = NULL;
     GdkRectangle rect;
-    GdkRectangle *pointing_to = NULL;
 
     if (!nautilus_files_view_supports_creating_files (view))
     {
@@ -2454,13 +2453,19 @@ action_new_blank_file (GSimpleAction *action,
     {
         rect.x = (int) view->context_menu_point.x;
         rect.y = (int) view->context_menu_point.y;
-        rect.width = 1;
-        rect.height = 1;
-        pointing_to = &rect;
         view->has_context_menu_point = FALSE;
     }
+    else
+    {
+        /* Invoked from the keyboard or the app menu: centre in the view. */
+        rect.x = gtk_widget_get_width (GTK_WIDGET (view)) / 2;
+        rect.y = gtk_widget_get_height (GTK_WIDGET (view)) / 2;
+    }
 
-    nautilus_new_file_popover_show_for_directory (popover, directory, pointing_to,
+    rect.width = 1;
+    rect.height = 1;
+
+    nautilus_new_file_popover_show_for_directory (popover, directory, &rect,
                                                   on_new_file_name_accepted, view);
 }
 

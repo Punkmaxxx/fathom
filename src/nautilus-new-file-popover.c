@@ -25,6 +25,11 @@ struct _NautilusNewFilePopover
     gpointer callback_data;
 
     GtkWidget *name_entry;
+
+    GdkRectangle pointing_to;
+    gboolean has_pointing_to;
+
+    guint settle_id;
 };
 
 G_DEFINE_TYPE (NautilusNewFilePopover,
@@ -34,6 +39,12 @@ G_DEFINE_TYPE (NautilusNewFilePopover,
 static void
 reset_state (NautilusNewFilePopover *self)
 {
+    if (self->settle_id != 0)
+    {
+        g_source_remove (self->settle_id);
+        self->settle_id = 0;
+    }
+
     g_clear_object (&self->directory);
     self->callback = NULL;
     self->callback_data = NULL;
@@ -59,6 +70,48 @@ on_name_accepted (gpointer user_data)
     }
 
     reset_state (self);
+}
+
+static void
+settle_position (NautilusNewFilePopover *self)
+{
+    GtkWidget *parent;
+    int height;
+    int parent_height;
+
+    if (!self->has_pointing_to)
+    {
+        return;
+    }
+
+    parent = gtk_widget_get_parent (GTK_WIDGET (self));
+    parent_height = parent != NULL ? gtk_widget_get_height (parent) : 0;
+    height = gtk_widget_get_height (GTK_WIDGET (self));
+
+    if (parent_height > 0 && height > 0 &&
+        self->pointing_to.y + height > parent_height)
+    {
+        gtk_popover_set_position (GTK_POPOVER (self), GTK_POS_TOP);
+    }
+    else
+    {
+        gtk_popover_set_position (GTK_POPOVER (self), GTK_POS_BOTTOM);
+    }
+
+    gtk_popover_set_pointing_to (GTK_POPOVER (self), &self->pointing_to);
+}
+
+static gboolean
+settle_cb (gpointer data)
+{
+    NautilusNewFilePopover *self = data;
+
+    self->settle_id = 0;
+
+    settle_position (self);
+    gtk_widget_set_opacity (GTK_WIDGET (self), 1.0);
+
+    return G_SOURCE_REMOVE;
 }
 
 static void
@@ -103,34 +156,6 @@ nautilus_new_file_popover_new (void)
     return g_object_new (NAUTILUS_TYPE_NEW_FILE_POPOVER, NULL);
 }
 
-static void
-dump_bounds (GtkWidget *self,
-             const char *when)
-{
-    GtkWidget *par = gtk_widget_get_parent (self);
-    graphene_rect_t b = { 0 };
-
-    if (par != NULL && gtk_widget_compute_bounds (self, par, &b))
-    {
-        g_printerr ("NEWFILE %s placed=%g,%g size=%gx%g parent_alloc=%dx%d halign=%d valign=%d\n",
-                    when, b.origin.x, b.origin.y, b.size.width, b.size.height,
-                    gtk_widget_get_width (par), gtk_widget_get_height (par),
-                    (int) gtk_widget_get_halign (self), (int) gtk_widget_get_valign (self));
-    }
-    else
-    {
-        g_printerr ("NEWFILE %s unknown halign=%d valign=%d\n", when,
-                    (int) gtk_widget_get_halign (self), (int) gtk_widget_get_valign (self));
-    }
-}
-
-static gboolean
-dump_bounds_idle (gpointer data)
-{
-    dump_bounds (GTK_WIDGET (data), "later");
-    return G_SOURCE_REMOVE;
-}
-
 void
 nautilus_new_file_popover_show_for_directory (NautilusNewFilePopover *self,
                                               NautilusDirectory      *directory,
@@ -153,25 +178,20 @@ nautilus_new_file_popover_show_for_directory (NautilusNewFilePopover *self,
     gtk_editable_set_text (GTK_EDITABLE (self->name_entry), "");
     gtk_editable_set_width_chars (GTK_EDITABLE (self->name_entry), NEW_FILE_ENTRY_MIN_CHARS);
 
+    self->has_pointing_to = pointing_to != NULL;
+
     if (pointing_to != NULL)
     {
-        GtkWidget *par = gtk_widget_get_parent (GTK_WIDGET (self));
-        g_printerr ("NEWFILE rect=%d,%d %dx%d parent=%s alloc=%dx%d\n",
-                    pointing_to->x, pointing_to->y,
-                    pointing_to->width, pointing_to->height,
-                    par ? G_OBJECT_TYPE_NAME (par) : "(null)",
-                    par ? gtk_widget_get_width (par) : -1,
-                    par ? gtk_widget_get_height (par) : -1);
-    }
-    else
-    {
-        g_printerr ("NEWFILE no pointing rect\n");
+        self->pointing_to = *pointing_to;
     }
 
-    gtk_popover_set_pointing_to (GTK_POPOVER (self), pointing_to);
+    /* The popover has no height until it is allocated, so GTK cannot decide
+     * which side to place it on yet. Show it transparent, then place it once
+     * the frame has been laid out. */
+    gtk_widget_set_opacity (GTK_WIDGET (self), 0.0);
 
     gtk_popover_popup (GTK_POPOVER (self));
-    dump_bounds (GTK_WIDGET (self), "immediate");
-    g_idle_add (dump_bounds_idle, self);
+
+    self->settle_id = g_timeout_add (16, settle_cb, self);
     gtk_widget_grab_focus (self->name_entry);
 }
