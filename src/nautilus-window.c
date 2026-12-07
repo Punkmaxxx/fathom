@@ -1142,8 +1142,9 @@ nautilus_window_initialize_actions (NautilusWindow *window)
 #undef ACCELS
 
     action = g_action_map_lookup_action (G_ACTION_MAP (window), "toggle-sidebar");
-    g_object_bind_property (window->split_view, "collapsed",
-                            action, "enabled", G_BINDING_SYNC_CREATE);
+    /* Always available; the flap folds itself in narrow windows. */
+    (void) action;
+
 }
 
 static gboolean
@@ -1578,6 +1579,10 @@ nautilus_window_init (NautilusWindow *window)
     g_type_ensure (NAUTILUS_TYPE_PROGRESS_INDICATOR);
     g_type_ensure (NAUTILUS_TYPE_SHORTCUT_MANAGER);
     gtk_widget_init_template (GTK_WIDGET (window));
+
+    g_settings_bind (nautilus_preferences, "sidebar-visible",
+                     window->split_view, "show-sidebar",
+                     G_SETTINGS_BIND_DEFAULT);
 
     g_signal_connect (window, "notify::maximized",
                       G_CALLBACK (on_is_maximized_changed), NULL);

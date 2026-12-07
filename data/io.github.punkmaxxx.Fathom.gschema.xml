@@ -77,6 +77,11 @@
   </schema>
 
   <schema path="/org/gnome/nautilus/preferences/" id="io.github.punkmaxxx.Fathom.preferences" gettext-domain="nautilus">
+    <key type="b" name="sidebar-visible">
+      <default>true</default>
+      <summary>Show sidebar</summary>
+      <description>Whether the sidebar is shown.</description>
+    </key>
     <key type="b" name="always-use-location-entry">
       <default>false</default>
       <summary>Always use the location entry, instead of the pathbar</summary>
