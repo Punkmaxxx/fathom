@@ -69,7 +69,8 @@ on_name_accepted (gpointer user_data)
         self->callback (self->directory, name, self->callback_data);
     }
 
-    reset_state (self);
+    /* The popdown triggers "closed", which resets once. */
+    gtk_popover_popdown (GTK_POPOVER (self));
 }
 
 static void
