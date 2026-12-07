@@ -62,6 +62,7 @@
 #include "nautilus-network-view.h"
 #include "nautilus-module.h"
 #include "nautilus-new-folder-dialog.h"
+#include "nautilus-new-file-popover.h"
 #include "nautilus-query.h"
 #include "nautilus-previewer.h"
 #include "nautilus-program-choosing.h"
@@ -2394,6 +2395,58 @@ action_empty_trash (GSimpleAction *action,
     window = gtk_widget_get_root (GTK_WIDGET (view));
 
     nautilus_file_operations_empty_trash (GTK_WIDGET (window), TRUE, NULL);
+}
+
+static void
+on_new_file_name_accepted (NautilusDirectory *directory,
+                           const char        *new_name,
+                           gpointer           user_data)
+{
+    NautilusFilesView *view = NAUTILUS_FILES_VIEW (user_data);
+    g_autoptr (GFile) location = nautilus_directory_get_location (directory);
+    g_autofree char *parent_uri = g_file_get_uri (location);
+
+    nautilus_files_view_new_file_with_initial_contents (view, parent_uri,
+                                                        new_name, "", 0);
+}
+
+static void
+on_view_destroy (GtkWidget *widget,
+                 gpointer   user_data)
+{
+    gtk_widget_unparent (GTK_WIDGET (user_data));
+}
+
+static void
+action_new_blank_file (GSimpleAction *action,
+                       GVariant      *variant,
+                       gpointer       user_data)
+{
+    NautilusFilesView *view = NAUTILUS_FILES_VIEW (user_data);
+    NautilusNewFilePopover *popover;
+    g_autoptr (NautilusDirectory) directory = NULL;
+
+    if (!nautilus_files_view_supports_creating_files (view))
+    {
+        return;
+    }
+
+    popover = g_object_get_data (G_OBJECT (view), "new-file-popover");
+    if (popover == NULL)
+    {
+        popover = NAUTILUS_NEW_FILE_POPOVER (nautilus_new_file_popover_new ());
+        gtk_widget_set_parent (GTK_WIDGET (popover), GTK_WIDGET (view));
+        g_signal_connect (view, "destroy", G_CALLBACK (on_view_destroy), popover);
+        g_object_set_data (G_OBJECT (view), "new-file-popover", popover);
+    }
+
+    {
+        g_autofree char *uri = nautilus_files_view_get_uri (view);
+        g_autoptr (GFile) location = g_file_new_for_uri (uri);
+        directory = nautilus_directory_get (location);
+    }
+    nautilus_new_file_popover_show_for_directory (popover, directory, NULL,
+                                                  on_new_file_name_accepted, view);
 }
 
 static void
@@ -6819,6 +6872,7 @@ const GActionEntry view_entries[] =
     { .name = "visible-captions", .activate = action_visible_captions },
     /* Background menu */
     { .name = "empty-trash", .activate = action_empty_trash },
+    { .name = "new-blank-file", .activate = action_new_blank_file },
     { .name = "new-folder", .activate = action_new_folder },
     { .name = "select-all", .activate = action_select_all },
     { .name = "paste", .activate = action_paste_files },
@@ -7584,6 +7638,15 @@ nautilus_files_view_update_actions_state (NautilusFilesView *self)
                                  !selection_contains_search);
     action = g_action_map_lookup_action (G_ACTION_MAP (view_action_group),
                                          "new-folder");
+    g_simple_action_set_enabled (G_SIMPLE_ACTION (action),
+                                 (mode == NAUTILUS_MODE_BROWSE ||
+                                  mode == NAUTILUS_MODE_SAVE_FILE ||
+                                  mode == NAUTILUS_MODE_SAVE_FILES ||
+                                  mode == NAUTILUS_MODE_OPEN_FOLDER ||
+                                  mode == NAUTILUS_MODE_OPEN_FOLDERS) &&
+                                 can_create_files);
+    action = g_action_map_lookup_action (G_ACTION_MAP (view_action_group),
+                                         "new-blank-file");
     g_simple_action_set_enabled (G_SIMPLE_ACTION (action),
                                  (mode == NAUTILUS_MODE_BROWSE ||
                                   mode == NAUTILUS_MODE_SAVE_FILE ||
@@ -9577,6 +9640,7 @@ nautilus_files_view_init (NautilusFilesView *self)
      */
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.paste_accel", "<control>v|<shift>Insert|<shift>KP_Insert");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.new-folder", "<control><shift>n");
+    ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.new-blank-file", "<control><shift>m");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.select-pattern", "<control>s");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.zoom-standard", "<control>0|<control>KP_0");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.current-directory-console", "<control>period");
