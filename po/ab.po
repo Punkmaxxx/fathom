@@ -14,26 +14,26 @@ msgstr ""
 msgid "Run Software"
 msgstr ""
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:5
-#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:112
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 src/nautilus-mime-actions.c:112
 #: src/nautilus-window.c:2318
 #: src/resources/ui/nautilus-file-properties-change-permissions.ui:39
 msgid "Files"
 msgstr ""
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:6
-#: data/org.gnome.Nautilus.desktop.in.in:4
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:4
 msgid "Access and organize files"
 msgstr ""
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
 "browsing your file system."
 msgstr ""
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -42,19 +42,19 @@ msgid ""
 "functions can be extended with plugins and scripts."
 msgstr ""
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:34 src/nautilus-window.c:2320
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:34 src/nautilus-window.c:2320
 msgid "The GNOME Project"
 msgstr "The GNOME Project"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:38
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:38
 msgid "Tile View"
 msgstr "Адыргаҷақәа рыԥшра рыҭаны"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:42
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:42
 msgid "List View"
 msgstr "Ахьӡынҵа аԥшра аҭаны"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:46 src/nautilus-query.c:540
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:46 src/nautilus-query.c:540
 #: src/nautilus-search-directory-file.c:175
 #: src/nautilus-search-directory-file.c:232
 #: src/nautilus-search-directory-file.c:272
@@ -63,18 +63,18 @@ msgstr "Ахьӡынҵа аԥшра аҭаны"
 msgid "Search"
 msgstr ""
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:50 src/nautilus-bookmark.c:109
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:50 src/nautilus-bookmark.c:109
 #: src/nautilus-file.c:4470 src/nautilus-file-utilities.c:324
 #: src/nautilus-pathbar.c:377 src/gtk/nautilusgtkplacessidebar.c:1446
 msgid "Other Locations"
 msgstr ""
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:6
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr ""
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 #: src/resources/ui/nautilus-toolbar.ui:27
 msgid "New Window"
 msgstr ""

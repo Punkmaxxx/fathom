@@ -30,25 +30,25 @@ msgstr ""
 msgid "Run Software"
 msgstr "執行軟體"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
 #: src/nautilus-portal.c:535 src/resources/ui/nautilus-window.ui:123
 msgid "Files"
 msgstr "檔案"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "存取與管理檔案"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr ""
 "folder;manager;explore;disk;filesystem;nautilus;資料夾;管理員;磁碟;檔案系統;"
 "檔案總管;文件;管理器;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "新視窗"
 
@@ -379,7 +379,7 @@ msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr "包含應用程式初始視窗寬度與高度的元組。"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -388,7 +388,7 @@ msgstr ""
 "《檔案》即為《Nautilus》，是 GNOME 桌面預設的檔案管理器。提供您一種簡易且完整"
 "的方式來管理及瀏覽檔案系統。"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -401,21 +401,21 @@ msgstr ""
 "介面支援兩種檢視畫面：圖示檢視與列表檢視；並能透過外掛元件與命令稿來延伸功"
 "能。"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:59 src/nautilus-files-view.c:9655
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:59 src/nautilus-files-view.c:9655
 msgid "Grid View"
 msgstr "圖示檢視"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:63 src/nautilus-files-view.c:9662
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:63 src/nautilus-files-view.c:9662
 msgid "List View"
 msgstr "列表檢視"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:67
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:67
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "搜尋"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:71
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:71
 msgid "Selection of Multiple Files"
 msgstr "多檔案選取"
 
@@ -7048,8 +7048,8 @@ msgstr "退出"
 #~ msgid "Show operations in progress"
 #~ msgstr "顯示進行中的操作"
 
-#~ msgid "org.gnome.Nautilus"
-#~ msgstr "org.gnome.Nautilus"
+#~ msgid "io.github.punkmaxxx.Fathom"
+#~ msgstr "io.github.punkmaxxx.Fathom"
 
 #~ msgid "Bulk rename utility"
 #~ msgstr "大量重新命名公用程式"

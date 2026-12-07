@@ -26,21 +26,21 @@ msgstr ""
 msgid "Run Software"
 msgstr "เรียกซอฟต์แวร์ทำงาน"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2 data/org.gnome.Nautilus.metainfo.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2 data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5
 #: src/nautilus-mime-actions.c:101 src/nautilus-portal.c:581 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "ไฟล์"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3 data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "เข้าถึงและจัดระเบียบไฟล์"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "โฟลเดอร์;เครื่องมือจัดการ;สำรวจ;ดิสก์;ระบบไฟล์;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "หน้าต่างใหม่"
 
@@ -334,7 +334,7 @@ msgstr "ขนาดเริ่มต้นของหน้าต่างก
 msgid "A tuple containing the initial width and height of the file chooser window."
 msgstr "tuple ที่มีความกว้างและความสูงเริ่มต้นของหน้าต่างกล่องเลือกไฟล์"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME desktop. It provides a simple "
 "and integrated way of managing your files and browsing your file system."
@@ -342,7 +342,7 @@ msgstr ""
 "“ไฟล์” หรือที่เรียกอีกชื่อหนึ่งว่า Nautilus เป็นโปรแกรมจัดการไฟล์เริ่มต้นของเดสก์ท็อป GNOME "
 "ซึ่งจัดเตรียมวิธีที่ง่ายและมีบูรณาการในการจัดการไฟล์และท่องดูระบบไฟล์ของคุณ"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can search and manage your "
 "files and folders, both locally and on a network, read and write data to and from removable media, "
@@ -353,20 +353,20 @@ msgstr ""
 "ทั้งในเครื่องและบนเครือข่าย อ่านและเขียนข้อมูลกับสื่อถอดเสียบ เรียกทำงานสคริปต์ และเรียกทำงานแอป Nautilus มี 3 "
 "มุมมองให้เลือกใช้: แถวตารางไอคอน, รายชื่อไอคอน และแบบต้นไม้ การทำงานต่างๆ สามารถขยายต่อเติมได้โดยใช้ปลั๊กอินและสคริปต์"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
 msgid "Grid View"
 msgstr "มุมมองแบบตาราง"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
 msgid "List View"
 msgstr "มุมมองแบบรายชื่อ"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:67 src/nautilus-search-directory-file.c:230
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:67 src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "ค้นหา"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:71
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:71
 msgid "Selection of Multiple Files"
 msgstr "การเลือกหลายไฟล์"
 
@@ -6786,8 +6786,8 @@ msgstr "ออก"
 #~ msgid "Nautilus"
 #~ msgstr "Nautilus"
 
-#~ msgid "org.gnome.Nautilus"
-#~ msgstr "org.gnome.Nautilus"
+#~ msgid "io.github.punkmaxxx.Fathom"
+#~ msgstr "io.github.punkmaxxx.Fathom"
 
 #~ msgid "Whether to extract compressed files instead of opening them in another application"
 #~ msgstr "จะแตกแฟ้มบีบอัดแทนการเปิดด้วยโปรแกรมอื่นหรือไม่"

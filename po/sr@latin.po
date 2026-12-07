@@ -28,18 +28,18 @@ msgstr ""
 msgid "Run Software"
 msgstr "Pokreni program"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5
-#: data/org.gnome.Nautilus.desktop.in.in:2 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2 src/nautilus-mime-actions.c:102
 #: src/nautilus-portal.c:535 src/resources/ui/nautilus-window.ui:123
 msgid "Files"
 msgstr "Datoteke"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
-#: data/org.gnome.Nautilus.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
 msgid "Access and organize files"
 msgstr "Pristupite datotekama i organizujte ih"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -49,7 +49,7 @@ msgstr ""
 "Gnomove radne površi. Obezbeđuje jednostavan i objedinjeni način za upravljanje "
 "vašim datotekama i za razgledanje vašeg sistema datoteka."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -64,33 +64,33 @@ msgstr ""
 "ikonica, spisak ikonica i pregled u stablu. Njegove funkcije mogu biti "
 "proširene priključcima i skriptama."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:60 src/nautilus-files-view.c:9660
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:60 src/nautilus-files-view.c:9660
 msgid "Grid View"
 msgstr "Prikaži kao mrežu"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:64 src/nautilus-files-view.c:9667
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:64 src/nautilus-files-view.c:9667
 msgid "List View"
 msgstr "Prikaži kao spisak"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:68
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:68
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "Pretraga"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:72
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:72
 msgid "Selection of Multiple Files"
 msgstr "Izbor više datoteka"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr ""
 "fascikla;folder;upravnik;menadžer;istraži;disk;sistem datoteka;fajlsistem;"
 "nautilus;fascikla;folder;upravnik;menadžer;menadzer;istraži;istrazi;sistem "
 "datoteka;fajlsistem;folder;manager;explore;disk;filesystem;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Novi prozor"
 
@@ -7257,8 +7257,8 @@ msgstr "Glavni meni"
 #~ msgid "Show operations in progress"
 #~ msgstr "Prikaži radnje koje su u toku"
 
-#~ msgid "org.gnome.Nautilus"
-#~ msgstr "org.gnome.Nautilus"
+#~ msgid "io.github.punkmaxxx.Fathom"
+#~ msgstr "io.github.punkmaxxx.Fathom"
 
 #~ msgid "Bulk rename utility"
 #~ msgstr "Alat za grupno preimenovanje"

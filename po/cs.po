@@ -46,26 +46,26 @@ msgstr ""
 msgid "Run Software"
 msgstr "Spustit software"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
 #: src/nautilus-portal.c:535 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "Soubory"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "Přístup k souborům a jejich správa"
 
 # Může zde být mezera?
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr ""
 "složka;správce;správa;prohlížení;procházení;disk;souborový systém;systém "
 "souborů;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Nové okno"
 
@@ -423,7 +423,7 @@ msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr "Dvojice obsahující počáteční šířku a výšku okna pro výběr souboru."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -433,7 +433,7 @@ msgstr ""
 "pro uživatelské prostředí GNOME. Poskytuje jednoduchou a dobře začleněnou "
 "správu vašich souborů a procházení vaším souborovým systémem."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -448,21 +448,21 @@ msgstr ""
 "stromové zobrazení. Funkčnost je možné rozšiřovat pomocí zásuvných modulů a "
 "skriptů."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:59 src/nautilus-files-view.c:9672
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:59 src/nautilus-files-view.c:9672
 msgid "Grid View"
 msgstr "Zobrazit v mřížce"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:63 src/nautilus-files-view.c:9679
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:63 src/nautilus-files-view.c:9679
 msgid "List View"
 msgstr "Seznamové zobrazení"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:67
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:67
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "Hledat"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:71
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:71
 msgid "Selection of Multiple Files"
 msgstr "Výběr více souborů"
 

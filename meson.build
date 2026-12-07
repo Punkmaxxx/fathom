@@ -5,7 +5,7 @@ project('nautilus', 'c',
   ],
 
   # Do not forget when releasing:
-  #  * Set release date in data/org.gnome.Nautilus.metainfo.xml.in.in
+  #  * Set release date in data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in
   version: '50.2.2',
 
   meson_version: '>= 0.60.0',
@@ -151,7 +151,7 @@ if get_option('profile') == 'Devel'
   name_suffix = ' (Development Snapshot)'
 endif
 
-application_id = 'org.gnome.Nautilus' + app_id_suffix
+application_id = 'io.github.punkmaxxx.Fathom' + app_id_suffix
 
 if profile == ''
   # Example: 40.0

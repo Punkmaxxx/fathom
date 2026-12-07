@@ -28,18 +28,18 @@ msgstr ""
 msgid "Run Software"
 msgstr "सॉफ्टवेयर चलायें"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5
-#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 src/nautilus-mime-actions.c:102
 #: src/nautilus-window.c:1745 src/resources/ui/nautilus-window.ui:124
 msgid "Files"
 msgstr "फाइल्स"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
-#: data/org.gnome.Nautilus.desktop.in.in:4
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:4
 msgid "Access and organize files"
 msgstr "फाइलों तक पहुंचें और व्यवस्थित करें"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -49,7 +49,7 @@ msgstr ""
 "प्रबंधक है। यह आपकी फाइलों को प्रबंधित करने और फाइल सिस्टम को देखने का एक सरल और एकीकृत "
 "तरीका प्रदान करता है।"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -63,15 +63,15 @@ msgstr ""
 "सकता है। इसमें तीन दृश्य हैं: चिह्न ग्रिड, चिह्न सूची और ट्री सूची। इसके कार्यों को प्लगइन्स "
 "और स्क्रिप्ट के साथ बढ़ाया जा सकता है।"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:53 src/nautilus-view.c:150
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:53 src/nautilus-view.c:150
 msgid "Grid View"
 msgstr "ग्रिड दृश्य"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:57 src/nautilus-view.c:154
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:57 src/nautilus-view.c:154
 msgid "List View"
 msgstr "सूची दृश्य"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:61 src/nautilus-query.c:542
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:61 src/nautilus-query.c:542
 #: src/nautilus-search-directory-file.c:225
 #: src/nautilus-search-directory-file.c:265
 #: src/resources/ui/nautilus-search-popover.ui:278
@@ -79,11 +79,11 @@ msgid "Search"
 msgstr "खोजें"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:6
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "फोल्डर;प्रबंधक;अन्वेषण करें;डिस्क;फाइलप्रणाली;नॉटिलस;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:21
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:21
 msgid "New Window"
 msgstr "नई विंडो"
 

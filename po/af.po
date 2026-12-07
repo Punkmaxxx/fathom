@@ -30,16 +30,16 @@ msgstr "Laat sagteware loop"
 msgid "application-x-executable"
 msgstr "application-x-executable"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:6
 msgid "Nautilus"
 msgstr "Nautilus"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:7
-#: data/org.gnome.Nautilus.desktop.in.in:4
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:7
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:4
 msgid "Access and organize files"
 msgstr "Besoek/Deurblaai en organiseer lêers"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:9
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:9
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -49,7 +49,7 @@ msgstr ""
 "bied 'n eenvoudige en geïntegreerde manier om jou lêers te bestuur en deur "
 "jou lêerstelsel te blaai."
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:13
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:13
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -63,15 +63,15 @@ msgstr ""
 "programme begin. Dit het drie aansigte: Ikoonrooster, Ikoon Lys, en Boom "
 "Lys. Die funksies kan uitgebrei word met inproppe en skripte."
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:31
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:31
 msgid "Tile view"
 msgstr "Titelaansig"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:35
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:35
 msgid "List view"
 msgstr "Lysaangesig"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:39 src/nautilus-query.c:536
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:39 src/nautilus-query.c:536
 #: src/nautilus-search-directory-file.c:175
 #: src/nautilus-search-directory-file.c:232
 #: src/nautilus-search-directory-file.c:272
@@ -81,7 +81,7 @@ msgstr "Lysaangesig"
 msgid "Search"
 msgstr "Soek"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:43
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:43
 msgid "Other locations"
 msgstr "Ander liggings"
 
@@ -89,22 +89,22 @@ msgstr "Ander liggings"
 #. * an arbitrary and deliberately unlocalized string only shown
 #. * in development builds.
 #.
-#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:103
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 src/nautilus-mime-actions.c:103
 #: src/nautilus-properties-window.c:4639 src/nautilus-window.c:2864
 msgid "Files"
 msgstr "Lêers"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:6
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "gids;bestuurder;ontdek;skyf;lêerstelsel;"
 
 #. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/org.gnome.Nautilus.desktop.in.in:9
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:9
 msgid "@icon@"
 msgstr "@icon@"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Nuwe venster"
 
@@ -5589,8 +5589,8 @@ msgstr "Voer bedieneradres in…"
 #~ msgid "Show operations in progress"
 #~ msgstr "Vertoon aktiewe bedrywighede"
 
-#~ msgid "org.gnome.Nautilus"
-#~ msgstr "org.gnome.Nautilus"
+#~ msgid "io.github.punkmaxxx.Fathom"
+#~ msgstr "io.github.punkmaxxx.Fathom"
 
 #~ msgid "Bulk rename utility"
 #~ msgstr "Groep hernoem gereedskap"

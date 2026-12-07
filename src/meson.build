@@ -24,7 +24,7 @@ libnautilus_sources = [
     join_paths(
       meson.project_source_root(), 'data', 'dbus-interfaces2.xml'
     ),
-    interface_prefix: 'org.gnome.Nautilus',
+    interface_prefix: 'io.github.punkmaxxx.Fathom',
     namespace: 'NautilusDBus'
   ),
   gnome.gdbus_codegen(

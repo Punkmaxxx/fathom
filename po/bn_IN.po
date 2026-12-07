@@ -35,19 +35,19 @@ msgstr "সফ্টওয়্যার চালান"
 #. * an arbitrary and deliberately unlocalized string only shown
 #. * in development builds.
 #.
-#: data/org.gnome.Nautilus.appdata.xml.in.in:5
-#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 src/nautilus-mime-actions.c:102
 #: src/nautilus-window.c:2997
 #: src/resources/ui/nautilus-file-properties-change-permissions.ui:44
 msgid "Files"
 msgstr "ফাইল"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:6
-#: data/org.gnome.Nautilus.desktop.in.in:4
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:4
 msgid "Access and organize files"
 msgstr "ফাইলগুলি অ্যাক্সেস এবং সংগঠিত করুন"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:8
 #| msgid ""
 #| "Nautilus, also known as Files, is the default file manager of the GNOME "
 #| "desktop. It provides a simple and integrated way of managing your files "
@@ -61,7 +61,7 @@ msgstr ""
 "ফাইলগুলি পরিচালনা করার এবং আপনার ফাইল সিস্টেমটি ব্রাউজ করার একটি সহজ এবং সংহত "
 "পদ্ধতি সরবরাহ করে।"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -76,22 +76,22 @@ msgstr ""
 "রয়েছে: আইকন গ্রিড, আইকন তালিকা, এবং ট্রি তালিকা। এটির কার্যকারিতা প্লাগইন এবং "
 "স্ক্রিপ্ট দিয়ে বাড়ানো যেতে পারে।"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:34
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:34
 msgid "The GNOME Project"
 msgstr "জিনোম প্রকল্প"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:38
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:38
 #| msgid "List View"
 msgid "Tile View"
 msgstr "টাইল ভিউ"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:42 src/nautilus-list-view.c:2417
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:42 src/nautilus-list-view.c:2417
 #: src/resources/ui/nautilus-preferences-window.ui:161
 #: src/resources/ui/nautilus-preferences-window.ui:1284
 msgid "List View"
 msgstr "তালিকা অনুসারে প্রদর্শন"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:46 src/nautilus-query.c:536
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:46 src/nautilus-query.c:536
 #: src/nautilus-search-directory-file.c:175
 #: src/nautilus-search-directory-file.c:232
 #: src/nautilus-search-directory-file.c:272
@@ -101,7 +101,7 @@ msgstr "তালিকা অনুসারে প্রদর্শন"
 msgid "Search"
 msgstr "অনুসন্ধান"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:50 src/nautilus-bookmark.c:111
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:50 src/nautilus-bookmark.c:111
 #: src/nautilus-file.c:4434 src/nautilus-file-utilities.c:323
 #: src/nautilus-pathbar.c:333
 #| msgid "Enter _Location…"
@@ -109,12 +109,12 @@ msgid "Other Locations"
 msgstr "অন্যান্য অবস্থান"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:6
 #| msgid "folder;manager;explore;disk;filesystem;"
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "ফোল্ডার;পরিচালক;এক্সপ্লোর;ডিস্ক;ফাইলসিস্টেম;নটিলাস"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 #: src/resources/ui/nautilus-toolbar.ui:27
 #| msgid "New _Window"
 msgid "New Window"

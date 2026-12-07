@@ -69,22 +69,22 @@ msgstr ""
 msgid "Run Software"
 msgstr "Software ausführen"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2 data/org.gnome.Nautilus.metainfo.xml.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2 data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5
 #: src/nautilus-mime-actions.c:102 src/nautilus-portal.c:535
 #: src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "Dateien"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3 data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "Auf Dateien zugreifen und diese organisieren"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "Ordner;Verwaltung;Laufwerk;Festplatte;Dateisystem;Dateien;Dateiverwaltung;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Neues Fenster"
 
@@ -431,7 +431,7 @@ msgid "A tuple containing the initial width and height of the file chooser windo
 msgstr ""
 "Ein Tupel, welches die anfängliche Breite und Höhe des Dateiwähler-Fensters enthält."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME desktop. It "
 "provides a simple and integrated way of managing your files and browsing your file system."
@@ -440,7 +440,7 @@ msgstr ""
 "Arbeitsumgebung. Sie bietet eine einfache und maßgeschneiderte Art, Ihre Dateien zu "
 "verwalten und Ihr Dateisystem zu durchsuchen."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can search and "
 "manage your files and folders, both locally and on a network, read and write data to and "
@@ -453,20 +453,20 @@ msgstr ""
 "Anwendungen starten. Es bietet drei Ansichten: Objekte im Raster, als Liste und die "
 "Baumliste. Weitere Funktionen können Plugins und Skripte liefern."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:59 src/nautilus-files-view.c:9672
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:59 src/nautilus-files-view.c:9672
 msgid "Grid View"
 msgstr "Rasteransicht"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:63 src/nautilus-files-view.c:9679
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:63 src/nautilus-files-view.c:9679
 msgid "List View"
 msgstr "Listenansicht"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:67 src/nautilus-search-directory-file.c:230
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:67 src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "Suchen"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:71
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:71
 msgid "Selection of Multiple Files"
 msgstr "Auswahl mehrerer Dateien"
 

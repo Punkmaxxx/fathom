@@ -26,23 +26,23 @@ msgstr ""
 msgid "Run Software"
 msgstr "Keyra hugbúnað"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:101
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:101
 #: src/nautilus-portal.c:581 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "Skrár"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "Aðgangur og skipulag skráa"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "mappa;stjórnun;skoða;diskur;skráakerfi;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Nýr gluggi"
 
@@ -423,7 +423,7 @@ msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr "Strengur sem inniheldur upprunalega breidd og hæð skráavalsgluggans."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -433,7 +433,7 @@ msgstr ""
 "skjáborðsumhverfisins. Þetta er einföld og samtvinnuð leið til að sýsla með "
 "skrár og til að vafra um á skráakerfinu."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -448,21 +448,21 @@ msgstr ""
 "uppraðaðar táknmyndir, táknmyndir í lista og greinalistasýn. Hægt er að bæta "
 "við eiginleika með hjálparforritum (plugins) og með skriftum."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:58 src/nautilus-files-view.c:9697
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:58 src/nautilus-files-view.c:9697
 msgid "Grid View"
 msgstr "Reitasýn"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:62 src/nautilus-files-view.c:9704
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:62 src/nautilus-files-view.c:9704
 msgid "List View"
 msgstr "Listasýn"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:66
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:66
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "Leita"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:70
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:70
 #| msgid "The location of the file."
 msgid "Selection of Multiple Files"
 msgstr "Margar skrár valdar"
@@ -7530,8 +7530,8 @@ msgstr "Hætta"
 #~ msgid "Show operations in progress"
 #~ msgstr "Sýna aðgerðir í vinnslu"
 
-#~ msgid "org.gnome.Nautilus"
-#~ msgstr "org.gnome.Nautilus"
+#~ msgid "io.github.punkmaxxx.Fathom"
+#~ msgstr "io.github.punkmaxxx.Fathom"
 
 #~ msgid "Bulk rename utility"
 #~ msgstr "Magnendurnefningartól"

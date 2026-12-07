@@ -20,7 +20,7 @@ msgstr ""
 "X-DamnedLies-Scope: partial\n"
 "X-Generator: Gtranslator 2.91.6\n"
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:1
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -30,7 +30,7 @@ msgstr ""
 "predeterminau d'o escritorio GNOME. Proporciona una traza sencilla y "
 "integrada ta chestionar os suyos fichers y explorar o sistema de fichers."
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:2
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -55,17 +55,17 @@ msgstr "Executar programa"
 msgid "Connect to Server"
 msgstr "Connectar con o servidor"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:1
 #: ../src/nautilus-file-management-properties.ui.h:28
 #: ../src/nautilus-properties-window.c:4188 ../src/nautilus-window.c:2652
 msgid "Files"
 msgstr "Fichers"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:2
 msgid "Access and organize files"
 msgstr "Accedir a os fichers y organizar-los"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:3
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:3
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "carpeta;chestor;explorar;disco;sistema de fichers;"
 

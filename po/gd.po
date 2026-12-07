@@ -31,23 +31,23 @@ msgstr "Ruith bathar-bog"
 msgid "application-x-executable"
 msgstr "application-x-executable"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:6
 msgid "Nautilus"
 msgstr "Nautilus"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:7
-#: data/org.gnome.Nautilus.desktop.in.in:4
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:7
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:4
 msgid "Access and organize files"
 msgstr "Faigh cothrom air faidhlichean is rianaich iad"
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:9
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:9
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
 "browsing your file system."
 msgstr "’S e am manaidsear fhaidhlichean tùsail aig an deasga GNOME a th’ anns an Nautilus ris a chanar Faidhlichean cuideachd. Bheir e dòigh simplidh ’s amalaichte dhut gus na faidhlichean agad a stiùireadh ’s an siostam-fhaidhlichean a rùrachadh."
 
-#: data/org.gnome.Nautilus.appdata.xml.in.in:13
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in.in:13
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -60,22 +60,22 @@ msgstr "Bheir Nautilus taic do na h-uile foincsean bunasach aig manaidsear fhaid
 #. * an arbitrary and deliberately unlocalized string only shown
 #. * in development builds.
 #.
-#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:107
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 src/nautilus-mime-actions.c:107
 #: src/nautilus-properties-window.c:4574 src/nautilus-window.c:3082
 msgid "Files"
 msgstr "Faidhlichean"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:6
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "pasgan;manaidsear;rannsaich;diosg;siostam-faidhle;"
 
 #. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/org.gnome.Nautilus.desktop.in.in:9
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:9
 msgid "@icon@"
 msgstr "@icon@"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Uinneag ùr"
 
@@ -5600,8 +5600,8 @@ msgstr "Ceangail ris an _fhrithealaiche"
 msgid "Enter server address…"
 msgstr "Cuir a-steach seòladh an fhrithealaiche…"
 
-#~ msgid "org.gnome.Nautilus"
-#~ msgstr "org.gnome.Nautilus"
+#~ msgid "io.github.punkmaxxx.Fathom"
+#~ msgstr "io.github.punkmaxxx.Fathom"
 
 #~ msgid "Bulk rename utility"
 #~ msgstr "Uidheam airson ainmean ùra a thoirt air iomadh rud"

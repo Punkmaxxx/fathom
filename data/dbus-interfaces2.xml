@@ -22,7 +22,7 @@
 -->
 
 <!--
-  org.gnome.Nautilus.FileOperations2:
+  io.github.punkmaxxx.Fathom.FileOperations2:
   @short_description: Nautilus File Operations D-Bus interface
 
   This API is meant to be consumed by desktop components, and optimized
@@ -37,7 +37,7 @@
   - timestamp (u): the timestamp of the user interaction
 -->
 <node xmlns:doc="http://www.freedesktop.org/dbus/1.0/doc.dtd">
-  <interface name='org.gnome.Nautilus.FileOperations2'>
+  <interface name='io.github.punkmaxxx.Fathom.FileOperations2'>
 
     <method name='CopyURIs'>
       <arg type='as' name='sources' direction='in'/>

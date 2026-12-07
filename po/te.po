@@ -26,7 +26,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 1.5\n"
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:1
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -36,7 +36,7 @@ msgstr ""
 "నిర్వాహిక. ఇది మీ ఫైళ్ళను నిర్వహించుటకు మరియు మీ ఫైల్ సిస్టమ్స్ విహారించుటకు "
 "సులువైన మార్గం అందించును."
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:2
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -62,18 +62,18 @@ msgid "Connect to Server"
 msgstr "సేవకానికి అనుసంధానించు"
 
 #. Set initial window title
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:1
 #: ../src/nautilus-file-management-properties.ui.h:29
 #: ../src/nautilus-properties-window.c:4449 ../src/nautilus-window.c:2119
 #: ../src/nautilus-window.c:2288
 msgid "Files"
 msgstr "దస్త్రాలు"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:2
 msgid "Access and organize files"
 msgstr "దస్త్రాలను నిర్వహించండి మరియు ప్రాప్తించండి"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:3
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:3
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "సంచయం;నిర్వాహకం;అన్వేషించండి;డిస్కు;దస్త్రవ్యవస్థ;"
 

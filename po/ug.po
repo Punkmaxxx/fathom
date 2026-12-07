@@ -23,25 +23,25 @@ msgstr ""
 msgid "Run Software"
 msgstr "يۇمشاق دېتالنى ئىجرا قىل"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
 #: src/nautilus-portal.c:581 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "ھۆججەت"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "ھۆججەتلەرنى تەشكىللەش ۋە زىيارەت"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr ""
 "folder;manager;explore;disk;filesystem;nautilus;قىسقۇچ;باشقۇرغۇچ;كۆز "
 "يۈگۈرتۈش;دىسكا;ھۆججەت سىستېمىسى;ھۆججەت باشقۇرغۇچ;ھۆججەت سىستېمىسى;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "يېڭى كۆزنەك"
 
@@ -411,7 +411,7 @@ msgstr ""
 "ھۆججەت تاللاش كۆزنىكىنىڭ دەسلەپكى كەڭلىك، ئېگىزلىكىنى ئۆز ئىچىگە ئالغان "
 "ئېلېمېنت گۇرۇپپىسى."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -421,7 +421,7 @@ msgstr ""
 "كۆڭۈلدىكى ھۆججەت باشقۇرغۇچ. ئۇ ئاددىي توپلاشتۇرۇلغان ئۇسۇلدا ھۆججەت باشقۇرۇش "
 "ۋە ھۆججەت سىستېمىسىغا كۆز يۈگۈرتۈش ئىقتىدارىنى تەمىنلىگەن."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -436,21 +436,21 @@ msgstr ""
 "شاخسىمان تىزىمدىن ئىبارەت ئۈچ خىل كۆرۈنۈشى بار. قىستۇرما ۋە قوليازما "
 "ئارقىلىق ئۇنىڭ ئىقتىدارىنى كېڭەيتكىلى بولىدۇ."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:57 src/nautilus-files-view.c:9698
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:57 src/nautilus-files-view.c:9698
 msgid "Grid View"
 msgstr "شادا كۆرۈنۈش"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:61 src/nautilus-files-view.c:9705
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:61 src/nautilus-files-view.c:9705
 msgid "List View"
 msgstr "تىزىم كۆرۈنۈش"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:65
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:65
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "ئىزدە"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:69
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:69
 msgid "Selection of Multiple Files"
 msgstr "كۆپ ھۆججەت تاللاش"
 

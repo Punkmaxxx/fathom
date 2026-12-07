@@ -21,23 +21,23 @@ msgstr ""
 msgid "Run Software"
 msgstr "ເປີດໃຊ້ຊອບແວ"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:101
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:101
 #: src/nautilus-portal.c:581 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "ໄຟລ໌"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "ເຂົ້າເຖິງ ແລະ ຈັດລະບຽບໄຟລ໌"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "ໂຟນເດີ;ຕົວຈັດການ;ສຳຫຼວດ;ດິດ;ລະບົບໄຟລ໌;nautilus;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "ໜ້າຕ່າງໃໝ່"
 
@@ -327,14 +327,14 @@ msgid ""
 "A tuple containing the initial width and height of the file chooser window."
 msgstr "ຄ່າທີ່ເກັບລວມຄວາມກວ້າງ ແລະ ຄວາມສູງເລີ່ມຕົ້ນຂອງໜ້າຕ່າງເລືອກໄຟລ໌."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
 "browsing your file system."
 msgstr "ໄຟລ໌ (Files) ຫຼື ທີ່ຮູ້ຈັກກັນໃນຊື່ Nautilus, ແມ່ນຕົວຈັດການໄຟລ໌ເລີ່ມຕົ້ນຂອງ GNOME. ມັນຊ່ວຍໃຫ້ຈັດການໄຟລ໌ ແລະ ສຳຫຼວດລະບົບໄຟລ໌ໄດ້ຢ່າງງ່າຍດາຍ."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -343,21 +343,21 @@ msgid ""
 "can be extended with plugins and scripts."
 msgstr "Nautilus ຮອງຮັບທຸກຟັງຊັນພື້ນຖານຂອງຕົວຈັດການໄຟລ໌ ແລະ ອື່ນໆອີກຫຼາຍຢ່າງ. ມັນສາມາດຄົ້ນຫາ ແລະ ຈັດການໄຟລ໌ທັງໃນເຄື່ອງ ແລະ ເຄືອຂ່າຍ, ຂຽນ/ອ່ານຂໍ້ມູນຈາກສື່ບັນທຶກພາຍນອກ, ແລະ ເປີດໃຊ້ແອັບຕ່າງໆ. ມັນມີ 3 ມຸມມອງຄື: ແບບຕາຕະລາງ, ແບບລາຍການ ແລະ ແບບຜັງຕົ້ນໄມ້."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:58 src/nautilus-files-view.c:9697
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:58 src/nautilus-files-view.c:9697
 msgid "Grid View"
 msgstr "ມຸມມອງຕາຕະລາງ"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:62 src/nautilus-files-view.c:9704
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:62 src/nautilus-files-view.c:9704
 msgid "List View"
 msgstr "ມຸມມອງລາຍການ"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:66
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:66
 #: src/nautilus-search-directory-file.c:230
 #: src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "ຄົ້ນຫາ"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:70
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:70
 msgid "Selection of Multiple Files"
 msgstr "ການເລືອກຫຼາຍໄຟລ໌"
 

@@ -68,21 +68,21 @@ msgstr ""
 msgid "Run Software"
 msgstr "Suorita ohjelmisto"
 
-#: data/org.gnome.Nautilus.desktop.in.in:2 data/org.gnome.Nautilus.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:2 data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:5 src/nautilus-mime-actions.c:102
 #: src/nautilus-portal.c:535 src/resources/ui/nautilus-window.blp:134
 msgid "Files"
 msgstr "Tiedostot"
 
-#: data/org.gnome.Nautilus.desktop.in.in:3 data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:3 data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:6
 msgid "Access and organize files"
 msgstr "Käsittele ja järjestä tiedostoja"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in.in:5
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:5
 msgid "folder;manager;explore;disk;filesystem;nautilus;"
 msgstr "folder;manager;explore;disk;filesystem;nautilus;kansio;hakemisto;tiedostonhallinta;tiedostoselain;levy;tiedostojärjestelmä;"
 
-#: data/org.gnome.Nautilus.desktop.in.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in.in:20
 msgid "New Window"
 msgstr "Uusi ikkuna"
 
@@ -396,7 +396,7 @@ msgstr "Tiedostonvalintaikkunan alkukoko"
 msgid "A tuple containing the initial width and height of the file chooser window."
 msgstr "Muuttumaton merkkijono, joka sisältää tiedostonvalintaikkunan leveyden ja korkeuden."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:8
 msgid ""
 "Files, also known as Nautilus, is the default file manager of the GNOME desktop. It provides a simple and integrated way of "
 "managing your files and browsing your file system."
@@ -404,7 +404,7 @@ msgstr ""
 "Tiedostot, joka tunnetaan myös nimellä Nautilus, on Gnome-työpöydän tiedostonhallinnan oletussovellus. Sen avulla tiedostojen "
 "selailu ja hallinta on vaivatonta."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:12
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can search and manage your files and folders, both "
 "locally and on a network, read and write data to and from removable media, run scripts, and launch apps. It has three views: Icon "
@@ -415,19 +415,19 @@ msgstr ""
 "ja käynnistää sovelluksia. Se tukee kolmea eri näkymää: kuvakeruudukko, kuvakeluettelo ja puuluettelo. Sovelluksen toimintaa on "
 "mahdollista laajentaa liitännäisillä ja komentosarjoilla."
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:59 src/nautilus-files-view.c:9698
 msgid "Grid View"
 msgstr "Ruudukkonäkymä"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:63 src/nautilus-files-view.c:9705
 msgid "List View"
 msgstr "Luettelonäkymä"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:67 src/nautilus-search-directory-file.c:230 src/nautilus-search-directory-file.c:269
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:67 src/nautilus-search-directory-file.c:230 src/nautilus-search-directory-file.c:269
 msgid "Search"
 msgstr "Etsi"
 
-#: data/org.gnome.Nautilus.metainfo.xml.in.in:71
+#: data/io.github.punkmaxxx.Fathom.metainfo.xml.in.in:71
 msgid "Selection of Multiple Files"
 msgstr "Useiden tiedostojen valinta"
 
@@ -6946,8 +6946,8 @@ msgstr "Lopeta"
 #~ msgid "smb://"
 #~ msgstr "smb://"
 
-#~ msgid "org.gnome.Nautilus"
-#~ msgstr "org.gnome.Nautilus"
+#~ msgid "io.github.punkmaxxx.Fathom"
+#~ msgstr "io.github.punkmaxxx.Fathom"
 
 #, fuzzy
 #~| msgid "Show a warning dialog for the change of the shortcut for move to trash"

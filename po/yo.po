@@ -13,14 +13,14 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=( n != 1 );\n"
 "X-Generator: KBabel 1.10\n"
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:1
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
 "browsing your file system."
 msgstr ""
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:2
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -41,7 +41,7 @@ msgid "Connect to Server"
 msgstr "Darapọ̀ mọ́ Sáfà"
 
 #. Set initial window title
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:1
 #: ../src/nautilus-file-management-properties.ui.h:29
 #: ../src/nautilus-properties-window.c:4188 ../src/nautilus-window.c:2134
 #: ../src/nautilus-window.c:2303
@@ -49,12 +49,12 @@ msgstr "Darapọ̀ mọ́ Sáfà"
 msgid "Files"
 msgstr "_Fáìlì"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:2
 #, fuzzy
 msgid "Access and organize files"
 msgstr "Ó Ráyè:"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:3
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:3
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr ""
 

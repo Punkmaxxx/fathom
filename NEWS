@@ -1185,7 +1185,7 @@ Major changes in 3.37.2:
 
 Major changes in 3.37.1.1:
 * Prevent jump to the old scrolling position after changing location (António Fernandes)
-* Add org.gnome.Nautilus.FileOperations2 interface (Alberts Muktupāvels)
+* Add io.github.punkmaxxx.Fathom.FileOperations2 interface (Alberts Muktupāvels)
 * Fix content type detection when opening files from remote locations (Ondrej Holy)
 * Show notification on completion of file transfers if the window isn't focused (Sachin Daluja)
 * Add support for zoom media keys (Sabri Ünal)

@@ -43,16 +43,16 @@ msgstr "Executa programari"
 msgid "application-x-executable"
 msgstr "application-x-executable"
 
-#: data/org.gnome.Nautilus.appdata.xml.in:6
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in:6
 msgid "Nautilus"
 msgstr "Nautilus"
 
-#: data/org.gnome.Nautilus.appdata.xml.in:7
-#: data/org.gnome.Nautilus.desktop.in:4
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in:7
+#: data/io.github.punkmaxxx.Fathom.desktop.in:4
 msgid "Access and organize files"
 msgstr "Organitzeu i accediu a fitxers"
 
-#: data/org.gnome.Nautilus.appdata.xml.in:9
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in:9
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -62,7 +62,7 @@ msgstr ""
 "defecte de l'escriptori GNOME. Permet, d'una forma simple i integrada, la "
 "gestió de fitxers i la navegació pel sistema de fitxers."
 
-#: data/org.gnome.Nautilus.appdata.xml.in:13
+#: data/io.github.punkmaxxx.Fathom.appdata.xml.in:13
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -77,22 +77,22 @@ msgstr ""
 "graella d'icones, llista d'icones i llista d'arbre. Es poden ampliar les "
 "seues funcions mitjançant connectors i scripts."
 
-#: data/org.gnome.Nautilus.desktop.in:3 src/nautilus-mime-actions.c:106
+#: data/io.github.punkmaxxx.Fathom.desktop.in:3 src/nautilus-mime-actions.c:106
 #: src/nautilus-properties-window.c:4586 src/nautilus-window.c:3086
 msgid "Files"
 msgstr "Fitxers"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Nautilus.desktop.in:6
+#: data/io.github.punkmaxxx.Fathom.desktop.in:6
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "carpeta;gestor;explora;disc;sistema de fitxers;"
 
 #. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/org.gnome.Nautilus.desktop.in:9
-msgid "org.gnome.Nautilus"
-msgstr "org.gnome.Nautilus"
+#: data/io.github.punkmaxxx.Fathom.desktop.in:9
+msgid "io.github.punkmaxxx.Fathom"
+msgstr "io.github.punkmaxxx.Fathom"
 
-#: data/org.gnome.Nautilus.desktop.in:20
+#: data/io.github.punkmaxxx.Fathom.desktop.in:20
 msgid "New Window"
 msgstr "Finestra nova"
 

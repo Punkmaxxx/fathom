@@ -21,16 +21,16 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Gtranslator 2.91.7\n"
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:1
 msgid "Nautilus"
 msgstr "Nautilus"
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:2
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:2
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:2
 msgid "Access and organize files"
 msgstr "Koyíngela mpe kobɔngisa ya kásá"
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:3
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:3
 msgid ""
 "Nautilus, also known as Files, is the default file manager of the GNOME "
 "desktop. It provides a simple and integrated way of managing your files and "
@@ -40,7 +40,7 @@ msgstr ""
 "GNOME. Ezali kosunga yo mpo na boyángeli ya ba fisyé na yo na kati ya "
 "lɔdinatɛ́lɛ."
 
-#: ../data/org.gnome.Nautilus.appdata.xml.in.h:4
+#: ../data/io.github.punkmaxxx.Fathom.appdata.xml.in.h:4
 msgid ""
 "Nautilus supports all the basic functions of a file manager and more. It can "
 "search and manage your files and folders, both locally and on a network, "
@@ -60,17 +60,17 @@ msgstr ""
 msgid "Run Software"
 msgstr "Pelisa litámbuisi"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:1
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:1
 #: ../src/nautilus-mime-actions.c:99 ../src/nautilus-properties-window.c:4198
 #: ../src/nautilus-window.c:2725
 msgid "Files"
 msgstr "Ba Fisyé"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:3
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:3
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr "dosíye;moyángeli;motálitali;disiki;fisyé ya sistɛ́mɛ;"
 
-#: ../data/org.gnome.Nautilus.desktop.in.in.h:4
+#: ../data/io.github.punkmaxxx.Fathom.desktop.in.in.h:4
 msgid "New Window"
 msgstr "Lininísa ya sika"
 
