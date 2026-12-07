@@ -314,15 +314,14 @@ libnautilus_dep = declare_dependency(
   sources: resources
 )
 
-nautilus = executable(
-  'nautilus',
+nautilus = executable('fathom',
   'nautilus-main.c',
   dependencies: libnautilus_dep,
   install: true
 )
 
 executable(
-  'nautilus-autorun-software',
+  'fathom-autorun-software',
   'nautilus-autorun-software.c',
   include_directories: nautilus_include_dirs,
   dependencies: [
