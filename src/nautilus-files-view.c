@@ -9639,8 +9639,8 @@ nautilus_files_view_init (NautilusFilesView *self)
      * make sure the focus is on the files view.
      */
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.paste_accel", "<control>v|<shift>Insert|<shift>KP_Insert");
-    ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.new-folder", "<control><shift>n");
-    ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.new-blank-file", "<control><shift>m");
+    ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.new-folder", "<control><shift>f");
+    ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.new-blank-file", "<control><shift>n");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.select-pattern", "<control>s");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.zoom-standard", "<control>0|<control>KP_0");
     ADD_SHORTCUT_FOR_ACTION (self->shortcuts, "view.current-directory-console", "<control>period");
