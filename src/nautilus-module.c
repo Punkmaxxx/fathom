@@ -185,6 +185,25 @@ nautilus_module_get_installed_module_names (void)
     return g_strjoinv ("\n", names);
 }
 
+static gboolean
+module_basename_is_loaded (const char *name)
+{
+    GList *l;
+
+    for (l = installed_modules; l != NULL; l = l->next)
+    {
+        NautilusModule *module = l->data;
+        g_autofree char *basename = g_path_get_basename (module->path);
+
+        if (g_strcmp0 (basename, name) == 0)
+        {
+            return TRUE;
+        }
+    }
+
+    return FALSE;
+}
+
 static void
 load_module_dir (const char *dirname)
 {
@@ -198,7 +217,8 @@ load_module_dir (const char *dirname)
 
         while ((name = g_dir_read_name (dir)))
         {
-            if (g_str_has_suffix (name, "." G_MODULE_SUFFIX))
+            if (g_str_has_suffix (name, "." G_MODULE_SUFFIX) &&
+                !module_basename_is_loaded (name))
             {
                 char *filename;
 
@@ -255,6 +275,11 @@ nautilus_module_setup (void)
         initialized = TRUE;
 
         load_module_dir (NAUTILUS_EXTENSIONDIR);
+
+        if (g_strcmp0 (NAUTILUS_EXTENSIONDIR, NAUTILUS_SYSTEM_EXTENSIONDIR) != 0)
+        {
+            load_module_dir (NAUTILUS_SYSTEM_EXTENSIONDIR);
+        }
     }
 }
 
