@@ -28,6 +28,7 @@ struct _NautilusNewFilePopover
 
     GdkRectangle pointing_to;
     gboolean has_pointing_to;
+    int last_height;
 
     guint settle_id;
 };
@@ -74,23 +75,25 @@ on_name_accepted (gpointer user_data)
 }
 
 static void
-settle_position (NautilusNewFilePopover *self)
+update_position (NautilusNewFilePopover *self,
+                 int                     height)
 {
     GtkWidget *parent;
-    int height;
     int parent_height;
 
-    if (!self->has_pointing_to)
+    if (!self->has_pointing_to || height <= 0)
     {
         return;
     }
 
     parent = gtk_widget_get_parent (GTK_WIDGET (self));
     parent_height = parent != NULL ? gtk_widget_get_height (parent) : 0;
-    height = gtk_widget_get_height (GTK_WIDGET (self));
+    if (parent_height <= 0)
+    {
+        return;
+    }
 
-    if (parent_height > 0 && height > 0 &&
-        self->pointing_to.y + height > parent_height)
+    if (self->pointing_to.y + height > parent_height)
     {
         gtk_popover_set_position (GTK_POPOVER (self), GTK_POS_TOP);
     }
@@ -109,8 +112,12 @@ settle_cb (gpointer data)
 
     self->settle_id = 0;
 
-    settle_position (self);
-    gtk_widget_set_opacity (GTK_WIDGET (self), 1.0);
+    /* The popover only has a real height once allocated, and GTK positions
+     * popovers before that, so it cannot flip them on its own. Correct the
+     * placement here, and remember the height to place it correctly straight
+     * away the next time. */
+    self->last_height = gtk_widget_get_height (GTK_WIDGET (self));
+    update_position (self, self->last_height);
 
     return G_SOURCE_REMOVE;
 }
@@ -184,12 +191,10 @@ nautilus_new_file_popover_show_for_directory (NautilusNewFilePopover *self,
     if (pointing_to != NULL)
     {
         self->pointing_to = *pointing_to;
-    }
 
-    /* The popover has no height until it is allocated, so GTK cannot decide
-     * which side to place it on yet. Show it transparent, then place it once
-     * the frame has been laid out. */
-    gtk_widget_set_opacity (GTK_WIDGET (self), 0.0);
+        update_position (self, self->last_height);
+        gtk_popover_set_pointing_to (GTK_POPOVER (self), pointing_to);
+    }
 
     gtk_popover_popup (GTK_POPOVER (self));
 
